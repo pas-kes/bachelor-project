@@ -1,0 +1,1145 @@
+{
+  "run": "dblp_2026-12-04_141919",
+  "dataset": "dblp",
+  "labels": [
+    "legacy",
+    "split16"
+  ],
+  "data_dir": "dblp-medium",
+  "builds": {
+    "legacy": {
+      "build": "legacy d002d306",
+      "index_built": "2026-12-04 06:41",
+      "phases": {
+        "Parsing": 264.653,
+        "Vocabulary merge": 54.905,
+        "Local to global IDs": 34.331,
+        "SPO + SOP": 69.124,
+        "OSP + OPS": 77.395,
+        "Internal PSO + POS": 9.775,
+        "PSO + POS": 81.571,
+        "total": 591.754
+      },
+      "index_peak": 5626974208,
+      "index_peak_phase": "OSP + OPS",
+      "index_size": 10996327466,
+      "rounds": [
+        {
+          "round": 1,
+          "queries_s": 198.82241678237915,
+          "failed": 0,
+          "server_peak": 4127227904,
+          "fine": false
+        },
+        {
+          "round": 2,
+          "queries_s": 190.58360695838928,
+          "failed": 0,
+          "server_peak": 4255883264,
+          "fine": false
+        },
+        {
+          "round": 3,
+          "queries_s": 191.5798864364624,
+          "failed": 0,
+          "server_peak": 4229435392,
+          "fine": false
+        }
+      ],
+      "per_query": {
+        "join-2-small-large [JOIN of a small and a large predicate]": [
+          null,
+          null,
+          null
+        ],
+        "join-2-large-small [JOIN of a large and a small predicate]": [
+          null,
+          null,
+          null
+        ],
+        "join-2-large-large [JOIN of two large predicates]": [
+          null,
+          null,
+          null
+        ],
+        "join-2-largest-result [JOIN of two predicates with the largest possible result]": [
+          null,
+          null,
+          299196416
+        ],
+        "join-2-large-large-with-large-result [JOIN of two large predicates with a reasonably large result]": [
+          null,
+          null,
+          null
+        ],
+        "join-2-large-large-with-small-result [JOIN of two large predicates with a small result]": [
+          null,
+          null,
+          null
+        ],
+        "join-3-star-largest-sum-of-join-sizes [JOIN star of three large predicates with the largest sum of join sizes]": [
+          328810496,
+          null,
+          null
+        ],
+        "join-3-chain-largest-sum-of-join-sizes [JOIN chain of three large predicates with the largest sum of join sizes]": [
+          737513472,
+          482181120,
+          946225152
+        ],
+        "join-xlarge-star-on-small-predicates [JOIN star of many small predicates]": [
+          null,
+          null,
+          null
+        ],
+        "join-xlarge-chain-on-small-predicates [JOIN chain of many small predicates]": [
+          null,
+          null,
+          null
+        ],
+        "optional-join-small-large [OPTIONAL JOIN of a small and a large predicate]": [
+          null,
+          null,
+          null
+        ],
+        "optional-join-large-small [OPTIONAL JOIN of a large and a small predicate]": [
+          null,
+          null,
+          null
+        ],
+        "optional-join-large-large [OPTIONAL JOIN of two large predicates]": [
+          428298240,
+          418754560,
+          null
+        ],
+        "optional-join-2-large-large-with-large-result [OPTIONAL JOIN of two large predicates with a reasonably large join result]": [
+          407543808,
+          null,
+          408367104
+        ],
+        "optional-join-2-large-large-with-small-join-result-1 [OPTIONAL JOIN of two large predicates with a small join result]": [
+          null,
+          null,
+          null
+        ],
+        "optional-join-2-large-large-with-small-join-result-2 [OPTIONAL JOIN of two large predicates with a small join result]": [
+          null,
+          null,
+          null
+        ],
+        "optional-join-3-star-1 [OPTIONAL JOIN star of three large predicates with the largest sum of join sizes]": [
+          null,
+          408248320,
+          null
+        ],
+        "optional-join-3-star-2 [OPTIONAL JOIN star of three large predicates with the largest sum of join sizes]": [
+          null,
+          402460672,
+          null
+        ],
+        "optional-join-3-chain-1 [OPTIONAL JOIN chain of three large predicates with the largest sum of join sizes]": [
+          727764992,
+          null,
+          636563456
+        ],
+        "optional-join-3-chain-2 [OPTIONAL JOIN chain of three large predicates with the largest sum of join sizes]": [
+          723197952,
+          729874432,
+          725721088
+        ],
+        "minus-join-small-large [MINUS JOIN of a small and a large predicate]": [
+          null,
+          null,
+          null
+        ],
+        "minus-join-large-small [MINUS JOIN of a large and a small predicate]": [
+          null,
+          null,
+          null
+        ],
+        "minus-join-large-large [MINUS JOIN of two large predicates]": [
+          null,
+          null,
+          null
+        ],
+        "minus-join-2-large-large-with-large-result [MINUS JOIN of two large predicates with a reasonably large join result]": [
+          null,
+          null,
+          null
+        ],
+        "minus-join-2-large-large-with-small-join-result-1 [MINUS JOIN of two large predicates with a small join result]": [
+          null,
+          null,
+          null
+        ],
+        "minus-join-2-large-large-with-small-join-result-2 [MINUS JOIN of two large predicates with a small join result]": [
+          null,
+          null,
+          null
+        ],
+        "minus-join-3-star-1 [MINUS JOIN star of three large predicates with the largest sum of join sizes]": [
+          436969472,
+          null,
+          444579840
+        ],
+        "minus-join-3-star-2 [MINUS JOIN star of three large predicates with the largest sum of join sizes]": [
+          null,
+          432128000,
+          null
+        ],
+        "minus-join-3-chain-1 [MINUS JOIN chain of three large predicates with the largest sum of join sizes]": [
+          null,
+          434315264,
+          null
+        ],
+        "minus-join-3-chain-2 [MINUS JOIN chain of three large predicates with the largest sum of join sizes]": [
+          706658304,
+          688324608,
+          708481024
+        ],
+        "exists-join-small-large [EXISTS JOIN of a small and a large predicate]": [
+          null,
+          null,
+          null
+        ],
+        "exists-join-large-small [EXISTS JOIN of a large and a small predicate]": [
+          null,
+          426688512,
+          null
+        ],
+        "exists-join-large-large [EXISTS JOIN of two large predicates]": [
+          null,
+          null,
+          487747584
+        ],
+        "exists-join-2-large-large-with-large-result [EXISTS JOIN of two large predicates with a reasonably large join result]": [
+          null,
+          null,
+          null
+        ],
+        "exists-join-2-large-large-with-small-join-result-1 [EXISTS JOIN of two large predicates with a small join result]": [
+          null,
+          null,
+          null
+        ],
+        "exists-join-2-large-large-with-small-join-result-2 [EXISTS JOIN of two large predicates with a small join result]": [
+          null,
+          null,
+          null
+        ],
+        "exists-join-3-star-1 [EXISTS JOIN star of three large predicates with the largest sum of join sizes]": [
+          447901696,
+          null,
+          488857600
+        ],
+        "exists-join-3-star-2 [EXISTS JOIN star of three large predicates with the largest sum of join sizes]": [
+          451428352,
+          null,
+          477208576
+        ],
+        "exists-join-3-chain-1 [EXISTS JOIN chain of three large predicates with the largest sum of join sizes]": [
+          446795776,
+          null,
+          475025408
+        ],
+        "exists-join-3-chain-2 [EXISTS JOIN chain of three large predicates with the largest sum of join sizes]": [
+          1425305600,
+          1468911616,
+          1475985408
+        ],
+        "union-no-constraint [UNION of two large predicates, no constraint]": [
+          null,
+          null,
+          null
+        ],
+        "union-constraint-from-star [UNION of two large predicates, constrained by a large predicate known to have join partners]": [
+          null,
+          null,
+          null
+        ],
+        "union-constraint-small-join [UNION of two large predicates, constrained by a join with a small result]": [
+          null,
+          null,
+          null
+        ],
+        "union-constraint-large-join [UNION of two large predicates, constrained by a join with a large result]": [
+          null,
+          null,
+          null
+        ],
+        "union-constraint-filter-restrictive [UNION of two large predicates, constraint by restrictive FILTER]": [
+          446763008,
+          447873024,
+          null
+        ],
+        "multicolumn-join-small [Multicolumn JOIN small]": [
+          null,
+          null,
+          null
+        ],
+        "multicolumn-join-large [Multicolumn JOIN large]": [
+          1384861696,
+          1568419840,
+          1978187776
+        ],
+        "group-by-count-object-high-multiplicity [GROUP BY with COUNT, for object with high multiplicity]": [
+          null,
+          null,
+          null
+        ],
+        "group-by-count-object-low-multiplicity [GROUP BY with COUNT, for object with low multiplicity]": [
+          null,
+          null,
+          null
+        ],
+        "group-by-count-object-wrong-sort-order [GROUP BY with COUNT, for object but not sorted by object]": [
+          null,
+          1001271296,
+          null
+        ],
+        "group-by-complex-aggregate [GROUP BY with COUNT and MIN and MAX and SAMPLE]": [
+          978272256,
+          null,
+          1044246528
+        ],
+        "group-by-implicit-numeric-baseline [Implicit GROUP BY with COUNT on numeric predicate as baseline]": [
+          null,
+          null,
+          null
+        ],
+        "group-by-implicit-numeric-sum [Implicit GROUP BY with SUM on numeric predicate]": [
+          null,
+          null,
+          null
+        ],
+        "group-by-implicit-numeric-min [Implicit GROUP BY with MIN on numeric predicate]": [
+          null,
+          null,
+          null
+        ],
+        "group-by-implicit-numeric-max [Implicit GROUP BY with MAX on numeric predicate]": [
+          null,
+          null,
+          null
+        ],
+        "group-by-implicit-numeric-avg [Implicit GROUP BY with AVG on numeric predicate]": [
+          null,
+          null,
+          null
+        ],
+        "group-by-implicit-string-baseline [Implicit GROUP BY with COUNT on string predicate as baseline]": [
+          null,
+          null,
+          null
+        ],
+        "group-by-implicit-string-min [Implicit GROUP BY with MIN on string predicate]": [
+          null,
+          null,
+          null
+        ],
+        "group-by-implicit-string-max [Implicit GROUP BY with MAX on string predicate]": [
+          440516608,
+          null,
+          null
+        ],
+        "group-by-string-groupconcat [GROUP BY with GROUP_CONCAT on string predicate with high subject multiplicity]": [
+          4127227904,
+          4123762688,
+          4031500288
+        ],
+        "distinct-count-object-high-multiplicity [COUNT DISTINCT, for object with high multiplicity]": [
+          null,
+          null,
+          null
+        ],
+        "distinct-count-object-low-multiplicity [COUNT DISTINCT, for object with low multiplicity]": [
+          2297008128,
+          1793904640,
+          1827487744
+        ],
+        "distinct-count-object-wrong-sort-order [COUNT DISTINCT, for object but not sorted by object]": [
+          null,
+          null,
+          null
+        ],
+        "transitive-path-plus [Transitive path with plus]": [
+          null,
+          null,
+          null
+        ],
+        "transitive-path-plus-fixed-subject [Transitive path with plus and a fixed subject]": [
+          null,
+          null,
+          null
+        ],
+        "transitive-path-large-join-and-plus [Transitive path with a large join and plus]": [
+          null,
+          null,
+          null
+        ],
+        "transitive-path-small-join-and-plus [Transitive path with a small join and plus]": [
+          null,
+          null,
+          null
+        ],
+        "regex-3-contains [CONTAINS filter with fixed string of length 3]": [
+          456916992,
+          588308480,
+          405250048
+        ],
+        "regex-3-fixed [REGEX filter with fixed string of length 3]": [
+          425766912,
+          434995200,
+          396853248
+        ],
+        "regex-3 [REGEX filter with expression of length 3]": [
+          439627776,
+          448757760,
+          387969024
+        ],
+        "regex-prefix-1 [REGEX filter with prefix of length 1]": [
+          null,
+          null,
+          null
+        ],
+        "regex-prefix-2 [REGEX filter with prefix of length 2]": [
+          null,
+          null,
+          null
+        ],
+        "regex-prefix-3 [REGEX filter with prefix of length 3]": [
+          null,
+          null,
+          null
+        ],
+        "strlen [String length for large string predicate]": [
+          429129728,
+          453632000,
+          375611392
+        ],
+        "strbefore [STRBEFORE string function]": [
+          424464384,
+          449040384,
+          377065472
+        ],
+        "strafter [STRAFTER string function]": [
+          428314624,
+          444301312,
+          379109376
+        ],
+        "strstarts [STRSTARTS string function]": [
+          419397632,
+          436736000,
+          371793920
+        ],
+        "strends [STRENDS string function]": [
+          397279232,
+          426987520,
+          359661568
+        ],
+        "result-size-tiny [Export 10 tuples]": [
+          null,
+          null,
+          null
+        ],
+        "result-size-small [Export 1000 tuples]": [
+          null,
+          null,
+          null
+        ],
+        "result-size-medium [Export 100K tuples]": [
+          null,
+          null,
+          373891072
+        ],
+        "result-size-large [Export 1M tuples]": [
+          405880832,
+          433680384,
+          375189504
+        ],
+        "result-size-xlarge [Export 10M tuples]": [
+          406962176,
+          417222656,
+          372953088
+        ],
+        "numeric-baseline [Baseline for numeric queries]": [
+          null,
+          null,
+          370987008
+        ],
+        "numeric-abs [ABS function]": [
+          null,
+          null,
+          null
+        ],
+        "numeric-ceil [CEIL function]": [
+          null,
+          null,
+          null
+        ],
+        "numeric-floor [FLOOR function]": [
+          null,
+          null,
+          null
+        ],
+        "numeric-round [ROUND function]": [
+          null,
+          null,
+          null
+        ],
+        "numeric-add [Addition]": [
+          null,
+          null,
+          null
+        ],
+        "numeric-greater [Greater than]": [
+          null,
+          null,
+          null
+        ],
+        "numeric-filter-bin-search-fifty-fifty [Numeric FILTER that filters out 50 percent of the values]": [
+          null,
+          null,
+          null
+        ],
+        "numeric-filter-bin-search-seventy-thirty [Numeric FILTER that filters out 70 percent of the values]": [
+          null,
+          null,
+          null
+        ],
+        "numeric-filter-bin-search-ninetyfive-five [Numeric FILTER that filters out 95 percent of the values]": [
+          null,
+          null,
+          null
+        ],
+        "filter-few-results [FILTER that filters out most rows and has few results]": [
+          null,
+          443801600,
+          421769216
+        ],
+        "filter-many-results [FILTER that filters out few rows and has many results]": [
+          469532672,
+          null,
+          null
+        ],
+        "filter-language-en [FILTER on string predicate for only English literals]": [
+          null,
+          null,
+          null
+        ],
+        "date-year [YEAR function]": [
+          452349952,
+          null,
+          null
+        ],
+        "date-month [MONTH function]": [
+          null,
+          451698688,
+          null
+        ],
+        "date-day [DAY function]": [
+          null,
+          null,
+          null
+        ],
+        "number-of-triples [Total number of triples]": [
+          null,
+          null,
+          null
+        ],
+        "number-of-subjects [Total number of distinct subjects]": [
+          null,
+          null,
+          null
+        ],
+        "number-of-predicates [Total number of distinct predicates]": [
+          null,
+          null,
+          null
+        ],
+        "number-of-objects [Total number of distinct objects]": [
+          null,
+          null,
+          null
+        ],
+        "number-of-literals [Total number of literals]": [
+          414916608,
+          null,
+          410669056
+        ],
+        "number-of-blank-nodes [Total number of blank nodes]": [
+          418459648,
+          null,
+          null
+        ]
+      }
+    },
+    "split16": {
+      "build": "split d002d306+dirty",
+      "index_built": "2026-12-04 14:37",
+      "phases": {
+        "Parsing": 274.943,
+        "Vocabulary merge": 64.871,
+        "Local to global IDs": 62.578,
+        "SPO + SOP": 115.545,
+        "OSP + OPS": 112.712,
+        "Internal PSO + POS": 12.235,
+        "PSO + POS": 98.02,
+        "total": 740.904
+      },
+      "index_peak": 7874973696,
+      "index_peak_phase": "OSP + OPS",
+      "index_size": 11336301321,
+      "rounds": [
+        {
+          "round": 1,
+          "queries_s": 219.67272210121155,
+          "failed": 0,
+          "server_peak": 5566058496,
+          "fine": false
+        },
+        {
+          "round": 2,
+          "queries_s": 213.40965843200684,
+          "failed": 0,
+          "server_peak": 5620191232,
+          "fine": false
+        },
+        {
+          "round": 3,
+          "queries_s": 216.5203094482422,
+          "failed": 0,
+          "server_peak": 5715521536,
+          "fine": false
+        }
+      ],
+      "per_query": {
+        "join-2-small-large [JOIN of a small and a large predicate]": [
+          null,
+          null,
+          null
+        ],
+        "join-2-large-small [JOIN of a large and a small predicate]": [
+          null,
+          null,
+          null
+        ],
+        "join-2-large-large [JOIN of two large predicates]": [
+          null,
+          null,
+          null
+        ],
+        "join-2-largest-result [JOIN of two predicates with the largest possible result]": [
+          null,
+          null,
+          351272960
+        ],
+        "join-2-large-large-with-large-result [JOIN of two large predicates with a reasonably large result]": [
+          null,
+          null,
+          null
+        ],
+        "join-2-large-large-with-small-result [JOIN of two large predicates with a small result]": [
+          null,
+          null,
+          null
+        ],
+        "join-3-star-largest-sum-of-join-sizes [JOIN star of three large predicates with the largest sum of join sizes]": [
+          382439424,
+          null,
+          null
+        ],
+        "join-3-chain-largest-sum-of-join-sizes [JOIN chain of three large predicates with the largest sum of join sizes]": [
+          1595244544,
+          1879814144,
+          2160795648
+        ],
+        "join-xlarge-star-on-small-predicates [JOIN star of many small predicates]": [
+          null,
+          null,
+          null
+        ],
+        "join-xlarge-chain-on-small-predicates [JOIN chain of many small predicates]": [
+          null,
+          null,
+          null
+        ],
+        "optional-join-small-large [OPTIONAL JOIN of a small and a large predicate]": [
+          null,
+          null,
+          null
+        ],
+        "optional-join-large-small [OPTIONAL JOIN of a large and a small predicate]": [
+          null,
+          null,
+          null
+        ],
+        "optional-join-large-large [OPTIONAL JOIN of two large predicates]": [
+          null,
+          null,
+          null
+        ],
+        "optional-join-2-large-large-with-large-result [OPTIONAL JOIN of two large predicates with a reasonably large join result]": [
+          null,
+          447787008,
+          464990208
+        ],
+        "optional-join-2-large-large-with-small-join-result-1 [OPTIONAL JOIN of two large predicates with a small join result]": [
+          null,
+          null,
+          null
+        ],
+        "optional-join-2-large-large-with-small-join-result-2 [OPTIONAL JOIN of two large predicates with a small join result]": [
+          null,
+          null,
+          null
+        ],
+        "optional-join-3-star-1 [OPTIONAL JOIN star of three large predicates with the largest sum of join sizes]": [
+          488357888,
+          null,
+          null
+        ],
+        "optional-join-3-star-2 [OPTIONAL JOIN star of three large predicates with the largest sum of join sizes]": [
+          473911296,
+          null,
+          null
+        ],
+        "optional-join-3-chain-1 [OPTIONAL JOIN chain of three large predicates with the largest sum of join sizes]": [
+          2628993024,
+          null,
+          null
+        ],
+        "optional-join-3-chain-2 [OPTIONAL JOIN chain of three large predicates with the largest sum of join sizes]": [
+          1014882304,
+          1029087232,
+          973762560
+        ],
+        "minus-join-small-large [MINUS JOIN of a small and a large predicate]": [
+          null,
+          null,
+          null
+        ],
+        "minus-join-large-small [MINUS JOIN of a large and a small predicate]": [
+          474849280,
+          null,
+          null
+        ],
+        "minus-join-large-large [MINUS JOIN of two large predicates]": [
+          null,
+          495804416,
+          null
+        ],
+        "minus-join-2-large-large-with-large-result [MINUS JOIN of two large predicates with a reasonably large join result]": [
+          null,
+          null,
+          null
+        ],
+        "minus-join-2-large-large-with-small-join-result-1 [MINUS JOIN of two large predicates with a small join result]": [
+          null,
+          null,
+          null
+        ],
+        "minus-join-2-large-large-with-small-join-result-2 [MINUS JOIN of two large predicates with a small join result]": [
+          null,
+          null,
+          null
+        ],
+        "minus-join-3-star-1 [MINUS JOIN star of three large predicates with the largest sum of join sizes]": [
+          null,
+          504115200,
+          470138880
+        ],
+        "minus-join-3-star-2 [MINUS JOIN star of three large predicates with the largest sum of join sizes]": [
+          null,
+          498671616,
+          447377408
+        ],
+        "minus-join-3-chain-1 [MINUS JOIN chain of three large predicates with the largest sum of join sizes]": [
+          448716800,
+          null,
+          null
+        ],
+        "minus-join-3-chain-2 [MINUS JOIN chain of three large predicates with the largest sum of join sizes]": [
+          978976768,
+          993386496,
+          956796928
+        ],
+        "exists-join-small-large [EXISTS JOIN of a small and a large predicate]": [
+          null,
+          null,
+          null
+        ],
+        "exists-join-large-small [EXISTS JOIN of a large and a small predicate]": [
+          490508288,
+          null,
+          null
+        ],
+        "exists-join-large-large [EXISTS JOIN of two large predicates]": [
+          null,
+          null,
+          null
+        ],
+        "exists-join-2-large-large-with-large-result [EXISTS JOIN of two large predicates with a reasonably large join result]": [
+          null,
+          570421248,
+          null
+        ],
+        "exists-join-2-large-large-with-small-join-result-1 [EXISTS JOIN of two large predicates with a small join result]": [
+          null,
+          null,
+          null
+        ],
+        "exists-join-2-large-large-with-small-join-result-2 [EXISTS JOIN of two large predicates with a small join result]": [
+          null,
+          null,
+          null
+        ],
+        "exists-join-3-star-1 [EXISTS JOIN star of three large predicates with the largest sum of join sizes]": [
+          604921856,
+          608059392,
+          596291584
+        ],
+        "exists-join-3-star-2 [EXISTS JOIN star of three large predicates with the largest sum of join sizes]": [
+          null,
+          600002560,
+          590831616
+        ],
+        "exists-join-3-chain-1 [EXISTS JOIN chain of three large predicates with the largest sum of join sizes]": [
+          558931968,
+          577687552,
+          551968768
+        ],
+        "exists-join-3-chain-2 [EXISTS JOIN chain of three large predicates with the largest sum of join sizes]": [
+          3145400320,
+          2794434560,
+          2767581184
+        ],
+        "union-no-constraint [UNION of two large predicates, no constraint]": [
+          null,
+          null,
+          null
+        ],
+        "union-constraint-from-star [UNION of two large predicates, constrained by a large predicate known to have join partners]": [
+          null,
+          null,
+          null
+        ],
+        "union-constraint-small-join [UNION of two large predicates, constrained by a join with a small result]": [
+          null,
+          null,
+          null
+        ],
+        "union-constraint-large-join [UNION of two large predicates, constrained by a join with a large result]": [
+          null,
+          null,
+          null
+        ],
+        "union-constraint-filter-restrictive [UNION of two large predicates, constraint by restrictive FILTER]": [
+          516300800,
+          488656896,
+          492843008
+        ],
+        "multicolumn-join-small [Multicolumn JOIN small]": [
+          null,
+          null,
+          null
+        ],
+        "multicolumn-join-large [Multicolumn JOIN large]": [
+          2782715904,
+          2771656704,
+          2677297152
+        ],
+        "group-by-count-object-high-multiplicity [GROUP BY with COUNT, for object with high multiplicity]": [
+          null,
+          null,
+          null
+        ],
+        "group-by-count-object-low-multiplicity [GROUP BY with COUNT, for object with low multiplicity]": [
+          null,
+          null,
+          null
+        ],
+        "group-by-count-object-wrong-sort-order [GROUP BY with COUNT, for object but not sorted by object]": [
+          722145280,
+          1630785536,
+          1052450816
+        ],
+        "group-by-complex-aggregate [GROUP BY with COUNT and MIN and MAX and SAMPLE]": [
+          1466232832,
+          1642971136,
+          1640017920
+        ],
+        "group-by-implicit-numeric-baseline [Implicit GROUP BY with COUNT on numeric predicate as baseline]": [
+          null,
+          null,
+          null
+        ],
+        "group-by-implicit-numeric-sum [Implicit GROUP BY with SUM on numeric predicate]": [
+          null,
+          null,
+          null
+        ],
+        "group-by-implicit-numeric-min [Implicit GROUP BY with MIN on numeric predicate]": [
+          null,
+          null,
+          null
+        ],
+        "group-by-implicit-numeric-max [Implicit GROUP BY with MAX on numeric predicate]": [
+          null,
+          null,
+          null
+        ],
+        "group-by-implicit-numeric-avg [Implicit GROUP BY with AVG on numeric predicate]": [
+          null,
+          null,
+          null
+        ],
+        "group-by-implicit-string-baseline [Implicit GROUP BY with COUNT on string predicate as baseline]": [
+          null,
+          null,
+          null
+        ],
+        "group-by-implicit-string-min [Implicit GROUP BY with MIN on string predicate]": [
+          null,
+          null,
+          null
+        ],
+        "group-by-implicit-string-max [Implicit GROUP BY with MAX on string predicate]": [
+          null,
+          637005824,
+          null
+        ],
+        "group-by-string-groupconcat [GROUP BY with GROUP_CONCAT on string predicate with high subject multiplicity]": [
+          5566058496,
+          5552910336,
+          5526798336
+        ],
+        "distinct-count-object-high-multiplicity [COUNT DISTINCT, for object with high multiplicity]": [
+          3150610432,
+          null,
+          null
+        ],
+        "distinct-count-object-low-multiplicity [COUNT DISTINCT, for object with low multiplicity]": [
+          2605273088,
+          1801957376,
+          null
+        ],
+        "distinct-count-object-wrong-sort-order [COUNT DISTINCT, for object but not sorted by object]": [
+          1756606464,
+          null,
+          null
+        ],
+        "transitive-path-plus [Transitive path with plus]": [
+          null,
+          null,
+          null
+        ],
+        "transitive-path-plus-fixed-subject [Transitive path with plus and a fixed subject]": [
+          null,
+          null,
+          null
+        ],
+        "transitive-path-large-join-and-plus [Transitive path with a large join and plus]": [
+          null,
+          null,
+          null
+        ],
+        "transitive-path-small-join-and-plus [Transitive path with a small join and plus]": [
+          null,
+          null,
+          null
+        ],
+        "regex-3-contains [CONTAINS filter with fixed string of length 3]": [
+          581128192,
+          485302272,
+          522260480
+        ],
+        "regex-3-fixed [REGEX filter with fixed string of length 3]": [
+          509652992,
+          443088896,
+          493572096
+        ],
+        "regex-3 [REGEX filter with expression of length 3]": [
+          508833792,
+          429707264,
+          475648000
+        ],
+        "regex-prefix-1 [REGEX filter with prefix of length 1]": [
+          null,
+          null,
+          null
+        ],
+        "regex-prefix-2 [REGEX filter with prefix of length 2]": [
+          null,
+          null,
+          null
+        ],
+        "regex-prefix-3 [REGEX filter with prefix of length 3]": [
+          null,
+          null,
+          null
+        ],
+        "strlen [String length for large string predicate]": [
+          500834304,
+          416063488,
+          463503360
+        ],
+        "strbefore [STRBEFORE string function]": [
+          484696064,
+          416468992,
+          459984896
+        ],
+        "strafter [STRAFTER string function]": [
+          497090560,
+          414138368,
+          457728000
+        ],
+        "strstarts [STRSTARTS string function]": [
+          488022016,
+          406470656,
+          449683456
+        ],
+        "strends [STRENDS string function]": [
+          477114368,
+          401661952,
+          440164352
+        ],
+        "result-size-tiny [Export 10 tuples]": [
+          null,
+          null,
+          null
+        ],
+        "result-size-small [Export 1000 tuples]": [
+          null,
+          null,
+          null
+        ],
+        "result-size-medium [Export 100K tuples]": [
+          null,
+          null,
+          null
+        ],
+        "result-size-large [Export 1M tuples]": [
+          489504768,
+          414928896,
+          469712896
+        ],
+        "result-size-xlarge [Export 10M tuples]": [
+          488472576,
+          413888512,
+          463966208
+        ],
+        "numeric-baseline [Baseline for numeric queries]": [
+          null,
+          null,
+          null
+        ],
+        "numeric-abs [ABS function]": [
+          null,
+          null,
+          null
+        ],
+        "numeric-ceil [CEIL function]": [
+          null,
+          null,
+          null
+        ],
+        "numeric-floor [FLOOR function]": [
+          null,
+          null,
+          null
+        ],
+        "numeric-round [ROUND function]": [
+          null,
+          null,
+          null
+        ],
+        "numeric-add [Addition]": [
+          null,
+          null,
+          null
+        ],
+        "numeric-greater [Greater than]": [
+          448217088,
+          422117376,
+          null
+        ],
+        "numeric-filter-bin-search-fifty-fifty [Numeric FILTER that filters out 50 percent of the values]": [
+          null,
+          null,
+          null
+        ],
+        "numeric-filter-bin-search-seventy-thirty [Numeric FILTER that filters out 70 percent of the values]": [
+          null,
+          null,
+          null
+        ],
+        "numeric-filter-bin-search-ninetyfive-five [Numeric FILTER that filters out 95 percent of the values]": [
+          null,
+          null,
+          null
+        ],
+        "filter-few-results [FILTER that filters out most rows and has few results]": [
+          605753344,
+          582676480,
+          null
+        ],
+        "filter-many-results [FILTER that filters out few rows and has many results]": [
+          570650624,
+          519852032,
+          553529344
+        ],
+        "filter-language-en [FILTER on string predicate for only English literals]": [
+          null,
+          null,
+          null
+        ],
+        "date-year [YEAR function]": [
+          542556160,
+          null,
+          null
+        ],
+        "date-month [MONTH function]": [
+          null,
+          null,
+          null
+        ],
+        "date-day [DAY function]": [
+          null,
+          null,
+          null
+        ],
+        "number-of-triples [Total number of triples]": [
+          null,
+          null,
+          null
+        ],
+        "number-of-subjects [Total number of distinct subjects]": [
+          null,
+          null,
+          null
+        ],
+        "number-of-predicates [Total number of distinct predicates]": [
+          null,
+          null,
+          null
+        ],
+        "number-of-objects [Total number of distinct objects]": [
+          null,
+          null,
+          null
+        ],
+        "number-of-literals [Total number of literals]": [
+          483225600,
+          456187904,
+          497213440
+        ],
+        "number-of-blank-nodes [Total number of blank nodes]": [
+          null,
+          null,
+          null
+        ]
+      }
+    }
+  }
+}

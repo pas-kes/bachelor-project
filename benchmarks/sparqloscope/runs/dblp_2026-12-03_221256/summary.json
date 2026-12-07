@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-03",
+  "dataset": "dblp",
+  "setup": "docker 14g, queries 12G, purge VM",
+  "old": "legacy: legacy d002d306",
+  "new": "split: split d002d306",
+  "rounds": 3,
+  "queries": 105,
+  "failed_old": 0,
+  "failed_new": 0,
+  "geomean_old_s": "0.256",
+  "geomean_new_s": "0.743",
+  "ratio_geomean": "2.900",
+  "geomean_ratios": "2.900",
+  "median_ratio": "2.040",
+  "min_ratio": "0.87",
+  "max_ratio": "25.78",
+  "run": "dblp_2026-12-03_221256",
+  "note": "dblp-large, 14g, queries 12G, purge VM; index and server without kernel bug workaround"
+}

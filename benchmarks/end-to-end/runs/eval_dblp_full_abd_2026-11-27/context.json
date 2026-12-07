@@ -1,0 +1,47 @@
+{
+  "started": "2026-11-27T23:40:53",
+  "labels": [
+    "A-master-folded",
+    "B-master-split",
+    "D-d1f-split"
+  ],
+  "machine": {
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.15.2",
+    "cpu_count": 10,
+    "cpu": "Apple M5",
+    "memory_bytes": "17179869184",
+    "power": [
+      "Now drawing from 'AC Power'"
+    ]
+  },
+  "parameters": {
+    "target": "['A-master-folded=/Users/pascalkessler/dev-builds/qlever/bench-builds/G-d1fmaster-legacy', 'B-master-split=/Users/pascalkessler/dev-builds/qlever/bench-builds/J-d1fmaster-split', 'D-d1f-split=/Users/pascalkessler/dev-builds/qlever/bench-builds/H-d1f-split']",
+    "builds": "3",
+    "runs": "3",
+    "port": "9099",
+    "memory": "6GB",
+    "index_memory": "4G",
+    "server_arg": "[]",
+    "nt_file": "/Users/pascalkessler/dev-builds/data/dblp/dblp.ttl",
+    "settings_file": "dblp-build-settings.json",
+    "queries_json": "queries_dblp_extended.json",
+    "out_dir": "/Users/pascalkessler/dev-builds/qlever/bench-builds/eval-dblp-full-2026-11-27",
+    "workdir": "None"
+  },
+  "binaries": {
+    "A-master-folded": {
+      "server_sha256": "8ebf4347fa4b93f10a404088d6960106118aaeb22a2b41f826956e49d6deb47c",
+      "index_sha256": "72d527763993d7c05599d978bdc013dbfbbe493a30476c3301e5defe1de7cbb7"
+    },
+    "B-master-split": {
+      "server_sha256": "1c8b1314cd0279861e64b312c73b635927a3e1d1fc469316dfdfea629fe628dd",
+      "index_sha256": "5127f3ec5ffb4aab086b76a585b52cf50d9f60066acc50f126b0f2575e9a8fee"
+    },
+    "D-d1f-split": {
+      "server_sha256": "95921bc87e47b00c3c63aadc0d375fe6ed2db1106b9a37193cc5689bd6c33814",
+      "index_sha256": "e288a8615b60e6561222c7afd78452606ab88787b07a7db33f90d6773b809df1"
+    }
+  }
+}

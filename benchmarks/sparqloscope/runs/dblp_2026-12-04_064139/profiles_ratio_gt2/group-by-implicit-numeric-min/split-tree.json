@@ -1,0 +1,90 @@
+{
+ "time": {
+  "computeResult": "140ms",
+  "total": "141ms"
+ },
+ "reps": 22,
+ "client_times": [
+  0.1719508171081543,
+  0.15089726448059082,
+  0.1423351764678955,
+  0.14287781715393066,
+  0.14122223854064941,
+  0.14484095573425293,
+  0.14100193977355957,
+  0.14078402519226074,
+  0.14179515838623047,
+  0.14212989807128906,
+  0.17158889770507812,
+  0.14308404922485352,
+  0.14207983016967773,
+  0.14211177825927734,
+  0.14148187637329102,
+  0.14072203636169434,
+  0.1409590244293213,
+  0.14160799980163574,
+  0.14249277114868164,
+  0.14306282997131348,
+  0.14274382591247559,
+  0.14206790924072266
+ ],
+ "runtimeInformation": {
+  "meta": {
+   "query_planning": [
+    {
+     "algorithm": "dynamic-programming",
+     "budget": 1500,
+     "num_candidate_plans": 0,
+     "num_connected_subgraphs": 1,
+     "num_nodes": 1
+    }
+   ],
+   "time_query_planning": 0
+  },
+  "query_execution_tree": {
+   "cache_status": "computed",
+   "children": [
+    {
+     "cache_status": "computed",
+     "children": [],
+     "column_names": [
+      "?o"
+     ],
+     "description": "IndexScan PSO <https://dblp.org/rdf/schema#numberOfCreators> ?o",
+     "details": null,
+     "estimated_column_multiplicities": [
+      48891.77734375
+     ],
+     "estimated_operation_cost": 8800520,
+     "estimated_size": 8800520,
+     "estimated_total_cost": 8800520,
+     "operation_time": 1,
+     "original_operation_time": 1,
+     "original_total_time": 1,
+     "result_cols": 1,
+     "result_rows": 8800520,
+     "status": "lazily materialized completed",
+     "total_time": 1
+    }
+   ],
+   "column_names": [
+    "?min (U)"
+   ],
+   "description": "GroupBy (implicit)",
+   "details": null,
+   "estimated_column_multiplicities": [
+    1.0
+   ],
+   "estimated_operation_cost": 0,
+   "estimated_size": 1,
+   "estimated_total_cost": 8800520,
+   "operation_time": 139,
+   "original_operation_time": 139,
+   "original_total_time": 140,
+   "result_cols": 1,
+   "result_rows": 1,
+   "status": "lazily materialized completed",
+   "total_time": 140
+  }
+ }
+}

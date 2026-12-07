@@ -1,0 +1,18 @@
+operation,A_ms_49q,B_ms_49q,D_ms_49q,D_minus_A_ms_50q,share_of_difference
+Strip Columns,544,957,1403,1068,0.441
+Sort,1053,1354,1474,559,0.231
+Join,1191,1385,1544,396,0.164
+MultiColumnJoin,224,258,295,281,0.116
+Filter,2582,2438,2546,244,0.101
+TransitivePath,241,343,380,139,0.057
+OrderBy,370,448,457,87,0.036
+Distinct,77,106,121,44,0.018
+OptionalJoin,119,134,148,29,0.012
+IndexScan,176,211,195,19,0.008
+Bind,61,71,71,10,0.004
+Minus,14,16,21,7,0.003
+Exists,24,25,27,3,0.001
+Limit,0,0,0,0,0.000
+Union,0,0,0,0,0.000
+Values,0,0,0,0,0.000
+GroupBy,10802,10672,10332,-470,-0.194

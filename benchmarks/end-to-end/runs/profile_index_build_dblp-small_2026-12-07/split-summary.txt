@@ -1,0 +1,12 @@
+    97.15%  qlever-index
+            |          
+            |--3.72%--icu_74::RuleBasedCollator::doCompare(unsigned char const*, int, unsigned char const*, int, UErrorCode&) const
+            |          |          
+            |           --0.67%--icu_74::RuleBasedCollator::doCompare(unsigned char const*, int, unsigned char const*, int, UErrorCode&) const
+            |          
+            |--2.97%--std::array<columnBasedIdTable::splitLayout::SplitLayoutIdBitRepresentation, 4ul> compressedRelationHelpers::pickBitsOfColumns<0ul, 1ul, 2ul, 3ul>::{lambda(auto:1 const&)#1}::operator()<columnBasedIdTable::RowReferenceImpl::RowReferenceWithRestrictedAccess<columnBasedIdTable::IdTable<columnBasedIdTable::splitLayout::SplitLayoutId, 0, columnBasedIdTable::splitLayout::IdColumnVector<ad_utility::default_init_allocator<columnBasedIdTable::splitLayout::SplitLayoutId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<columnBasedIdTable::splitLayout::SplitLayoutId> > >, (columnBasedIdTable::IsView)1>, (ad_utility::IsConst)1> >(columnBasedIdTable::RowReferenceImpl::RowReferenceWithRestrictedAccess<columnBasedIdTable::IdTable<columnBasedIdTable::splitLayout::SplitLayoutId, 0, columnBasedIdTable::splitLayout::IdColumnVector<ad_utility::default_init_allocator<columnBasedIdTable::splitLayout::SplitLayoutId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<columnBasedIdTable::splitLa
+            |          |          
+            |          |--2.40%--CompressedRelationWriter::AddBlockOfSmallRelationsToSwitched::operator()(IdTable) const
+            |          |          void std::__invoke_impl<void, CompressedRelationWriter::AddBlockOfSmallRelationsToSwitched&, IdTable>(std::__invoke_other, CompressedRelationWriter::AddBlockOfSmallRelationsToSwitched&, IdTable&&) [clone .isra.0]
+[ perf record: Woken up 740 times to write data ]
+[ perf record: Captured and wrote 193.333 MB /tmp/perf.data (23713 samples) ]

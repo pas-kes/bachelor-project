@@ -1,0 +1,10 @@
+dataset,build,compute_geomean,queries,server_rss_ratio,build_rss_ratio
+scientists,B,1.149,27,1.423,1.342
+scientists,C,0.993,27,1.007,1.000
+scientists,D,1.166,27,1.094,1.049
+Olympics,B,1.109,23,1.469,1.323
+Olympics,C,1.004,23,0.993,1.007
+Olympics,D,1.184,23,1.132,1.077
+DBLP part,B,1.126,46,1.853,
+DBLP part,C,1.000,47,0.999,
+DBLP part,D,1.210,47,1.340,

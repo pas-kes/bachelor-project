@@ -1,0 +1,92 @@
+{
+  "machine": {
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.15.2",
+    "cpu_count": 10,
+    "cpu": "Apple M5",
+    "memory_bytes": "17179869184",
+    "power": [
+      "Now drawing from 'Battery Power'"
+    ]
+  },
+  "load_average": "{ 3.81 2.54 1.87 }",
+  "benchmark": "/Users/pascalkessler/dev-builds/sparqloscope/benchmarks/dblp.benchmark.tsv",
+  "benchmark_sha256": "272129197e8a153e9723bb8535b44fb3eb1895c3ac1365b26499c317db586c5e",
+  "timeout": "180s",
+  "rounds": 3,
+  "setup": "docker 14g, queries 12G, purge VM",
+  "note": "dblp-medium (609 M triples), 14g, queries 12G, purge VM",
+  "index_memory": null,
+  "stxxl_memory": null,
+  "memory_for_queries": "12G",
+  "disable_kernel_bug_workaround": true,
+  "targets": {
+    "legacy": {
+      "dir": "/Users/pascalkessler/dev-builds/qlever/qlever",
+      "image": "qlever-bench-legacy:a5a0a61d7d30-legacy",
+      "volume": "qlsq-dblp-medium-dblp-legacy",
+      "build": "legacy d002d306",
+      "index_s": 595.2415126670094
+    },
+    "split": {
+      "dir": "/Users/pascalkessler/dev-builds/qlever/qlever",
+      "image": "qlever-bench-split:a5a0a61d7d30-split",
+      "volume": "qlsq-dblp-medium-dblp-split",
+      "build": "split d002d306",
+      "index_s": 1193.910752041993
+    }
+  },
+  "rounds_state": [
+    {
+      "round": 1,
+      "target": "legacy",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796362899000.0,
+      "end_ms": 1796365022696.3203
+    },
+    {
+      "round": 1,
+      "target": "split",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796365022696.3203,
+      "end_ms": 1796365858358.4482
+    },
+    {
+      "round": 2,
+      "target": "split",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796365858358.4482,
+      "end_ms": 1796366684585.5232
+    },
+    {
+      "round": 2,
+      "target": "legacy",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796366684585.5232,
+      "end_ms": 1796367012675.9915
+    },
+    {
+      "round": 3,
+      "target": "legacy",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796367012675.9915,
+      "end_ms": 1796367332773.7258
+    },
+    {
+      "round": 3,
+      "target": "split",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796367332773.7258,
+      "end_ms": 1796368157918.7324
+    }
+  ],
+  "round_times_note": "start_ms and end_ms were added on 2026-12-07 from the start of the run and the times of the result files, the run itself did not record them",
+  "data_dir": "dblp-medium"
+}

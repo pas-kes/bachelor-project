@@ -1,0 +1,8 @@
+phase,A_GB,D_GB
+Parsing,3.68,5.26
+Vocabulary merge,1.77,1.82
+Local to global IDs,4.25,4.76
+SPO + SOP,2.51,2.61
+OSP + OPS,4.07,4.22
+Internal PSO + POS,3.58,3.63
+PSO + POS,2.6,2.42

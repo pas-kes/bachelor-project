@@ -1,0 +1,400 @@
+ Percent |	Source code & Disassembly of qlever-server for cpu-clock (1588 samples, percent: local period)
+--------------------------------------------------------------------------------------------------------------
+         :
+         :
+         :
+         : 3      Disassembly of section .text:
+         :
+         : 5      0000000000dbb230 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)>:
+    0.00 :   dbb230: stp     x29, x30, [sp, #-192]!
+    0.00 :   dbb234: mov     x29, sp
+    0.00 :   dbb238: str     x0, [sp, #136]
+    0.00 :   dbb23c: ldr     x0, [x1]
+    0.00 :   dbb240: str     x1, [sp, #160]
+    0.00 :   dbb244: cmp     xzr, x0, lsr #1
+    0.00 :   dbb248: b.eq    dbb538 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x308>  // b.none
+    0.00 :   dbb24c: stp     x25, x26, [sp, #64]
+    0.00 :   dbb250: mov     x25, x2
+    0.00 :   dbb254: mov     x2, x1
+    0.00 :   dbb258: tst     x0, #0x1
+    0.00 :   dbb25c: adrp    x1, 2980000 <DW.ref._ZTI31MaterializedViewConfigException+0x1b28>
+    0.00 :   dbb260: ldr     x4, [x25, #176]
+    0.00 :   dbb264: add     x1, x1, #0x618
+    0.00 :   dbb268: ldr     x0, [x2, #8]!
+    0.00 :   dbb26c: add     x1, x1, #0x138
+    0.00 :   dbb270: ldr     x3, [x3]
+    0.00 :   dbb274: csel    x0, x2, x0, eq  // eq = none
+    0.00 :   dbb278: stp     xzr, x4, [sp, #144]
+    0.00 :   dbb27c: ldr     x0, [x0]
+    0.00 :   dbb280: str     x0, [sp, #104]
+    0.00 :   dbb284: str     x3, [sp, #168]
+    0.00 :   dbb288: str     x1, [sp, #184]
+    0.00 :   dbb28c: add     x1, x25, #0x8
+    0.00 :   dbb290: str     x1, [sp, #128]
+    0.00 :   dbb294: cbz     x4, dbb4a4 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x274>
+    0.00 :   dbb298: stp     x19, x20, [sp, #16]
+    0.00 :   dbb29c: stp     x21, x22, [sp, #32]
+    0.00 :   dbb2a0: stp     x23, x24, [sp, #48]
+    0.00 :   dbb2a4: mov     x2, #0x2710                     // #10000
+    0.00 :   dbb2a8: ldp     x0, x1, [sp, #144]
+    0.00 :   dbb2ac: sub     x1, x1, x0
+    0.00 :   dbb2b0: str     x1, [sp, #176]
+    0.00 :   dbb2b4: cmp     x1, x2
+    0.00 :   dbb2b8: mov     x23, x0
+    0.00 :   dbb2bc: ldr     x2, [sp, #160]
+    0.00 :   dbb2c0: add     x2, x2, #0xb0
+    0.00 :   dbb2c4: str     x2, [sp, #120]
+    0.00 :   dbb2c8: mov     x2, #0x2710                     // #10000
+    0.00 :   dbb2cc: csel    x26, x1, x2, ls // ls = plast
+    0.00 :   dbb2d0: add     x1, x26, x0
+    0.00 :   dbb2d4: str     x1, [sp, #112]
+    0.00 :   dbb2d8: cmp     x0, x1
+    0.00 :   dbb2dc: b.eq    dbb464 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x234>  // b.none
+    0.00 :   dbb2e0: ldp     x1, x0, [x25]
+    0.00 :   dbb2e4: ldr     x22, [sp, #104]
+    0.00 :   dbb2e8: tst     x1, #0x1
+    0.00 :   dbb2ec: ldr     x1, [sp, #128]
+    0.25 :   dbb2f0: csel    x0, x1, x0, eq  // eq = none
+    0.44 :   dbb2f4: ldr     x1, [sp, #120]
+    0.00 :   dbb2f8: ldr     x20, [x0]
+    0.00 :   dbb2fc: ldr     x1, [x1]
+    1.13 :   dbb300: add     x20, x20, x23, lsl #3
+    0.13 :   dbb304: sbfx    x21, x1, #0, #61
+    0.00 :   dbb308: cmp     xzr, x1, lsl #3
+    0.00 :   dbb30c: b.ge    dbb4ec <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x2bc>  // b.tcont
+    0.00 :   dbb310: stp     x27, x28, [sp, #80]
+    0.00 :   dbb314: nop
+    0.88 :   dbb318: asr     x24, x21, #1
+    0.13 :   dbb31c: ldr     x1, [x20]
+    0.00 :   dbb320: lsl     x28, x24, #3
+    0.31 :   dbb324: ldr     x0, [x22, x24, lsl #3]
+   14.99 :   dbb328: add     x19, x22, x28
+    0.00 :   dbb32c: lsr     x3, x0, #60
+    0.00 :   dbb330: cmp     x3, #0x5
+    0.00 :   dbb334: b.eq    dbb500 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x2d0>  // b.none
+   18.14 :   dbb338: lsr     x3, x1, #60
+    0.13 :   dbb33c: cmp     x3, #0x5
+    0.19 :   dbb340: b.eq    dbb500 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x2d0>  // b.none
+    2.77 :   dbb344: cmp     x0, x1
+    0.00 :   dbb348: b.cc    dbb4d4 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x2a4>  // b.lo, b.ul, b.last
+    4.16 :   dbb34c: cmp     x0, x1
+    0.00 :   dbb350: b.hi    dbb530 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x300>  // b.pmore
+    4.03 :   dbb354: asr     x27, x28, #3
+    0.19 :   dbb358: mov     x26, x22
+    0.00 :   dbb35c: cmp     x28, #0x0
+    0.00 :   dbb360: b.le    dbb3a0 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x170>
+    1.07 :   dbb364: asr     x28, x27, #1
+    0.00 :   dbb368: ldr     x1, [x20]
+    0.00 :   dbb36c: add     x24, x26, x28, lsl #3
+    0.06 :   dbb370: ldr     x0, [x26, x28, lsl #3]
+    1.51 :   dbb374: lsr     x6, x0, #60
+    0.00 :   dbb378: cmp     x6, #0x5
+    0.00 :   dbb37c: b.eq    dbb4b0 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x280>  // b.none
+    0.31 :   dbb380: lsr     x6, x1, #60
+    0.00 :   dbb384: cmp     x6, #0x5
+    0.00 :   dbb388: b.eq    dbb4b0 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x280>  // b.none
+    0.76 :   dbb38c: cmp     x0, x1
+    0.00 :   dbb390: b.cc    dbb4bc <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x28c>  // b.lo, b.ul, b.last
+    2.77 :   dbb394: mov     x27, x28
+    0.06 :   dbb398: cmp     x27, #0x0
+    0.00 :   dbb39c: b.gt    dbb364 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x134>
+    1.45 :   dbb3a0: add     x0, x22, x21, lsl #3
+    0.00 :   dbb3a4: add     x19, x19, #0x8
+    0.00 :   dbb3a8: sub     x0, x0, x19
+    0.00 :   dbb3ac: asr     x21, x0, #3
+    0.00 :   dbb3b0: cmp     x0, #0x0
+    0.00 :   dbb3b4: b.gt    dbb3e8 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x1b8>
+    0.06 :   dbb3b8: b       dbb418 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x1e8>
+    1.07 :   dbb3bc: lsr     x4, x1, #60
+    0.00 :   dbb3c0: cmp     x4, #0x5
+    0.00 :   dbb3c4: b.eq    dbb404 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x1d4>  // b.none
+    0.38 :   dbb3c8: cmp     x0, x1
+    0.00 :   dbb3cc: b.cc    dbb3dc <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x1ac>  // b.lo, b.ul, b.last
+    2.33 :   dbb3d0: sub     x2, x21, x27
+    0.00 :   dbb3d4: add     x19, x22, #0x8
+    0.00 :   dbb3d8: sub     x27, x2, #0x1
+    1.45 :   dbb3dc: cmp     x27, #0x0
+    0.00 :   dbb3e0: b.le    dbb418 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x1e8>
+    0.00 :   dbb3e4: mov     x21, x27
+    0.13 :   dbb3e8: ldr     x0, [x20]
+    0.00 :   dbb3ec: asr     x27, x21, #1
+    0.00 :   dbb3f0: add     x22, x19, x27, lsl #3
+    0.00 :   dbb3f4: lsr     x4, x0, #60
+    0.06 :   dbb3f8: ldr     x1, [x19, x27, lsl #3]
+    0.82 :   dbb3fc: cmp     x4, #0x5
+    0.06 :   dbb400: b.ne    dbb3bc <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x18c>  // b.any
+    0.00 :   dbb404: mov     x0, x20
+    0.00 :   dbb408: bl      d90300 <qlever::IdBase<foldedValueId::ValueId, unsigned long, unsigned long, unsigned char>::compareThreeWayWithLocalVocab(foldedValueId::ValueId const&) const [clone .isra.0]>
+    0.00 :   dbb40c: tbz     w0, #7, dbb3d0 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x1a0>
+    0.00 :   dbb410: cmp     x27, #0x0
+    0.00 :   dbb414: b.gt    dbb3e4 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x1b4>
+    1.76 :   dbb418: cmp     x26, x19
+    0.00 :   dbb41c: b.eq    dbb558 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x328>  // b.none
+    0.00 :   dbb420: ldr     x0, [sp, #104]
+    0.06 :   dbb424: sub     x0, x26, x0
+    0.00 :   dbb428: asr     x0, x0, #3
+    0.00 :   dbb42c: sub     x19, x19, x26
+    0.00 :   dbb430: cmp     x19, #0x0
+    0.00 :   dbb434: b.le    dbb4e8 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x2b8>
+    0.00 :   dbb438: ldr     x1, [sp, #136]
+    0.00 :   dbb43c: asr     x2, x19, #3
+    0.00 :   dbb440: add     x23, x23, #0x1
+    0.00 :   dbb444: ldr     x3, [x1, #16]
+    0.50 :   dbb448: mov     w1, #0x1                        // #1
+    0.00 :   dbb44c: add     x0, x3, x0
+    0.00 :   dbb450: bl      ac9360 <memset@plt>
+    0.06 :   dbb454: ldr     x0, [sp, #112]
+    0.00 :   dbb458: ldp     x27, x28, [sp, #80]
+    0.31 :   dbb45c: cmp     x0, x23
+    0.00 :   dbb460: b.ne    dbb2e0 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0xb0>  // b.any
+    0.00 :   dbb464: ldr     x0, [sp, #168]
+    0.00 :   dbb468: ldr     x1, [sp, #184]
+    0.00 :   dbb46c: bl      d95170 <ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0>::cancellationChecker(std::source_location)::{lambda()#1}::operator()() const [clone .isra.0]>
+    0.00 :   dbb470: ldr     x0, [sp, #176]
+    0.00 :   dbb474: mov     x1, #0x2710                     // #10000
+    0.00 :   dbb478: cmp     x0, x1
+    0.00 :   dbb47c: b.le    dbb498 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x268>
+    0.00 :   dbb480: ldp     x0, x1, [sp, #144]
+    0.00 :   dbb484: mov     x2, #0x2710                     // #10000
+    0.00 :   dbb488: add     x0, x0, x2
+    0.00 :   dbb48c: str     x0, [sp, #144]
+    0.00 :   dbb490: cmp     x1, x0
+    0.00 :   dbb494: b.ne    dbb2a4 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x74>  // b.any
+    0.00 :   dbb498: ldp     x19, x20, [sp, #16]
+    0.00 :   dbb49c: ldp     x21, x22, [sp, #32]
+    0.00 :   dbb4a0: ldp     x23, x24, [sp, #48]
+    0.00 :   dbb4a4: ldp     x25, x26, [sp, #64]
+    0.00 :   dbb4a8: ldp     x29, x30, [sp], #192
+    0.00 :   dbb4ac: ret
+    0.00 :   dbb4b0: mov     x0, x24
+    0.00 :   dbb4b4: bl      d90300 <qlever::IdBase<foldedValueId::ValueId, unsigned long, unsigned long, unsigned char>::compareThreeWayWithLocalVocab(foldedValueId::ValueId const&) const [clone .isra.0]>
+    0.00 :   dbb4b8: tbz     w0, #7, dbb394 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x164>
+    2.39 :   dbb4bc: sub     x2, x27, x28
+    0.00 :   dbb4c0: add     x26, x24, #0x8
+    0.00 :   dbb4c4: sub     x27, x2, #0x1
+    0.00 :   dbb4c8: cmp     x27, #0x0
+    0.00 :   dbb4cc: b.gt    dbb364 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x134>
+    0.50 :   dbb4d0: b       dbb3a0 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x170>
+   13.85 :   dbb4d4: sub     x2, x21, x24
+    0.19 :   dbb4d8: add     x22, x19, #0x8
+    0.19 :   dbb4dc: sub     x21, x2, #0x1
+   12.22 :   dbb4e0: cmp     x21, #0x0
+    0.00 :   dbb4e4: b.gt    dbb318 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0xe8>
+    3.27 :   dbb4e8: ldp     x27, x28, [sp, #80]
+    0.00 :   dbb4ec: add     x23, x23, #0x1
+    0.00 :   dbb4f0: ldr     x0, [sp, #112]
+    0.57 :   dbb4f4: cmp     x0, x23
+    0.00 :   dbb4f8: b.ne    dbb2e0 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0xb0>  // b.any
+    0.00 :   dbb4fc: b       dbb464 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x234>
+    0.00 :   dbb500: mov     x0, x19
+    0.00 :   dbb504: bl      d90300 <qlever::IdBase<foldedValueId::ValueId, unsigned long, unsigned long, unsigned char>::compareThreeWayWithLocalVocab(foldedValueId::ValueId const&) const [clone .isra.0]>
+    0.00 :   dbb508: tbnz    w0, #7, dbb4d4 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x2a4>
+    0.00 :   dbb50c: ldr     x1, [x20]
+    0.00 :   dbb510: ldr     x0, [x19]
+    0.00 :   dbb514: lsr     x3, x1, #60
+    0.00 :   dbb518: cmp     x3, #0x5
+    0.00 :   dbb51c: b.ne    dbb560 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x330>  // b.any
+    0.00 :   dbb520: mov     x1, x0
+    0.00 :   dbb524: mov     x0, x20
+    0.00 :   dbb528: bl      d90300 <qlever::IdBase<foldedValueId::ValueId, unsigned long, unsigned long, unsigned char>::compareThreeWayWithLocalVocab(foldedValueId::ValueId const&) const [clone .isra.0]>
+    0.00 :   dbb52c: tbz     w0, #7, dbb354 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x124>
+    1.89 :   dbb530: mov     x21, x24
+    0.00 :   dbb534: b       dbb4e0 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x2b0>
+    0.00 :   dbb538: adrp    x0, 756000 <__stop_flags_help_cold+0x262b7>
+    0.00 :   dbb53c: add     x0, x0, #0xb40
+    0.00 :   dbb540: stp     x19, x20, [sp, #16]
+    0.00 :   dbb544: stp     x21, x22, [sp, #32]
+    0.00 :   dbb548: stp     x23, x24, [sp, #48]
+    0.00 :   dbb54c: stp     x25, x26, [sp, #64]
+    0.00 :   dbb550: stp     x27, x28, [sp, #80]
+    0.00 :   dbb554: bl      28fce00 <absl::lts_20260107::base_internal::ThrowStdOutOfRange(char const*)>
+    0.00 :   dbb558: mov     x0, #0x0                        // #0
+    0.00 :   dbb55c: b       dbb42c <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x1fc>
+    0.00 :   dbb560: lsr     x3, x0, #60
+    0.00 :   dbb564: cmp     x3, #0x5
+    0.00 :   dbb568: b.ne    dbb34c <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x11c>  // b.any
+    0.00 :   dbb56c: b       dbb520 <void joinAlgorithms::indexNestedLoop::IndexNestedLoopJoin::matchLeft<joinAlgorithms::indexNestedLoop::detail::Filler, 1>(joinAlgorithms::indexNestedLoop::detail::Filler&, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, columnBasedIdTable::IdTable<foldedValueId::ValueId, 1, std::vector<foldedValueId::ValueId, ad_utility::default_init_allocator<foldedValueId::ValueId, ad_utility::allocatorImpl::withoutLifetimeChecks::AllocatorWithLimit<foldedValueId::ValueId> > >, (columnBasedIdTable::IsView)0>, std::shared_ptr<ad_utility::CancellationHandle<(ad_utility::detail::CancellationMode)0> > const&)+0x2f0>
+ Percent |	Source code & Disassembly of qlever-server for cpu-clock (195 samples, percent: local period)
+-------------------------------------------------------------------------------------------------------------
+         :
+         :
+         :
+         : 3      Disassembly of section .text:
+         :
+         : 5      0000000000fa4000 <ad_utility::AddCombinedRowToIdTable::flush()>:
+    0.00 :   fa4000: sub     sp, sp, #0x150
+    0.00 :   fa4004: stp     x29, x30, [sp, #240]
+    0.00 :   fa4008: add     x29, sp, #0xf0
+    0.00 :   fa400c: stp     x19, x20, [sp, #256]
+    0.00 :   fa4010: mov     x19, x0
+    0.00 :   fa4014: adrp    x0, 2968000 <__frame_dummy_init_array_entry+0x478>
+    0.00 :   fa4018: ldr     x0, [x0, #2144]
+    0.00 :   fa401c: stp     x21, x22, [sp, #272]
+    0.00 :   fa4020: ldr     x22, [x19, #1128]
+    0.00 :   fa4024: ldr     x1, [x0]
+    0.00 :   fa4028: str     x1, [sp, #232]
+    0.00 :   fa402c: mov     x1, #0x0                        // #0
+    0.00 :   fa4030: ldr     w20, [x22]
+    0.00 :   fa4034: adrp    x21, 2986000 <DistinctGraphs::numOfDistinctGraphs_+0x5f18>
+    0.00 :   fa4038: cbnz    w20, fa47f0 <ad_utility::AddCombinedRowToIdTable::flush()+0x7f0>
+    0.00 :   fa403c: ldr     x3, [x19, #1032]
+    0.00 :   fa4040: add     x2, x19, #0x420
+    0.00 :   fa4044: ldr     x1, [x19, #1040]
+    0.00 :   fa4048: mov     x4, #0xaaaaaaaaaaaaaaaa         // #-6148914691236517206
+    0.00 :   fa404c: ldr     x5, [x19, #1056]
+    0.00 :   fa4050: sub     x1, x1, x3
+    0.00 :   fa4054: add     x0, x19, #0x408
+    0.00 :   fa4058: movk    x4, #0xaaab
+    0.00 :   fa405c: asr     x1, x1, #3
+    0.00 :   fa4060: stp     x0, x2, [sp, #56]
+    0.00 :   fa4064: mov     w0, #0x1                        // #1
+    0.00 :   fa4068: ldr     x2, [x19, #1064]
+    0.00 :   fa406c: mul     x1, x1, x4
+    0.00 :   fa4070: ldr     x3, [x19, #1080]
+    0.00 :   fa4074: sub     x2, x2, x5
+    0.00 :   fa4078: ldr     x20, [x19, #864]
+    0.00 :   fa407c: add     x1, x1, x2, asr #4
+    0.00 :   fa4080: cmp     x3, x1
+    0.00 :   fa4084: b.eq    fa4094 <ad_utility::AddCombinedRowToIdTable::flush()+0x94>  // b.none
+    0.00 :   fa4088: ldr     x0, [x19, #856]
+    0.00 :   fa408c: cmp     x0, #0x0
+    0.00 :   fa4090: cset    w0, eq  // eq = none
+    0.00 :   fa4094: add     x21, x21, #0x2b8
+    0.00 :   fa4098: adrp    x2, 8b6000 <__stop_flags_help_cold+0x1862b7>
+    0.00 :   fa409c: add     x3, x21, #0x9a8
+    0.00 :   fa40a0: add     x2, x2, #0xb30
+    0.00 :   fa40a4: mov     x1, #0x5b                       // #91
+    0.00 :   fa40a8: bl      ad6e00 <void ad_utility::detail::adCorrectnessCheckImpl<>(bool, std::basic_string_view<char, std::char_traits<char> >, std::source_location)>
+    0.00 :   fa40ac: ldr     x0, [x19, #1080]
+    0.00 :   fa40b0: cbnz    x0, fa40e4 <ad_utility::AddCombinedRowToIdTable::flush()+0xe4>
+    0.00 :   fa40b4: adrp    x0, 2968000 <__frame_dummy_init_array_entry+0x478>
+    0.00 :   fa40b8: ldr     x0, [x0, #2144]
+    0.00 :   fa40bc: ldr     x2, [sp, #232]
+    0.00 :   fa40c0: ldr     x1, [x0]
+    0.00 :   fa40c4: subs    x2, x2, x1
+    0.00 :   fa40c8: mov     x1, #0x0                        // #0
+    0.00 :   fa40cc: b.ne    fa4934 <ad_utility::AddCombinedRowToIdTable::flush()+0x934>  // b.any
+    0.00 :   fa40d0: ldp     x29, x30, [sp, #240]
+    0.00 :   fa40d4: ldp     x19, x20, [sp, #256]
+    0.00 :   fa40d8: ldp     x21, x22, [sp, #272]
+    0.00 :   fa40dc: add     sp, sp, #0x150
+    0.00 :   fa40e0: ret
+    0.00 :   fa40e4: ldrb    w0, [x19, #440]
+    0.00 :   fa40e8: add     x1, x19, #0x28
+    0.00 :   fa40ec: add     x3, x21, #0x9c0
+    0.00 :   fa40f0: adrp    x2, 9c1000 <__stop_flags_help_cold+0x2912b7>
+    0.00 :   fa40f4: add     x2, x2, #0x8a8
+    0.00 :   fa40f8: str     x1, [sp, #24]
+    0.00 :   fa40fc: mov     x1, #0x1e                       // #30
+    0.00 :   fa4100: stp     x23, x24, [sp, #288]
+    0.00 :   fa4104: add     x21, x19, #0x1c8
+    0.00 :   fa4108: stp     x25, x26, [sp, #304]
+    0.00 :   fa410c: stp     x27, x28, [sp, #320]
+    0.00 :   fa4110: bl      ad6e00 <void ad_utility::detail::adCorrectnessCheckImpl<>(bool, std::basic_string_view<char, std::char_traits<char> >, std::source_location)>
+    0.00 :   fa4114: ldr     x26, [x19, #448]
+    0.00 :   fa4118: ldr     x28, [x19, #1080]
+    0.00 :   fa411c: add     x28, x20, x28
+    0.00 :   fa4120: tbz     w26, #0, fa4128 <ad_utility::AddCombinedRowToIdTable::flush()+0x128>
+    0.00 :   fa4124: ldr     x21, [x19, #456]
+    0.00 :   fa4128: lsr     x26, x26, #1
+    0.00 :   fa412c: lsl     x3, x28, #3
+    0.00 :   fa4130: add     x26, x26, x26, lsl #2
+    0.00 :   fa4134: add     x26, x21, x26, lsl #3
+    0.00 :   fa4138: cmp     x21, x26
+    0.00 :   fa413c: b.ne    fa4164 <ad_utility::AddCombinedRowToIdTable::flush()+0x164>  // b.any
+    0.00 :   fa4140: b       fa41a0 <ad_utility::AddCombinedRowToIdTable::flush()+0x1a0>
+    0.00 :   fa4144: b.cs    fa4158 <ad_utility::AddCombinedRowToIdTable::flush()+0x158>  // b.hs, b.nlast
+    0.00 :   fa4148: add     x22, x22, x3
+    0.00 :   fa414c: cmp     x23, x22
+    0.00 :   fa4150: b.eq    fa4158 <ad_utility::AddCombinedRowToIdTable::flush()+0x158>  // b.none
+    0.00 :   fa4154: str     x22, [x21, #24]
+    0.00 :   fa4158: add     x21, x21, #0x28
+    0.00 :   fa415c: cmp     x26, x21
+    0.00 :   fa4160: b.eq    fa41a0 <ad_utility::AddCombinedRowToIdTable::flush()+0x1a0>  // b.none
+    0.00 :   fa4164: ldp     x22, x23, [x21, #16]
+    0.00 :   fa4168: sub     x25, x23, x22
+    0.00 :   fa416c: asr     x0, x25, #3
+    0.00 :   fa4170: cmp     x28, x0
+    0.00 :   fa4174: b.ls    fa4144 <ad_utility::AddCombinedRowToIdTable::flush()+0x144>  // b.plast
+    0.00 :   fa4178: ldr     x1, [x21, #32]
+    0.00 :   fa417c: sub     x2, x28, x0
+    0.00 :   fa4180: sub     x1, x1, x23
+    0.00 :   fa4184: cmp     x2, x1, asr #3
+    0.00 :   fa4188: b.hi    fa45cc <ad_utility::AddCombinedRowToIdTable::flush()+0x5cc>  // b.pmore
+    0.00 :   fa418c: add     x2, x23, x2, lsl #3
+    0.00 :   fa4190: add     x21, x21, #0x28
+    0.00 :   fa4194: stur    x2, [x21, #-16]
+    0.00 :   fa4198: cmp     x26, x21
+    0.00 :   fa419c: b.ne    fa4164 <ad_utility::AddCombinedRowToIdTable::flush()+0x164>  // b.any
+    0.00 :   fa41a0: ldr     x22, [x19, #24]
+    0.00 :   fa41a4: str     xzr, [sp, #32]
+    0.00 :   fa41a8: str     x28, [x19, #864]
+    0.00 :   fa41ac: mov     x21, #0x0                       // #0
+    0.00 :   fa41b0: cbz     x22, fa41e4 <ad_utility::AddCombinedRowToIdTable::flush()+0x1e4>
+    0.00 :   fa41b4: add     x0, x19, #0x30
+    0.00 :   fa41b8: str     x0, [sp, #40]
+    0.00 :   fa41bc: add     x0, x19, #0xf8
+    0.00 :   fa41c0: str     x0, [sp, #48]
+    0.00 :   fa41c4: add     x0, x19, #0x1c8
+    0.00 :   fa41c8: str     x0, [sp, #72]
+    0.00 :   fa41cc: add     x0, sp, #0x68
+    0.00 :   fa41d0: str     x0, [sp, #8]
+    0.00 :   fa41d4: ldr     x0, [sp, #24]
+    0.00 :   fa41d8: ldrb    w1, [x19, #32]
+    0.00 :   fa41dc: ldrb    w0, [x0, #400]
+    0.00 :   fa41e0: tbnz    w1, #0, fa42e4 <ad_utility::AddCombinedRowToIdTable::flush()+0x2e4>
+    0.00 :   fa41e4: ldr     x0, [sp, #24]
+    0.00 :   fa41e8: ldrb    w0, [x0, #400]
+    0.00 :   fa41ec: tbz     w0, #0, fa4484 <ad_utility::AddCombinedRowToIdTable::flush()+0x484>
+    0.00 :   fa41f0: add     x0, x19, #0x30
+    0.00 :   fa41f4: add     x27, x19, #0x1c8
+    0.00 :   fa41f8: str     x0, [sp, #16]
+    0.00 :   fa41fc: add     x0, sp, #0x68
+    0.00 :   fa4200: str     x0, [sp, #8]
+    0.00 :   fa4204: ldr     x0, [sp, #24]
+    0.00 :   fa4208: ldr     x0, [x0, #168]
+    0.00 :   fa420c: cmp     x0, x22
+    0.00 :   fa4210: b.ls    fa4690 <ad_utility::AddCombinedRowToIdTable::flush()+0x690>  // b.plast
+    0.00 :   fa4214: ldr     x0, [x19, #40]
+    0.00 :   fa4218: cmp     x22, x0, lsr #1
+    0.00 :   fa421c: b.cs    fa45a4 <ad_utility::AddCombinedRowToIdTable::flush()+0x5a4>  // b.hs, b.nlast
+    0.00 :   fa4220: ldr     x2, [sp, #16]
+    0.00 :   fa4224: tbz     w0, #0, fa4230 <ad_utility::AddCombinedRowToIdTable::flush()+0x230>
+    0.00 :   fa4228: ldr     x0, [sp, #24]
+    0.00 :   fa422c: ldr     x2, [x0, #8]
+    0.00 :   fa4230: lsl     x0, x22, #4
+    0.00 :   fa4234: ldr     x1, [x19, #448]
+    0.00 :   fa4238: ldr     x24, [x2, x0]
+    0.00 :   fa423c: cmp     x21, x1, lsr #1
+    0.00 :   fa4240: b.cs    fa4668 <ad_utility::AddCombinedRowToIdTable::flush()+0x668>  // b.hs, b.nlast
+    0.00 :   fa4244: mov     x2, x27
+    0.00 :   fa4248: tbz     w1, #0, fa4250 <ad_utility::AddCombinedRowToIdTable::flush()+0x250>
+    0.00 :   fa424c: ldr     x2, [x19, #456]
+    0.00 :   fa4250: add     x0, x21, x21, lsl #2
+    0.00 :   fa4254: add     x0, x2, x0, lsl #3
+    0.00 :   fa4258: ldp     x28, x2, [x19]
+    0.00 :   fa425c: ldr     x25, [x0, #16]
+    0.00 :   fa4260: sub     x2, x2, x28
+    0.00 :   fa4264: asr     x2, x2, #3
+    0.00 :   fa4268: cmp     x21, x2
+    0.00 :   fa426c: b.cs    fa4944 <ad_utility::AddCombinedRowToIdTable::flush()+0x944>  // b.hs, b.nlast
+    0.00 :   fa4270: ldr     x26, [x19, #1032]
+    0.00 :   fa4274: add     x28, x28, x21, lsl #3
+    0.00 :   fa4278: ldr     x23, [x19, #1040]
+    0.00 :   fa427c: cmp     x26, x23
+    0.00 :   fa4280: b.ne    fa42b8 <ad_utility::AddCombinedRowToIdTable::flush()+0x2b8>  // b.any
+    0.00 :   fa4284: b       fa4420 <ad_utility::AddCombinedRowToIdTable::flush()+0x420>
+    0.00 :   fa4288: cmp     x0, #0x0
+    0.00 :   fa428c: cset    w1, ne  // ne = any
+    1.03 :   fa4290: ldr     x0, [x28]
+    0.00 :   fa4294: cmp     w1, #0x0
+    0.00 :   fa4298: cinc    x0, x0, eq      // eq = none
+    0.00 :   fa429c: str     x0, [x28]
+    0.00 :   fa42a0: ldr     x0, [x26], #24
+    5.13 :   fa42a4: ldr     x1, [sp, #104]
+    5.13 :   fa42a8: add     x0, x20, x0
+   65.64 :   fa42ac: str     x1, [x25, x0, lsl #3]
+    0.00 :   fa42b0: cmp     x23, x26
+    0.51 :   fa42b4: b.eq    fa4420 <ad_utility::AddCombinedRowToIdTable::flush()+0x420>  // b.none
+    0.00 :   fa42b8: ldr     x0, [x26, #8]
+    0.00 :   fa42bc: ldr     x0, [x24, x0, lsl #3]

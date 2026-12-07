@@ -1,0 +1,152 @@
+{
+  "A-master-folded": [
+    {
+      "wall": 211.22331479199966,
+      "cpu": 1952.140777,
+      "peak_rss": 7186857984,
+      "phases": {
+        "Parsing": 95.081,
+        "Vocabulary merge": 14.435,
+        "Local to global IDs": 13.654,
+        "SPO + SOP": 25.175,
+        "OSP + OPS": 28.89,
+        "Internal PSO + POS": 3.054,
+        "PSO + POS": 30.13
+      },
+      "triples": 608894429,
+      "index_size": 10993288641
+    },
+    {
+      "wall": 214.76183145899995,
+      "cpu": 1969.597624,
+      "peak_rss": 7503659008,
+      "phases": {
+        "Parsing": 96.43,
+        "Vocabulary merge": 14.846,
+        "Local to global IDs": 13.959,
+        "SPO + SOP": 25.794,
+        "OSP + OPS": 29.639,
+        "Internal PSO + POS": 3.033,
+        "PSO + POS": 30.88
+      },
+      "triples": 608894429,
+      "index_size": 10993288799
+    },
+    {
+      "wall": 217.63570875000005,
+      "cpu": 1962.777059,
+      "peak_rss": 7312457728,
+      "phases": {
+        "Parsing": 98.886,
+        "Vocabulary merge": 14.979,
+        "Local to global IDs": 14.098,
+        "SPO + SOP": 26.921,
+        "OSP + OPS": 30.07,
+        "Internal PSO + POS": 3.149,
+        "PSO + POS": 29.391
+      },
+      "triples": 608894429,
+      "index_size": 10993289051
+    }
+  ],
+  "B-master-split": [
+    {
+      "wall": 260.7215000420001,
+      "cpu": 2337.227407,
+      "peak_rss": 8012464128,
+      "phases": {
+        "Parsing": 98.929,
+        "Vocabulary merge": 15.562,
+        "Local to global IDs": 18.634,
+        "SPO + SOP": 36.429,
+        "OSP + OPS": 45.221,
+        "Internal PSO + POS": 3.903,
+        "PSO + POS": 40.759
+      },
+      "triples": 608894429,
+      "index_size": 11329626732
+    },
+    {
+      "wall": 253.673086625,
+      "cpu": 2320.567835,
+      "peak_rss": 8512716800,
+      "phases": {
+        "Parsing": 100.474,
+        "Vocabulary merge": 15.053,
+        "Local to global IDs": 18.543,
+        "SPO + SOP": 34.913,
+        "OSP + OPS": 40.852,
+        "Internal PSO + POS": 3.846,
+        "PSO + POS": 39.808
+      },
+      "triples": 608894429,
+      "index_size": 11329626423
+    },
+    {
+      "wall": 249.23057883399997,
+      "cpu": 2295.783296,
+      "peak_rss": 8774156288,
+      "phases": {
+        "Parsing": 97.473,
+        "Vocabulary merge": 15.015,
+        "Local to global IDs": 18.293,
+        "SPO + SOP": 34.437,
+        "OSP + OPS": 40.532,
+        "Internal PSO + POS": 3.811,
+        "PSO + POS": 39.488
+      },
+      "triples": 608894429,
+      "index_size": 11329626123
+    }
+  ],
+  "D-d1f-split": [
+    {
+      "wall": 255.8562837089994,
+      "cpu": 2365.895929,
+      "peak_rss": 7596900352,
+      "phases": {
+        "Parsing": 98.85,
+        "Vocabulary merge": 15.248,
+        "Local to global IDs": 19.62,
+        "SPO + SOP": 36.976,
+        "OSP + OPS": 38.983,
+        "Internal PSO + POS": 3.822,
+        "PSO + POS": 41.187
+      },
+      "triples": 608894429,
+      "index_size": 11145192102
+    },
+    {
+      "wall": 258.72425291699983,
+      "cpu": 2359.0962910000003,
+      "peak_rss": 7858569216,
+      "phases": {
+        "Parsing": 99.161,
+        "Vocabulary merge": 15.421,
+        "Local to global IDs": 19.858,
+        "SPO + SOP": 37.778,
+        "OSP + OPS": 39.84,
+        "Internal PSO + POS": 3.828,
+        "PSO + POS": 42.662
+      },
+      "triples": 608894429,
+      "index_size": 11145188464
+    },
+    {
+      "wall": 254.87122808299864,
+      "cpu": 2308.662218,
+      "peak_rss": 7808712704,
+      "phases": {
+        "Parsing": 97.781,
+        "Vocabulary merge": 15.872,
+        "Local to global IDs": 19.391,
+        "SPO + SOP": 37.146,
+        "OSP + OPS": 39.349,
+        "Internal PSO + POS": 3.725,
+        "PSO + POS": 41.394
+      },
+      "triples": 608894429,
+      "index_size": 11145192124
+    }
+  ]
+}

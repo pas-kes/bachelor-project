@@ -1,0 +1,50 @@
+2026-12-07 21:14:56.597 - WARN: The Linux kernel 7.0.12-linuxkit may have a bug that causes random stalls, crashes, and corrupt data on arm64, unless it contains the fix https://github.com/torvalds/linux/commit/478a1c3abebfc717db0d1281a9cdd7befafee542. The workaround is disabled via QLEVER_DISABLE_KERNEL_BUG_WORKAROUND
+2026-12-07 21:14:56.598 - INFO: [1mQLever index builder latest-master-291-gd002d3061, compiled on Wed Dec  2 13:29:27 UTC 2026 using git hash d002d30[22m
+2026-12-07 21:14:56.598 - INFO: Locale was not specified in the settings, default is en_US
+2026-12-07 21:14:56.598 - INFO: You specified "locale = en_US" and "ignore-punctuation = 0"
+2026-12-07 21:14:56.598 - INFO: You specified "num-triples-per-batch = 1,000,000", choose a lower value if the index builder runs out of memory
+2026-12-07 21:14:56.598 - INFO: By default, integers that cannot be represented by QLever will throw an exception
+2026-12-07 21:14:56.598 - INFO: Processing triples from 5 input streams ...
+2026-12-07 21:14:56.598 - INFO: Parsing input triples and creating partial vocabularies, one per batch, using 9 threads ...
+2026-12-07 21:14:59.756 - INFO: Triples parsed: 5,094,394 [average speed 1.6 M/s]
+2026-12-07 21:14:59.756 - INFO: Number of triples created (including QLever-internal ones): 5,094,394 [may contain duplicates]
+2026-12-07 21:14:59.756 - INFO: Number of partial vocabularies created: 9
+2026-12-07 21:14:59.756 - INFO: Merging partial vocabularies ...
+2026-12-07 21:14:59.757 - INFO: Merging 9 partial vocabularies (1,842,956 words in 2,830 blocks) in 9 chunks, using 9 threads, up to 15 chunks and up to 18 segments in flight ...
+2026-12-07 21:14:59.842 - INFO: Time spent by the thread behind the merge: waiting for merged blocks 69ms, committing the segments 14ms; building the segments 39ms
+2026-12-07 21:14:59.987 - INFO: Words merged: 1,214,696 [average speed 5.3 M/s] 
+2026-12-07 21:14:59.987 - INFO: Time spent by the stages behind the vocabulary merge: preparing 2 blocks 159ms, appending them 2ms, writing the ID maps 60ms; peak memory of the data behind the merge 345.7 MB (limit 1.5 GB)
+2026-12-07 21:14:59.990 - INFO: Finished writing compressed internal vocabulary, size = 21.2 MB [uncompressed = 48.9 MB, ratio = 43%]
+2026-12-07 21:14:59.990 - INFO: Number of words in external vocabulary: 1,214,696
+2026-12-07 21:14:59.995 - INFO: Converting triples from local IDs to global IDs ...
+2026-12-07 21:15:00.103 - INFO: Triples converted: 5,094,394 [average speed 47.1 M/s] 
+2026-12-07 21:15:00.397 - INFO: Creating permutations SPO and SOP ...
+2026-12-07 21:15:00.713 - INFO: Number of inputs to `uniqueView`: 5,094,394
+2026-12-07 21:15:00.713 - INFO: Number of unique elements: 5,094,176
+2026-12-07 21:15:00.713 - INFO: Triples sorted: 5,094,176 [average speed 16.2 M/s] 
+2026-12-07 21:15:00.713 - INFO: Time spent waiting for the background tasks that write the blocks of large relations: 0s
+2026-12-07 21:15:01.138 - INFO: Statistics for SPO: #relations = 634,393, #blocks = 109, #triples = 5,094,176
+2026-12-07 21:15:01.138 - INFO: Statistics for SOP: #relations = 634,393, #blocks = 109, #triples = 5,094,176
+2026-12-07 21:15:01.139 - INFO: Number of distinct patterns: 109
+2026-12-07 21:15:01.139 - INFO: Number of subjects with pattern: 634,393 [all]
+2026-12-07 21:15:01.139 - INFO: Total number of distinct subject-predicate pairs: 3,898,989
+2026-12-07 21:15:01.139 - INFO: Average number of predicates per subject: 6.1
+2026-12-07 21:15:01.139 - INFO: Average number of subjects per predicate: 88613
+2026-12-07 21:15:01.487 - INFO: Creating permutations OSP and OPS ...
+2026-12-07 21:15:01.832 - INFO: Triples sorted: 5,094,176 [average speed 14.7 M/s] 
+2026-12-07 21:15:01.833 - INFO: Time spent waiting for the background tasks that write the blocks of large relations: 0.016595s
+2026-12-07 21:15:01.846 - INFO: Statistics for OSP: #relations = 1,491,479, #blocks = 138, #triples = 5,094,176
+2026-12-07 21:15:01.846 - INFO: Statistics for OPS: #relations = 1,491,479, #blocks = 138, #triples = 5,094,176
+2026-12-07 21:15:01.847 - INFO: Adding 634,393 triples to the POS and PSO permutation for the internal `ql:has-pattern` ...
+2026-12-07 21:15:01.882 - INFO: Creating permutations PSO and POS ...
+2026-12-07 21:15:01.895 - INFO: Number of inputs to `uniqueView`: 634,393
+2026-12-07 21:15:01.895 - INFO: Number of unique elements: 634,393
+2026-12-07 21:15:01.895 - INFO: Triples sorted: 634,393 [average speed 51.4 M/s] 
+2026-12-07 21:15:01.948 - INFO: Time spent waiting for the background tasks that write the blocks of large relations: 0.004421s
+2026-12-07 21:15:01.949 - INFO: Statistics for PSO: #relations = 1, #blocks = 21, #triples = 634,393
+2026-12-07 21:15:01.949 - INFO: Statistics for POS: #relations = 1, #blocks = 21, #triples = 634,393
+2026-12-07 21:15:01.949 - INFO: Creating permutations PSO and POS ...
+2026-12-07 21:15:04.271 - INFO: Triples sorted: 5,094,176 [average speed 2.6 M/s] 
+2026-12-07 21:15:04.271 - INFO: Statistics for PSO: #relations = 44, #blocks = 192, #triples = 5,094,176
+2026-12-07 21:15:04.271 - INFO: Statistics for POS: #relations = 44, #blocks = 192, #triples = 5,094,176
+2026-12-07 21:15:04.274 - INFO: Index build completed

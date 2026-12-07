@@ -1,0 +1,122 @@
+[
+  {
+    "name": "publications-per-year",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?year (COUNT(?p) AS ?count) WHERE { ?p dblp:yearOfPublication ?year } GROUP BY ?year ORDER BY ?year"
+  },
+  {
+    "name": "authors-top-by-publications",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?a (COUNT(?p) AS ?count) WHERE { ?p dblp:authoredBy ?a } GROUP BY ?a ORDER BY DESC(?count) LIMIT 20"
+  },
+  {
+    "name": "distinct-authors-count",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(DISTINCT ?a) AS ?count) WHERE { ?p dblp:authoredBy ?a }"
+  },
+  {
+    "name": "streams-per-year-top",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?s ?year (COUNT(?p) AS ?count) WHERE { ?p dblp:publishedInStream ?s ; dblp:yearOfPublication ?year } GROUP BY ?s ?year ORDER BY DESC(?count) LIMIT 20"
+  },
+  {
+    "name": "authors-per-stream-distinct-top",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?s (COUNT(DISTINCT ?a) AS ?authors) WHERE { ?p dblp:publishedInStream ?s ; dblp:authoredBy ?a } GROUP BY ?s ORDER BY DESC(?authors) LIMIT 20"
+  },
+  {
+    "name": "coauthor-pairs-count",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { ?p dblp:authoredBy ?a1 , ?a2 FILTER(?a1 != ?a2) }"
+  },
+  {
+    "name": "first-authors-top",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?a (COUNT(?p) AS ?count) WHERE { ?p dblp:hasSignature ?sig . ?sig dblp:signatureOrdinal 1 ; dblp:signatureCreator ?a } GROUP BY ?a ORDER BY DESC(?count) LIMIT 20"
+  },
+  {
+    "name": "avg-creators-per-year",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?year (AVG(?n) AS ?avg) (MAX(?n) AS ?max) WHERE { ?p dblp:yearOfPublication ?year ; dblp:numberOfCreators ?n } GROUP BY ?year ORDER BY ?year"
+  },
+  {
+    "name": "filter-year-and-creators",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { ?p dblp:yearOfPublication ?year ; dblp:numberOfCreators ?n FILTER(YEAR(?year) >= 2015 && ?n > 5) }"
+  },
+  {
+    "name": "filter-title-contains",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { ?p dblp:title ?t FILTER(CONTAINS(LCASE(?t), \"neural\")) }"
+  },
+  {
+    "name": "optional-doi-count",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(?p) AS ?all) (COUNT(?d) AS ?withDoi) WHERE { ?p dblp:bibtexType ?type OPTIONAL { ?p dblp:doi ?d } }"
+  },
+  {
+    "name": "optional-wikidata-per-year",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?year (COUNT(?p) AS ?all) (COUNT(?w) AS ?withWikidata) WHERE { ?p dblp:yearOfPublication ?year OPTIONAL { ?p dblp:wikidata ?w } } GROUP BY ?year ORDER BY ?year"
+  },
+  {
+    "name": "minus-without-doi",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { ?p dblp:title ?t MINUS { ?p dblp:doi ?d } }"
+  },
+  {
+    "name": "exists-authors-of-large-papers",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(DISTINCT ?a) AS ?count) WHERE { ?p dblp:authoredBy ?a FILTER EXISTS { ?p dblp:numberOfCreators ?n FILTER(?n > 50) } }"
+  },
+  {
+    "name": "multi-column-join-author-stream",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { ?p1 dblp:authoredBy ?a ; dblp:publishedInStream ?s . ?p2 dblp:authoredBy ?a ; dblp:publishedInStream ?s FILTER(?p1 != ?p2) }"
+  },
+  {
+    "name": "order-by-title-limit",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?p ?t WHERE { ?p dblp:title ?t } ORDER BY ?t LIMIT 100"
+  },
+  {
+    "name": "order-by-year-creators-offset",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?p ?year ?n WHERE { ?p dblp:yearOfPublication ?year ; dblp:numberOfCreators ?n } ORDER BY DESC(?year) DESC(?n) ?p LIMIT 100 OFFSET 500000"
+  },
+  {
+    "name": "limit-offset-scan",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?p ?a WHERE { ?p dblp:authoredBy ?a } LIMIT 1000 OFFSET 3000000"
+  },
+  {
+    "name": "subquery-distinct-join-group",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?s (COUNT(?p) AS ?count) WHERE { { SELECT DISTINCT ?s WHERE { ?p dblp:publishedInStream ?s } } ?p dblp:publishedInStream ?s } GROUP BY ?s ORDER BY DESC(?count) LIMIT 10"
+  },
+  {
+    "name": "union-doi-or-wikidata-count",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { { ?p dblp:doi ?x } UNION { ?p dblp:wikidata ?x } }"
+  },
+  {
+    "name": "values-two-types-join",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?type (COUNT(?p) AS ?count) WHERE { VALUES ?type { dblp:Inproceedings dblp:Article } ?p a ?type ; dblp:authoredBy ?a } GROUP BY ?type"
+  },
+  {
+    "name": "distinct-years-sorted",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT DISTINCT ?year WHERE { ?p dblp:yearOfPublication ?year } ORDER BY ?year"
+  },
+  {
+    "name": "export-100000-rows",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?p ?t ?year WHERE { ?p dblp:title ?t ; dblp:yearOfPublication ?year } ORDER BY ?p LIMIT 100000"
+  },
+  {
+    "name": "join-author-paper-stream-count",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { ?p dblp:authoredBy ?a ; dblp:publishedInStream ?s ; dblp:yearOfPublication ?y }"
+  }
+]

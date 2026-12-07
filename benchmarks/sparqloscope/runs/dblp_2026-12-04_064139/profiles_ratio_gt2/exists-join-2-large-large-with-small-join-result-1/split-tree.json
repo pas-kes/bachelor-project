@@ -1,0 +1,205 @@
+{
+ "time": {
+  "computeResult": "238ms",
+  "total": "238ms"
+ },
+ "reps": 15,
+ "client_times": [
+  0.223923921585083,
+  0.18529272079467773,
+  0.2088937759399414,
+  0.20433425903320312,
+  0.220458984375,
+  0.2000720500946045,
+  0.19637513160705566,
+  0.18443512916564941,
+  0.18484187126159668,
+  0.1836528778076172,
+  0.18802690505981445,
+  0.18988800048828125,
+  0.18555402755737305,
+  0.20815277099609375,
+  0.24054718017578125
+ ],
+ "runtimeInformation": {
+  "meta": {
+   "query_planning": [
+    {
+     "algorithm": "dynamic-programming",
+     "budget": 1500,
+     "num_candidate_plans": 0,
+     "num_connected_subgraphs": 3,
+     "num_nodes": 1
+    }
+   ],
+   "time_query_planning": 0
+  },
+  "query_execution_tree": {
+   "cache_status": "computed",
+   "children": [
+    {
+     "cache_status": "computed",
+     "children": [
+      {
+       "cache_status": "computed",
+       "children": [
+        {
+         "cache_status": "computed",
+         "children": [
+          {
+           "cache_status": "computed",
+           "children": [
+            {
+             "cache_status": "computed",
+             "children": [],
+             "column_names": [
+              "?s",
+              "?o1"
+             ],
+             "description": "IndexScan PSO ?s <https://dblp.org/rdf/schema#publishedAsPartOf> ?o1",
+             "details": null,
+             "estimated_column_multiplicities": [
+              1.0,
+              59.81073760986328
+             ],
+             "estimated_operation_cost": 4072573,
+             "estimated_size": 4072573,
+             "estimated_total_cost": 4072573,
+             "operation_time": 5,
+             "original_operation_time": 5,
+             "original_total_time": 5,
+             "result_cols": 2,
+             "result_rows": 4072573,
+             "status": "lazily materialized completed",
+             "total_time": 5
+            },
+            {
+             "cache_status": "computed",
+             "children": [],
+             "column_names": [
+              "?s",
+              "?o2"
+             ],
+             "description": "IndexScan PSO ?s <https://dblp.org/rdf/schema#publishedInJournalVolume> ?o2",
+             "details": null,
+             "estimated_column_multiplicities": [
+              1.0,
+              4.421673774719238
+             ],
+             "estimated_operation_cost": 4529421,
+             "estimated_size": 4529421,
+             "estimated_total_cost": 4529421,
+             "operation_time": 0,
+             "original_operation_time": 0,
+             "original_total_time": 0,
+             "result_cols": 2,
+             "result_rows": 4529421,
+             "status": "lazily materialized completed",
+             "total_time": 0
+            }
+           ],
+           "column_names": [
+            "?s",
+            "?o1",
+            "?ql_internal_exists_38"
+           ],
+           "description": "Exists Join",
+           "details": null,
+           "estimated_column_multiplicities": [
+            1.0,
+            59.81073760986328,
+            1.0
+           ],
+           "estimated_operation_cost": 8601994,
+           "estimated_size": 4072573,
+           "estimated_total_cost": 17203988,
+           "operation_time": 171,
+           "original_operation_time": 171,
+           "original_total_time": 178,
+           "result_cols": 3,
+           "result_rows": 4072573,
+           "status": "lazily materialized completed",
+           "total_time": 178
+          }
+         ],
+         "column_names": [
+          "?ql_internal_exists_38",
+          "?s"
+         ],
+         "description": "Strip Columns",
+         "details": null,
+         "estimated_column_multiplicities": [
+          1.0,
+          1.0
+         ],
+         "estimated_operation_cost": 0,
+         "estimated_size": 4072573,
+         "estimated_total_cost": 17203988,
+         "operation_time": 1,
+         "original_operation_time": 1,
+         "original_total_time": 180,
+         "result_cols": 2,
+         "result_rows": 4072573,
+         "status": "lazily materialized completed",
+         "total_time": 180
+        }
+       ],
+       "column_names": [
+        "_",
+        "?s"
+       ],
+       "description": "Filter EXISTS { ?s dblp:publishedInJournalVolume ?o2 }",
+       "details": null,
+       "estimated_column_multiplicities": [
+        1.0,
+        1.0
+       ],
+       "estimated_operation_cost": 4072573,
+       "estimated_size": 4072573,
+       "estimated_total_cost": 21276561,
+       "operation_time": 57,
+       "original_operation_time": 57,
+       "original_total_time": 237,
+       "result_cols": 2,
+       "result_rows": 2150,
+       "status": "lazily materialized completed",
+       "total_time": 237
+      }
+     ],
+     "column_names": [],
+     "description": "Strip Columns",
+     "details": null,
+     "estimated_column_multiplicities": [],
+     "estimated_operation_cost": 0,
+     "estimated_size": 4072573,
+     "estimated_total_cost": 21276561,
+     "operation_time": 0,
+     "original_operation_time": 0,
+     "original_total_time": 237,
+     "result_cols": 0,
+     "result_rows": 2150,
+     "status": "lazily materialized completed",
+     "total_time": 237
+    }
+   ],
+   "column_names": [
+    "?count (U)"
+   ],
+   "description": "GroupBy (implicit)",
+   "details": null,
+   "estimated_column_multiplicities": [
+    1.0
+   ],
+   "estimated_operation_cost": 0,
+   "estimated_size": 1,
+   "estimated_total_cost": 21276561,
+   "operation_time": 0,
+   "original_operation_time": 0,
+   "original_total_time": 0,
+   "result_cols": 1,
+   "result_rows": 1,
+   "status": "fully materialized completed",
+   "total_time": 238
+  }
+ }
+}

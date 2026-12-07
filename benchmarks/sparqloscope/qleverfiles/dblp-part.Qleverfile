@@ -1,0 +1,24 @@
+# Qleverfile for the Sparqloscope runs on dblp, use with QLever CLI
+#
+# part of DBLP (116 M triples): first 100 million lines of dblp.ttl.gz, a hard link to ../dblp/dblp-100M.ttl
+
+[data]
+NAME         = dblp
+DESCRIPTION  = part of DBLP (116 M triples): first 100 million lines of dblp.ttl.gz, a hard link to ../dblp/dblp-100M.ttl
+FORMAT       = ttl
+
+[index]
+INPUT_FILES      = dblp-100M.ttl
+CAT_INPUT_FILES  = cat ${INPUT_FILES}
+SETTINGS_JSON    = { "num-triples-per-batch": 1000000 }
+STXXL_MEMORY     = 3G
+
+[server]
+PORT               = 7015
+MEMORY_FOR_QUERIES = 4G
+CACHE_MAX_SIZE     = 1G
+TIMEOUT            = 180s
+
+[runtime]
+SYSTEM = native
+IMAGE  = docker.io/adfreiburg/qlever:latest

@@ -1,0 +1,12 @@
+    94.34%  qlever-index
+            |          
+            |--8.34%--icu_74::RuleBasedCollator::doCompare(unsigned char const*, int, unsigned char const*, int, UErrorCode&) const
+            |          |          
+            |           --1.38%--icu_74::RuleBasedCollator::doCompare(unsigned char const*, int, unsigned char const*, int, UErrorCode&) const
+            |          
+            |--3.46%--bool re2::DFA::InlinedSearchLoop<false, false, true>(re2::DFA::SearchParams*)
+            |          re2::Prog::SearchDFA(std::basic_string_view<char, std::char_traits<char> >, std::basic_string_view<char, std::char_traits<char> >, re2::Prog::Anchor, re2::Prog::MatchKind, std::basic_string_view<char, std::char_traits<char> >*, bool*, re2::SparseSetT<void>*)
+            |          re2::RE2::Match(std::basic_string_view<char, std::char_traits<char> >, unsigned long, unsigned long, re2::RE2::Anchor, std::basic_string_view<char, std::char_traits<char> >*, int) const
+            |          re2::RE2::DoMatch(std::basic_string_view<char, std::char_traits<char> >, re2::RE2::Anchor, unsigned long*, re2::RE2::Arg const* const*, int) const
+[ perf record: Woken up 487 times to write data ]
+[ perf record: Captured and wrote 130.167 MB /tmp/perf.data (15955 samples) ]

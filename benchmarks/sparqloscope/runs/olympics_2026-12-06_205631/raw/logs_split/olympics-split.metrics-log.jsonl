@@ -1,0 +1,540 @@
+{"ts-ms":1796587057467,"event":"start","qid":"4750153917338392212","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:subClassOf ?o1 . ?s olympics:athlete ?o2 }"}
+{"ts-ms":1796587057472,"event":"end","qid":"4750153917338392212","status":"ok"}
+{"ts-ms":1796587058148,"event":"start","qid":"9811723267549974769","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 . ?s rdfs:subClassOf ?o2 }"}
+{"ts-ms":1796587058152,"event":"end","qid":"9811723267549974769","status":"ok"}
+{"ts-ms":1796587058801,"event":"start","qid":"11429491620657342727","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 . ?s olympics:event ?o2 }"}
+{"ts-ms":1796587058845,"event":"end","qid":"11429491620657342727","status":"ok"}
+{"ts-ms":1796587059499,"event":"start","qid":"4947436225646762407","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . ?s olympics:athlete ?o2 }"}
+{"ts-ms":1796587059542,"event":"end","qid":"4947436225646762407","status":"ok"}
+{"ts-ms":1796587060190,"event":"start","qid":"14701360317403480106","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . ?s olympics:athlete ?o2 }"}
+{"ts-ms":1796587060233,"event":"end","qid":"14701360317403480106","status":"ok"}
+{"ts-ms":1796587060888,"event":"start","qid":"8166841559304898599","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdf:type ?o1 . ?s rdfs:label ?o2 }"}
+{"ts-ms":1796587060910,"event":"end","qid":"8166841559304898599","status":"ok"}
+{"ts-ms":1796587061568,"event":"start","qid":"5350797721841507418","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . ?s olympics:games ?o2 . ?s olympics:athlete ?o3 }"}
+{"ts-ms":1796587061658,"event":"end","qid":"5350797721841507418","status":"ok"}
+{"ts-ms":1796587062314,"event":"start","qid":"12929049441444874499","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . ?b dbo:team ?c . ?c rdf:type ?d }"}
+{"ts-ms":1796587062371,"event":"end","qid":"12929049441444874499","status":"ok"}
+{"ts-ms":1796587063028,"event":"start","qid":"16579908277906373155","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:subClassOf ?o0 . ?s <http://dbpedia.org/property/location> ?o1 . ?s <http://dbpedia.org/property/year> ?o2 . ?s olympics:season ?o3 }"}
+{"ts-ms":1796587063031,"event":"end","qid":"16579908277906373155","status":"ok"}
+{"ts-ms":1796587063676,"event":"start","qid":"11066009575735227631","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?v0 rdfs:subClassOf ?v1 . ?v1 <http://dbpedia.org/property/location> ?v2 . ?v2 <http://dbpedia.org/property/year> ?v3 . ?v3 olympics:season ?v4 }"}
+{"ts-ms":1796587063679,"event":"end","qid":"11066009575735227631","status":"ok"}
+{"ts-ms":1796587064354,"event":"start","qid":"1563336113693711992","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:subClassOf ?o1 OPTIONAL { ?s olympics:athlete ?o2 } }"}
+{"ts-ms":1796587064356,"event":"end","qid":"1563336113693711992","status":"ok"}
+{"ts-ms":1796587065002,"event":"start","qid":"4762513913432020277","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 OPTIONAL { ?s rdfs:subClassOf ?o2 } }"}
+{"ts-ms":1796587065005,"event":"end","qid":"4762513913432020277","status":"ok"}
+{"ts-ms":1796587065670,"event":"start","qid":"15821155846695782650","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 OPTIONAL { ?s olympics:event ?o2 } }"}
+{"ts-ms":1796587065713,"event":"end","qid":"15821155846695782650","status":"ok"}
+{"ts-ms":1796587066373,"event":"start","qid":"11229446862356296491","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . OPTIONAL { ?s olympics:athlete ?o2 } }"}
+{"ts-ms":1796587066418,"event":"end","qid":"11229446862356296491","status":"ok"}
+{"ts-ms":1796587067082,"event":"start","qid":"1029443613790838807","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdf:type ?o1 . OPTIONAL { ?s rdfs:label ?o2 } }"}
+{"ts-ms":1796587067105,"event":"end","qid":"1029443613790838807","status":"ok"}
+{"ts-ms":1796587067746,"event":"start","qid":"12539644774329463640","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o1 . OPTIONAL { ?s rdf:type ?o2 } }"}
+{"ts-ms":1796587067769,"event":"end","qid":"12539644774329463640","status":"ok"}
+{"ts-ms":1796587068422,"event":"start","qid":"7312799787864143330","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . ?s olympics:games ?o2 . OPTIONAL { ?s olympics:athlete ?o3 } }"}
+{"ts-ms":1796587068511,"event":"end","qid":"7312799787864143330","status":"ok"}
+{"ts-ms":1796587069231,"event":"start","qid":"9200991425275998618","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . OPTIONAL { ?s olympics:games ?o2 . ?s olympics:athlete ?o3 } }"}
+{"ts-ms":1796587069320,"event":"end","qid":"9200991425275998618","status":"ok"}
+{"ts-ms":1796587069983,"event":"start","qid":"3662407011492012073","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . ?b dbo:team ?c . OPTIONAL { ?c rdf:type ?d } }"}
+{"ts-ms":1796587070041,"event":"end","qid":"3662407011492012073","status":"ok"}
+{"ts-ms":1796587070692,"event":"start","qid":"13733548855900059600","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . OPTIONAL { ?b dbo:team ?c . ?c rdf:type ?d } }"}
+{"ts-ms":1796587070744,"event":"end","qid":"13733548855900059600","status":"ok"}
+{"ts-ms":1796587071406,"event":"start","qid":"6184671692404012381","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:subClassOf ?o1 MINUS { ?s olympics:athlete ?o2 } }"}
+{"ts-ms":1796587071408,"event":"end","qid":"6184671692404012381","status":"ok"}
+{"ts-ms":1796587072070,"event":"start","qid":"11839799481538389457","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 MINUS { ?s rdfs:subClassOf ?o2 } }"}
+{"ts-ms":1796587072075,"event":"end","qid":"11839799481538389457","status":"ok"}
+{"ts-ms":1796587072733,"event":"start","qid":"1116053338349424040","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 MINUS { ?s olympics:event ?o2 } }"}
+{"ts-ms":1796587072773,"event":"end","qid":"1116053338349424040","status":"ok"}
+{"ts-ms":1796587073424,"event":"start","qid":"5335749613671923426","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . MINUS { ?s olympics:athlete ?o2 } }"}
+{"ts-ms":1796587073465,"event":"end","qid":"5335749613671923426","status":"ok"}
+{"ts-ms":1796587074121,"event":"start","qid":"12221142107436083364","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdf:type ?o1 . MINUS { ?s rdfs:label ?o2 } }"}
+{"ts-ms":1796587074143,"event":"end","qid":"12221142107436083364","status":"ok"}
+{"ts-ms":1796587074793,"event":"start","qid":"2700507208156937859","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o1 . MINUS { ?s rdf:type ?o2 } }"}
+{"ts-ms":1796587074815,"event":"end","qid":"2700507208156937859","status":"ok"}
+{"ts-ms":1796587075488,"event":"start","qid":"17803279163075901327","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . ?s olympics:games ?o2 . MINUS { ?s olympics:athlete ?o3 } }"}
+{"ts-ms":1796587075575,"event":"end","qid":"17803279163075901327","status":"ok"}
+{"ts-ms":1796587076246,"event":"start","qid":"6371488074331305538","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . MINUS { ?s olympics:games ?o2 . ?s olympics:athlete ?o3 } }"}
+{"ts-ms":1796587076334,"event":"end","qid":"6371488074331305538","status":"ok"}
+{"ts-ms":1796587076998,"event":"start","qid":"12077500914956822027","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . ?b dbo:team ?c . MINUS { ?c rdf:type ?d } }"}
+{"ts-ms":1796587077153,"event":"end","qid":"12077500914956822027","status":"ok"}
+{"ts-ms":1796587077838,"event":"start","qid":"3161253159862991207","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . MINUS { ?b dbo:team ?c . ?c rdf:type ?d } }"}
+{"ts-ms":1796587077891,"event":"end","qid":"3161253159862991207","status":"ok"}
+{"ts-ms":1796587078567,"event":"start","qid":"7514528861600854106","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:subClassOf ?o1 FILTER EXISTS { ?s olympics:athlete ?o2 } }"}
+{"ts-ms":1796587078569,"event":"end","qid":"7514528861600854106","status":"ok"}
+{"ts-ms":1796587079224,"event":"start","qid":"1913488883681235122","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 FILTER EXISTS { ?s rdfs:subClassOf ?o2 } }"}
+{"ts-ms":1796587079231,"event":"end","qid":"1913488883681235122","status":"ok"}
+{"ts-ms":1796587079883,"event":"start","qid":"6662632494663128259","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 FILTER EXISTS { ?s olympics:event ?o2 } }"}
+{"ts-ms":1796587079905,"event":"end","qid":"6662632494663128259","status":"ok"}
+{"ts-ms":1796587080567,"event":"start","qid":"2154164711988192517","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . FILTER EXISTS { ?s olympics:athlete ?o2 } }"}
+{"ts-ms":1796587080586,"event":"end","qid":"2154164711988192517","status":"ok"}
+{"ts-ms":1796587081247,"event":"start","qid":"5189856948058618241","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdf:type ?o1 . FILTER EXISTS { ?s rdfs:label ?o2 } }"}
+{"ts-ms":1796587081259,"event":"end","qid":"5189856948058618241","status":"ok"}
+{"ts-ms":1796587081901,"event":"start","qid":"13742896236699218151","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o1 . FILTER EXISTS { ?s rdf:type ?o2 } }"}
+{"ts-ms":1796587081912,"event":"end","qid":"13742896236699218151","status":"ok"}
+{"ts-ms":1796587082567,"event":"start","qid":"11016098523418324012","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . ?s olympics:games ?o2 . FILTER EXISTS { ?s olympics:athlete ?o3 } }"}
+{"ts-ms":1796587082646,"event":"end","qid":"11016098523418324012","status":"ok"}
+{"ts-ms":1796587083303,"event":"start","qid":"9326083177404615323","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . FILTER EXISTS { ?s olympics:games ?o2 . ?s olympics:athlete ?o3 } }"}
+{"ts-ms":1796587083377,"event":"end","qid":"9326083177404615323","status":"ok"}
+{"ts-ms":1796587084039,"event":"start","qid":"5366593463919050464","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . ?b dbo:team ?c . FILTER EXISTS { ?c rdf:type ?d } }"}
+{"ts-ms":1796587084213,"event":"end","qid":"5366593463919050464","status":"ok"}
+{"ts-ms":1796587084896,"event":"start","qid":"14296776266970698744","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . FILTER EXISTS { ?b dbo:team ?c . ?c rdf:type ?d } }"}
+{"ts-ms":1796587084942,"event":"end","qid":"14296776266970698744","status":"ok"}
+{"ts-ms":1796587085599,"event":"start","qid":"11466264192437383554","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { { ?s olympics:athlete ?o } UNION { ?s olympics:event ?o } }"}
+{"ts-ms":1796587085601,"event":"end","qid":"11466264192437383554","status":"ok"}
+{"ts-ms":1796587086246,"event":"start","qid":"1097400103349807357","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { { ?s olympics:event ?o1 } UNION { ?s olympics:games ?o1 } ?s olympics:athlete ?o2 }"}
+{"ts-ms":1796587086330,"event":"end","qid":"1097400103349807357","status":"ok"}
+{"ts-ms":1796587086986,"event":"start","qid":"16658341271702262172","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (COUNT(*) AS ?count) WHERE { { ?s rdf:type ?o1 } UNION { ?s dbo:team ?o1 } ?s rdfs:label ?o2 }"}
+{"ts-ms":1796587087030,"event":"end","qid":"16658341271702262172","status":"ok"}
+{"ts-ms":1796587087679,"event":"start","qid":"1553451153434292879","type":"query","client-ip":"","query":"PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> PREFIX foaf: <http://xmlns.com/foaf/0.1/> SELECT (COUNT(*) AS ?count) WHERE { { ?s foaf:age ?o1 } UNION { ?s rdf:type ?o1 } ?s foaf:gender ?o2 }"}
+{"ts-ms":1796587087722,"event":"end","qid":"1553451153434292879","status":"ok"}
+{"ts-ms":1796587088371,"event":"start","qid":"13785441383709325766","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { { ?s olympics:athlete ?o } UNION { ?s olympics:event ?o } FILTER (?s = ?o) }"}
+{"ts-ms":1796587088399,"event":"end","qid":"13785441383709325766","status":"ok"}
+{"ts-ms":1796587089059,"event":"start","qid":"8354428506076679973","type":"query","client-ip":"","query":"PREFIX foaf: <http://xmlns.com/foaf/0.1/> SELECT ?object (COUNT(?subject) AS ?count) { ?subject foaf:gender ?object } GROUP BY ?object ORDER BY DESC(?count) LIMIT 10"}
+{"ts-ms":1796587089062,"event":"end","qid":"8354428506076679973","status":"ok"}
+{"ts-ms":1796587089702,"event":"start","qid":"12987140775980450205","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT ?object (COUNT(?subject) AS ?count) { ?subject rdfs:label ?object } GROUP BY ?object ORDER BY DESC(?count) LIMIT 10"}
+{"ts-ms":1796587089717,"event":"end","qid":"12987140775980450205","status":"ok"}
+{"ts-ms":1796587090365,"event":"start","qid":"12634630753952765814","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (COUNT(?o) AS ?count) { ?s dbo:height ?o }"}
+{"ts-ms":1796587090366,"event":"end","qid":"12634630753952765814","status":"ok"}
+{"ts-ms":1796587091016,"event":"start","qid":"190111692481873407","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(?o) AS ?sum) { ?s dbo:height ?o }"}
+{"ts-ms":1796587091019,"event":"end","qid":"190111692481873407","status":"ok"}
+{"ts-ms":1796587091663,"event":"start","qid":"7862482718892233293","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (MIN(?o) AS ?min) { ?s dbo:height ?o }"}
+{"ts-ms":1796587091665,"event":"end","qid":"7862482718892233293","status":"ok"}
+{"ts-ms":1796587092317,"event":"start","qid":"8551247857247875736","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (MAX(?o) AS ?max) { ?s dbo:height ?o }"}
+{"ts-ms":1796587092319,"event":"end","qid":"8551247857247875736","status":"ok"}
+{"ts-ms":1796587092975,"event":"start","qid":"4158177090716121580","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (AVG(?o) AS ?avg) { ?s dbo:height ?o }"}
+{"ts-ms":1796587092978,"event":"end","qid":"4158177090716121580","status":"ok"}
+{"ts-ms":1796587093625,"event":"start","qid":"18200301263887574463","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(?o) AS ?count) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587093626,"event":"end","qid":"18200301263887574463","status":"ok"}
+{"ts-ms":1796587094282,"event":"start","qid":"8269323890571079203","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (MIN(?o) AS ?min) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587094285,"event":"end","qid":"8269323890571079203","status":"ok"}
+{"ts-ms":1796587094940,"event":"start","qid":"6014714974021080721","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (MAX(?o) AS ?max) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587094944,"event":"end","qid":"6014714974021080721","status":"ok"}
+{"ts-ms":1796587095601,"event":"start","qid":"17484015703443551905","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (SUM(STRLEN(?cat)) AS ?sum) { { SELECT (GROUP_CONCAT(?o; SEPARATOR=\" \") AS ?cat) { ?s rdfs:label ?o } GROUP BY ?s } }"}
+{"ts-ms":1796587095668,"event":"end","qid":"17484015703443551905","status":"ok"}
+{"ts-ms":1796587096324,"event":"start","qid":"13970012559817229098","type":"query","client-ip":"","query":"PREFIX foaf: <http://xmlns.com/foaf/0.1/> SELECT (COUNT(DISTINCT ?object) AS ?count) { ?subject foaf:gender ?object }"}
+{"ts-ms":1796587096327,"event":"end","qid":"13970012559817229098","status":"ok"}
+{"ts-ms":1796587096989,"event":"start","qid":"7211987570770856208","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(DISTINCT ?object) AS ?count) { ?subject rdfs:label ?object }"}
+{"ts-ms":1796587096995,"event":"end","qid":"7211987570770856208","status":"ok"}
+{"ts-ms":1796587097650,"event":"start","qid":"12626831178571246463","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o FILTER CONTAINS(?o, \"com\") }"}
+{"ts-ms":1796587097681,"event":"end","qid":"12626831178571246463","status":"ok"}
+{"ts-ms":1796587098343,"event":"start","qid":"6182631418206765277","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o FILTER REGEX(?o, \"com\") }"}
+{"ts-ms":1796587098375,"event":"end","qid":"6182631418206765277","status":"ok"}
+{"ts-ms":1796587099030,"event":"start","qid":"11561728604975436684","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o FILTER REGEX(?o, \"c.m\") }"}
+{"ts-ms":1796587099064,"event":"end","qid":"11561728604975436684","status":"ok"}
+{"ts-ms":1796587099712,"event":"start","qid":"16354809069991112473","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o FILTER REGEX(?o, \"^C\") }"}
+{"ts-ms":1796587099714,"event":"end","qid":"16354809069991112473","status":"ok"}
+{"ts-ms":1796587100369,"event":"start","qid":"7841598102049993263","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?object FILTER REGEX(?object, \"^Co\") }"}
+{"ts-ms":1796587100370,"event":"end","qid":"7841598102049993263","status":"ok"}
+{"ts-ms":1796587101014,"event":"start","qid":"1853044998329790405","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?object FILTER REGEX(?object, \"^Com\") }"}
+{"ts-ms":1796587101015,"event":"end","qid":"1853044998329790405","status":"ok"}
+{"ts-ms":1796587101672,"event":"start","qid":"810325826143733696","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (SUM(STRLEN(?o)) AS ?checksum) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587101704,"event":"end","qid":"810325826143733696","status":"ok"}
+{"ts-ms":1796587102357,"event":"start","qid":"6483140451120260196","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (SUM(STRLEN(STRBEFORE(?o, \"a\"))) AS ?checksum) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587102398,"event":"end","qid":"6483140451120260196","status":"ok"}
+{"ts-ms":1796587103036,"event":"start","qid":"1851831091834973071","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (SUM(STRLEN(STRAFTER(?o, \"a\"))) AS ?checksum) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587103077,"event":"end","qid":"1851831091834973071","status":"ok"}
+{"ts-ms":1796587103726,"event":"start","qid":"2115716594865647366","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> SELECT (SUM(xsd:integer(STRSTARTS(?o, \"a\"))) AS ?count) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587103758,"event":"end","qid":"2115716594865647366","status":"ok"}
+{"ts-ms":1796587104402,"event":"start","qid":"14187342749505692275","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> SELECT (SUM(xsd:integer(STRENDS(?o, \"a\"))) AS ?count) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587104434,"event":"end","qid":"14187342749505692275","status":"ok"}
+{"ts-ms":1796587105089,"event":"start","qid":"14786226379979549780","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT ?s ?o WHERE { ?s olympics:athlete ?o } LIMIT 10"}
+{"ts-ms":1796587105091,"event":"end","qid":"14786226379979549780","status":"ok"}
+{"ts-ms":1796587105736,"event":"start","qid":"11730976406602968346","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT ?s ?o WHERE { ?s olympics:athlete ?o } LIMIT 1000"}
+{"ts-ms":1796587105740,"event":"end","qid":"11730976406602968346","status":"ok"}
+{"ts-ms":1796587106385,"event":"start","qid":"2759783966591069977","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT ?s ?o WHERE { ?s olympics:athlete ?o } LIMIT 100000"}
+{"ts-ms":1796587106608,"event":"end","qid":"2759783966591069977","status":"ok"}
+{"ts-ms":1796587107606,"event":"start","qid":"7029724795502882504","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT ?s ?o WHERE { ?s olympics:athlete ?o } LIMIT 1000000"}
+{"ts-ms":1796587108209,"event":"end","qid":"7029724795502882504","status":"ok"}
+{"ts-ms":1796587109750,"event":"start","qid":"16111255919167886755","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT ?s ?o WHERE { ?s olympics:athlete ?o } LIMIT 10000000"}
+{"ts-ms":1796587110359,"event":"end","qid":"16111255919167886755","status":"ok"}
+{"ts-ms":1796587111886,"event":"start","qid":"4295401910332810414","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(?o) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587111891,"event":"end","qid":"4295401910332810414","status":"ok"}
+{"ts-ms":1796587112566,"event":"start","qid":"11449388020846710557","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(ABS(?o)) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587112569,"event":"end","qid":"11449388020846710557","status":"ok"}
+{"ts-ms":1796587113215,"event":"start","qid":"5813714418859898731","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(CEIL(?o)) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587113218,"event":"end","qid":"5813714418859898731","status":"ok"}
+{"ts-ms":1796587113868,"event":"start","qid":"10182330490756081940","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(FLOOR(?o)) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587113871,"event":"end","qid":"10182330490756081940","status":"ok"}
+{"ts-ms":1796587114527,"event":"start","qid":"17658621581044132797","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(ROUND(?o)) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587114530,"event":"end","qid":"17658621581044132797","status":"ok"}
+{"ts-ms":1796587115188,"event":"start","qid":"383190762875066530","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(?o + ?o) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587115191,"event":"end","qid":"383190762875066530","status":"ok"}
+{"ts-ms":1796587115846,"event":"start","qid":"17623410272768163452","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(?o > 0) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587115851,"event":"end","qid":"17623410272768163452","status":"ok"}
+{"ts-ms":1796587116514,"event":"start","qid":"12069852784796518464","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(?s) AS ?count) { ?s olympics:athlete ?o . FILTER (?s = ?o) }"}
+{"ts-ms":1796587116529,"event":"end","qid":"12069852784796518464","status":"ok"}
+{"ts-ms":1796587117182,"event":"start","qid":"16662350861545336140","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(?s) AS ?count) { ?s olympics:athlete ?o . FILTER (?s != ?o) }"}
+{"ts-ms":1796587117204,"event":"end","qid":"16662350861545336140","status":"ok"}
+{"ts-ms":1796587117866,"event":"start","qid":"15769904379673119521","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(?s) AS ?count) { ?s rdfs:label ?o . FILTER(LANG(?o) = \"en\") }"}
+{"ts-ms":1796587117868,"event":"end","qid":"15769904379673119521","status":"ok"}
+{"ts-ms":1796587118526,"event":"start","qid":"6182111293854761323","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796587118527,"event":"end","qid":"6182111293854761323","status":"ok"}
+{"ts-ms":1796587119176,"event":"start","qid":"10032055444081290123","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?s) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796587119177,"event":"end","qid":"10032055444081290123","status":"ok"}
+{"ts-ms":1796587119830,"event":"start","qid":"8745248082941536442","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?p) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796587119830,"event":"end","qid":"8745248082941536442","status":"ok"}
+{"ts-ms":1796587120476,"event":"start","qid":"2957966801908530647","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?o) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796587120477,"event":"end","qid":"2957966801908530647","status":"ok"}
+{"ts-ms":1796587121123,"event":"start","qid":"8503752917042469273","type":"query","client-ip":"","query":"SELECT (COUNT(?o) AS ?count) WHERE { ?s ?p ?o FILTER ISLITERAL(?o) }"}
+{"ts-ms":1796587121146,"event":"end","qid":"8503752917042469273","status":"ok"}
+{"ts-ms":1796587121802,"event":"start","qid":"8508856946048440329","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) WHERE { ?s ?p ?o FILTER ISBLANK(?s) }"}
+{"ts-ms":1796587121802,"event":"end","qid":"8508856946048440329","status":"ok"}
+{"ts-ms":1796587187647,"event":"start","qid":"17474762944375834996","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:subClassOf ?o1 . ?s olympics:athlete ?o2 }"}
+{"ts-ms":1796587187654,"event":"end","qid":"17474762944375834996","status":"ok"}
+{"ts-ms":1796587188327,"event":"start","qid":"4321242933926626234","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 . ?s rdfs:subClassOf ?o2 }"}
+{"ts-ms":1796587188330,"event":"end","qid":"4321242933926626234","status":"ok"}
+{"ts-ms":1796587188977,"event":"start","qid":"11241716247137371669","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 . ?s olympics:event ?o2 }"}
+{"ts-ms":1796587189021,"event":"end","qid":"11241716247137371669","status":"ok"}
+{"ts-ms":1796587189670,"event":"start","qid":"7400371489830521502","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . ?s olympics:athlete ?o2 }"}
+{"ts-ms":1796587189713,"event":"end","qid":"7400371489830521502","status":"ok"}
+{"ts-ms":1796587190355,"event":"start","qid":"13950613897764140419","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . ?s olympics:athlete ?o2 }"}
+{"ts-ms":1796587190398,"event":"end","qid":"13950613897764140419","status":"ok"}
+{"ts-ms":1796587191043,"event":"start","qid":"17115415541991282747","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdf:type ?o1 . ?s rdfs:label ?o2 }"}
+{"ts-ms":1796587191066,"event":"end","qid":"17115415541991282747","status":"ok"}
+{"ts-ms":1796587191705,"event":"start","qid":"5110072211345710126","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . ?s olympics:games ?o2 . ?s olympics:athlete ?o3 }"}
+{"ts-ms":1796587191795,"event":"end","qid":"5110072211345710126","status":"ok"}
+{"ts-ms":1796587192434,"event":"start","qid":"333102304298704750","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . ?b dbo:team ?c . ?c rdf:type ?d }"}
+{"ts-ms":1796587192494,"event":"end","qid":"333102304298704750","status":"ok"}
+{"ts-ms":1796587193138,"event":"start","qid":"15439457724430995235","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:subClassOf ?o0 . ?s <http://dbpedia.org/property/location> ?o1 . ?s <http://dbpedia.org/property/year> ?o2 . ?s olympics:season ?o3 }"}
+{"ts-ms":1796587193140,"event":"end","qid":"15439457724430995235","status":"ok"}
+{"ts-ms":1796587193780,"event":"start","qid":"9375995563272552160","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?v0 rdfs:subClassOf ?v1 . ?v1 <http://dbpedia.org/property/location> ?v2 . ?v2 <http://dbpedia.org/property/year> ?v3 . ?v3 olympics:season ?v4 }"}
+{"ts-ms":1796587193782,"event":"end","qid":"9375995563272552160","status":"ok"}
+{"ts-ms":1796587194412,"event":"start","qid":"18075485972042691068","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:subClassOf ?o1 OPTIONAL { ?s olympics:athlete ?o2 } }"}
+{"ts-ms":1796587194414,"event":"end","qid":"18075485972042691068","status":"ok"}
+{"ts-ms":1796587195056,"event":"start","qid":"3426107887221666644","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 OPTIONAL { ?s rdfs:subClassOf ?o2 } }"}
+{"ts-ms":1796587195059,"event":"end","qid":"3426107887221666644","status":"ok"}
+{"ts-ms":1796587195697,"event":"start","qid":"12180779193035495328","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 OPTIONAL { ?s olympics:event ?o2 } }"}
+{"ts-ms":1796587195740,"event":"end","qid":"12180779193035495328","status":"ok"}
+{"ts-ms":1796587196397,"event":"start","qid":"6934002221643159133","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . OPTIONAL { ?s olympics:athlete ?o2 } }"}
+{"ts-ms":1796587196444,"event":"end","qid":"6934002221643159133","status":"ok"}
+{"ts-ms":1796587197078,"event":"start","qid":"5181306040166154063","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdf:type ?o1 . OPTIONAL { ?s rdfs:label ?o2 } }"}
+{"ts-ms":1796587197102,"event":"end","qid":"5181306040166154063","status":"ok"}
+{"ts-ms":1796587197750,"event":"start","qid":"18104749313817471714","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o1 . OPTIONAL { ?s rdf:type ?o2 } }"}
+{"ts-ms":1796587197773,"event":"end","qid":"18104749313817471714","status":"ok"}
+{"ts-ms":1796587198431,"event":"start","qid":"6103828345831910415","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . ?s olympics:games ?o2 . OPTIONAL { ?s olympics:athlete ?o3 } }"}
+{"ts-ms":1796587198519,"event":"end","qid":"6103828345831910415","status":"ok"}
+{"ts-ms":1796587199163,"event":"start","qid":"9977827345098061580","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . OPTIONAL { ?s olympics:games ?o2 . ?s olympics:athlete ?o3 } }"}
+{"ts-ms":1796587199250,"event":"end","qid":"9977827345098061580","status":"ok"}
+{"ts-ms":1796587199900,"event":"start","qid":"13037631118879452848","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . ?b dbo:team ?c . OPTIONAL { ?c rdf:type ?d } }"}
+{"ts-ms":1796587199959,"event":"end","qid":"13037631118879452848","status":"ok"}
+{"ts-ms":1796587200596,"event":"start","qid":"5560170298922929063","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . OPTIONAL { ?b dbo:team ?c . ?c rdf:type ?d } }"}
+{"ts-ms":1796587200649,"event":"end","qid":"5560170298922929063","status":"ok"}
+{"ts-ms":1796587201304,"event":"start","qid":"1576799768064941857","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:subClassOf ?o1 MINUS { ?s olympics:athlete ?o2 } }"}
+{"ts-ms":1796587201306,"event":"end","qid":"1576799768064941857","status":"ok"}
+{"ts-ms":1796587201953,"event":"start","qid":"3427058033692484436","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 MINUS { ?s rdfs:subClassOf ?o2 } }"}
+{"ts-ms":1796587201958,"event":"end","qid":"3427058033692484436","status":"ok"}
+{"ts-ms":1796587202610,"event":"start","qid":"10259415841113551848","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 MINUS { ?s olympics:event ?o2 } }"}
+{"ts-ms":1796587202650,"event":"end","qid":"10259415841113551848","status":"ok"}
+{"ts-ms":1796587203310,"event":"start","qid":"3498150407153269049","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . MINUS { ?s olympics:athlete ?o2 } }"}
+{"ts-ms":1796587203350,"event":"end","qid":"3498150407153269049","status":"ok"}
+{"ts-ms":1796587204012,"event":"start","qid":"14237482139266737961","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdf:type ?o1 . MINUS { ?s rdfs:label ?o2 } }"}
+{"ts-ms":1796587204033,"event":"end","qid":"14237482139266737961","status":"ok"}
+{"ts-ms":1796587204689,"event":"start","qid":"10932159278392435619","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o1 . MINUS { ?s rdf:type ?o2 } }"}
+{"ts-ms":1796587204710,"event":"end","qid":"10932159278392435619","status":"ok"}
+{"ts-ms":1796587205459,"event":"start","qid":"1407844914572927175","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . ?s olympics:games ?o2 . MINUS { ?s olympics:athlete ?o3 } }"}
+{"ts-ms":1796587205548,"event":"end","qid":"1407844914572927175","status":"ok"}
+{"ts-ms":1796587206200,"event":"start","qid":"18057871171540615651","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . MINUS { ?s olympics:games ?o2 . ?s olympics:athlete ?o3 } }"}
+{"ts-ms":1796587206288,"event":"end","qid":"18057871171540615651","status":"ok"}
+{"ts-ms":1796587206956,"event":"start","qid":"5328900123460487174","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . ?b dbo:team ?c . MINUS { ?c rdf:type ?d } }"}
+{"ts-ms":1796587207113,"event":"end","qid":"5328900123460487174","status":"ok"}
+{"ts-ms":1796587207791,"event":"start","qid":"3524622051731743070","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . MINUS { ?b dbo:team ?c . ?c rdf:type ?d } }"}
+{"ts-ms":1796587207845,"event":"end","qid":"3524622051731743070","status":"ok"}
+{"ts-ms":1796587208505,"event":"start","qid":"8290502518285390978","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:subClassOf ?o1 FILTER EXISTS { ?s olympics:athlete ?o2 } }"}
+{"ts-ms":1796587208507,"event":"end","qid":"8290502518285390978","status":"ok"}
+{"ts-ms":1796587209161,"event":"start","qid":"1328176498642780198","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 FILTER EXISTS { ?s rdfs:subClassOf ?o2 } }"}
+{"ts-ms":1796587209169,"event":"end","qid":"1328176498642780198","status":"ok"}
+{"ts-ms":1796587209816,"event":"start","qid":"15781478502720663793","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 FILTER EXISTS { ?s olympics:event ?o2 } }"}
+{"ts-ms":1796587209838,"event":"end","qid":"15781478502720663793","status":"ok"}
+{"ts-ms":1796587210479,"event":"start","qid":"1537750972573216330","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . FILTER EXISTS { ?s olympics:athlete ?o2 } }"}
+{"ts-ms":1796587210498,"event":"end","qid":"1537750972573216330","status":"ok"}
+{"ts-ms":1796587211151,"event":"start","qid":"17605506243589559299","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdf:type ?o1 . FILTER EXISTS { ?s rdfs:label ?o2 } }"}
+{"ts-ms":1796587211162,"event":"end","qid":"17605506243589559299","status":"ok"}
+{"ts-ms":1796587211802,"event":"start","qid":"601160258201377901","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o1 . FILTER EXISTS { ?s rdf:type ?o2 } }"}
+{"ts-ms":1796587211813,"event":"end","qid":"601160258201377901","status":"ok"}
+{"ts-ms":1796587212452,"event":"start","qid":"1886121375767429523","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . ?s olympics:games ?o2 . FILTER EXISTS { ?s olympics:athlete ?o3 } }"}
+{"ts-ms":1796587212529,"event":"end","qid":"1886121375767429523","status":"ok"}
+{"ts-ms":1796587213182,"event":"start","qid":"13912578568328800440","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . FILTER EXISTS { ?s olympics:games ?o2 . ?s olympics:athlete ?o3 } }"}
+{"ts-ms":1796587213256,"event":"end","qid":"13912578568328800440","status":"ok"}
+{"ts-ms":1796587213902,"event":"start","qid":"17050687865209451211","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . ?b dbo:team ?c . FILTER EXISTS { ?c rdf:type ?d } }"}
+{"ts-ms":1796587214078,"event":"end","qid":"17050687865209451211","status":"ok"}
+{"ts-ms":1796587214928,"event":"start","qid":"2244537820991261031","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . FILTER EXISTS { ?b dbo:team ?c . ?c rdf:type ?d } }"}
+{"ts-ms":1796587214974,"event":"end","qid":"2244537820991261031","status":"ok"}
+{"ts-ms":1796587215636,"event":"start","qid":"51988028183450681","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { { ?s olympics:athlete ?o } UNION { ?s olympics:event ?o } }"}
+{"ts-ms":1796587215637,"event":"end","qid":"51988028183450681","status":"ok"}
+{"ts-ms":1796587216283,"event":"start","qid":"12157111822444505011","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { { ?s olympics:event ?o1 } UNION { ?s olympics:games ?o1 } ?s olympics:athlete ?o2 }"}
+{"ts-ms":1796587216367,"event":"end","qid":"12157111822444505011","status":"ok"}
+{"ts-ms":1796587217014,"event":"start","qid":"2023398249515786792","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (COUNT(*) AS ?count) WHERE { { ?s rdf:type ?o1 } UNION { ?s dbo:team ?o1 } ?s rdfs:label ?o2 }"}
+{"ts-ms":1796587217059,"event":"end","qid":"2023398249515786792","status":"ok"}
+{"ts-ms":1796587217714,"event":"start","qid":"7550279244071903515","type":"query","client-ip":"","query":"PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> PREFIX foaf: <http://xmlns.com/foaf/0.1/> SELECT (COUNT(*) AS ?count) WHERE { { ?s foaf:age ?o1 } UNION { ?s rdf:type ?o1 } ?s foaf:gender ?o2 }"}
+{"ts-ms":1796587217758,"event":"end","qid":"7550279244071903515","status":"ok"}
+{"ts-ms":1796587218407,"event":"start","qid":"4855860582672768109","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { { ?s olympics:athlete ?o } UNION { ?s olympics:event ?o } FILTER (?s = ?o) }"}
+{"ts-ms":1796587218436,"event":"end","qid":"4855860582672768109","status":"ok"}
+{"ts-ms":1796587219093,"event":"start","qid":"652791949711277171","type":"query","client-ip":"","query":"PREFIX foaf: <http://xmlns.com/foaf/0.1/> SELECT ?object (COUNT(?subject) AS ?count) { ?subject foaf:gender ?object } GROUP BY ?object ORDER BY DESC(?count) LIMIT 10"}
+{"ts-ms":1796587219095,"event":"end","qid":"652791949711277171","status":"ok"}
+{"ts-ms":1796587219743,"event":"start","qid":"915882577529615161","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT ?object (COUNT(?subject) AS ?count) { ?subject rdfs:label ?object } GROUP BY ?object ORDER BY DESC(?count) LIMIT 10"}
+{"ts-ms":1796587219761,"event":"end","qid":"915882577529615161","status":"ok"}
+{"ts-ms":1796587220405,"event":"start","qid":"7309980507589196281","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (COUNT(?o) AS ?count) { ?s dbo:height ?o }"}
+{"ts-ms":1796587220407,"event":"end","qid":"7309980507589196281","status":"ok"}
+{"ts-ms":1796587221061,"event":"start","qid":"3689332836514007818","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(?o) AS ?sum) { ?s dbo:height ?o }"}
+{"ts-ms":1796587221064,"event":"end","qid":"3689332836514007818","status":"ok"}
+{"ts-ms":1796587221701,"event":"start","qid":"8413321368280660084","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (MIN(?o) AS ?min) { ?s dbo:height ?o }"}
+{"ts-ms":1796587221704,"event":"end","qid":"8413321368280660084","status":"ok"}
+{"ts-ms":1796587222355,"event":"start","qid":"16439054340449643113","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (MAX(?o) AS ?max) { ?s dbo:height ?o }"}
+{"ts-ms":1796587222358,"event":"end","qid":"16439054340449643113","status":"ok"}
+{"ts-ms":1796587223018,"event":"start","qid":"8669685018705071525","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (AVG(?o) AS ?avg) { ?s dbo:height ?o }"}
+{"ts-ms":1796587223021,"event":"end","qid":"8669685018705071525","status":"ok"}
+{"ts-ms":1796587223672,"event":"start","qid":"3484521186538549379","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(?o) AS ?count) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587223673,"event":"end","qid":"3484521186538549379","status":"ok"}
+{"ts-ms":1796587224317,"event":"start","qid":"6016281640366470431","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (MIN(?o) AS ?min) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587224321,"event":"end","qid":"6016281640366470431","status":"ok"}
+{"ts-ms":1796587224962,"event":"start","qid":"5433632466435388699","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (MAX(?o) AS ?max) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587224966,"event":"end","qid":"5433632466435388699","status":"ok"}
+{"ts-ms":1796587225614,"event":"start","qid":"15966366308979951243","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (SUM(STRLEN(?cat)) AS ?sum) { { SELECT (GROUP_CONCAT(?o; SEPARATOR=\" \") AS ?cat) { ?s rdfs:label ?o } GROUP BY ?s } }"}
+{"ts-ms":1796587225680,"event":"end","qid":"15966366308979951243","status":"ok"}
+{"ts-ms":1796587226354,"event":"start","qid":"17797862024467943134","type":"query","client-ip":"","query":"PREFIX foaf: <http://xmlns.com/foaf/0.1/> SELECT (COUNT(DISTINCT ?object) AS ?count) { ?subject foaf:gender ?object }"}
+{"ts-ms":1796587226357,"event":"end","qid":"17797862024467943134","status":"ok"}
+{"ts-ms":1796587227011,"event":"start","qid":"16456707295985808968","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(DISTINCT ?object) AS ?count) { ?subject rdfs:label ?object }"}
+{"ts-ms":1796587227016,"event":"end","qid":"16456707295985808968","status":"ok"}
+{"ts-ms":1796587227669,"event":"start","qid":"1639348232686131625","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o FILTER CONTAINS(?o, \"com\") }"}
+{"ts-ms":1796587227700,"event":"end","qid":"1639348232686131625","status":"ok"}
+{"ts-ms":1796587228343,"event":"start","qid":"585954782339154624","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o FILTER REGEX(?o, \"com\") }"}
+{"ts-ms":1796587228377,"event":"end","qid":"585954782339154624","status":"ok"}
+{"ts-ms":1796587229037,"event":"start","qid":"11866499906395641600","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o FILTER REGEX(?o, \"c.m\") }"}
+{"ts-ms":1796587229069,"event":"end","qid":"11866499906395641600","status":"ok"}
+{"ts-ms":1796587229721,"event":"start","qid":"14544034016232280765","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o FILTER REGEX(?o, \"^C\") }"}
+{"ts-ms":1796587229722,"event":"end","qid":"14544034016232280765","status":"ok"}
+{"ts-ms":1796587230374,"event":"start","qid":"4524952974939987996","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?object FILTER REGEX(?object, \"^Co\") }"}
+{"ts-ms":1796587230375,"event":"end","qid":"4524952974939987996","status":"ok"}
+{"ts-ms":1796587231031,"event":"start","qid":"3937834217908779835","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?object FILTER REGEX(?object, \"^Com\") }"}
+{"ts-ms":1796587231032,"event":"end","qid":"3937834217908779835","status":"ok"}
+{"ts-ms":1796587231693,"event":"start","qid":"2658515996309128633","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (SUM(STRLEN(?o)) AS ?checksum) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587231724,"event":"end","qid":"2658515996309128633","status":"ok"}
+{"ts-ms":1796587232368,"event":"start","qid":"10227235192002766497","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (SUM(STRLEN(STRBEFORE(?o, \"a\"))) AS ?checksum) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587232408,"event":"end","qid":"10227235192002766497","status":"ok"}
+{"ts-ms":1796587233087,"event":"start","qid":"13753360947976942219","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (SUM(STRLEN(STRAFTER(?o, \"a\"))) AS ?checksum) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587233128,"event":"end","qid":"13753360947976942219","status":"ok"}
+{"ts-ms":1796587233778,"event":"start","qid":"6712256274166837133","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> SELECT (SUM(xsd:integer(STRSTARTS(?o, \"a\"))) AS ?count) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587233811,"event":"end","qid":"6712256274166837133","status":"ok"}
+{"ts-ms":1796587234450,"event":"start","qid":"6921475158430020288","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> SELECT (SUM(xsd:integer(STRENDS(?o, \"a\"))) AS ?count) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587234482,"event":"end","qid":"6921475158430020288","status":"ok"}
+{"ts-ms":1796587235137,"event":"start","qid":"10043477755722340380","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT ?s ?o WHERE { ?s olympics:athlete ?o } LIMIT 10"}
+{"ts-ms":1796587235138,"event":"end","qid":"10043477755722340380","status":"ok"}
+{"ts-ms":1796587235775,"event":"start","qid":"4695993241577294625","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT ?s ?o WHERE { ?s olympics:athlete ?o } LIMIT 1000"}
+{"ts-ms":1796587235779,"event":"end","qid":"4695993241577294625","status":"ok"}
+{"ts-ms":1796587236429,"event":"start","qid":"1431800195493955172","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT ?s ?o WHERE { ?s olympics:athlete ?o } LIMIT 100000"}
+{"ts-ms":1796587236649,"event":"end","qid":"1431800195493955172","status":"ok"}
+{"ts-ms":1796587237634,"event":"start","qid":"17672045773624052064","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT ?s ?o WHERE { ?s olympics:athlete ?o } LIMIT 1000000"}
+{"ts-ms":1796587238232,"event":"end","qid":"17672045773624052064","status":"ok"}
+{"ts-ms":1796587239750,"event":"start","qid":"4187819778275020624","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT ?s ?o WHERE { ?s olympics:athlete ?o } LIMIT 10000000"}
+{"ts-ms":1796587240356,"event":"end","qid":"4187819778275020624","status":"ok"}
+{"ts-ms":1796587241866,"event":"start","qid":"1502524809247353693","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(?o) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587241873,"event":"end","qid":"1502524809247353693","status":"ok"}
+{"ts-ms":1796587242538,"event":"start","qid":"15043034983771275093","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(ABS(?o)) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587242541,"event":"end","qid":"15043034983771275093","status":"ok"}
+{"ts-ms":1796587243193,"event":"start","qid":"7610631316040185209","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(CEIL(?o)) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587243196,"event":"end","qid":"7610631316040185209","status":"ok"}
+{"ts-ms":1796587243839,"event":"start","qid":"5704493381632134201","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(FLOOR(?o)) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587243841,"event":"end","qid":"5704493381632134201","status":"ok"}
+{"ts-ms":1796587244481,"event":"start","qid":"15637232146226813609","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(ROUND(?o)) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587244484,"event":"end","qid":"15637232146226813609","status":"ok"}
+{"ts-ms":1796587245130,"event":"start","qid":"10954478882522422699","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(?o + ?o) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587245133,"event":"end","qid":"10954478882522422699","status":"ok"}
+{"ts-ms":1796587245795,"event":"start","qid":"11134247129692130891","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(?o > 0) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587245800,"event":"end","qid":"11134247129692130891","status":"ok"}
+{"ts-ms":1796587246458,"event":"start","qid":"7145590134911437364","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(?s) AS ?count) { ?s olympics:athlete ?o . FILTER (?s = ?o) }"}
+{"ts-ms":1796587246473,"event":"end","qid":"7145590134911437364","status":"ok"}
+{"ts-ms":1796587247119,"event":"start","qid":"15941399430312448775","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(?s) AS ?count) { ?s olympics:athlete ?o . FILTER (?s != ?o) }"}
+{"ts-ms":1796587247141,"event":"end","qid":"15941399430312448775","status":"ok"}
+{"ts-ms":1796587247814,"event":"start","qid":"7201568874074301819","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(?s) AS ?count) { ?s rdfs:label ?o . FILTER(LANG(?o) = \"en\") }"}
+{"ts-ms":1796587247815,"event":"end","qid":"7201568874074301819","status":"ok"}
+{"ts-ms":1796587248465,"event":"start","qid":"14698115976205933269","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796587248466,"event":"end","qid":"14698115976205933269","status":"ok"}
+{"ts-ms":1796587249105,"event":"start","qid":"14715951394384052968","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?s) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796587249106,"event":"end","qid":"14715951394384052968","status":"ok"}
+{"ts-ms":1796587249750,"event":"start","qid":"9273654268927935852","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?p) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796587249750,"event":"end","qid":"9273654268927935852","status":"ok"}
+{"ts-ms":1796587250388,"event":"start","qid":"13637590739335340817","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?o) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796587250389,"event":"end","qid":"13637590739335340817","status":"ok"}
+{"ts-ms":1796587251026,"event":"start","qid":"6016872854662332506","type":"query","client-ip":"","query":"SELECT (COUNT(?o) AS ?count) WHERE { ?s ?p ?o FILTER ISLITERAL(?o) }"}
+{"ts-ms":1796587251051,"event":"end","qid":"6016872854662332506","status":"ok"}
+{"ts-ms":1796587251698,"event":"start","qid":"17303291874720553278","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) WHERE { ?s ?p ?o FILTER ISBLANK(?s) }"}
+{"ts-ms":1796587251698,"event":"end","qid":"17303291874720553278","status":"ok"}
+{"ts-ms":1796587510360,"event":"start","qid":"17464840747488767970","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:subClassOf ?o1 . ?s olympics:athlete ?o2 }"}
+{"ts-ms":1796587510366,"event":"end","qid":"17464840747488767970","status":"ok"}
+{"ts-ms":1796587511056,"event":"start","qid":"3183541821481082001","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 . ?s rdfs:subClassOf ?o2 }"}
+{"ts-ms":1796587511059,"event":"end","qid":"3183541821481082001","status":"ok"}
+{"ts-ms":1796587511701,"event":"start","qid":"12511813874153335408","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 . ?s olympics:event ?o2 }"}
+{"ts-ms":1796587511744,"event":"end","qid":"12511813874153335408","status":"ok"}
+{"ts-ms":1796587512391,"event":"start","qid":"1330530580062252380","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . ?s olympics:athlete ?o2 }"}
+{"ts-ms":1796587512434,"event":"end","qid":"1330530580062252380","status":"ok"}
+{"ts-ms":1796587513088,"event":"start","qid":"4041408795128140633","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . ?s olympics:athlete ?o2 }"}
+{"ts-ms":1796587513132,"event":"end","qid":"4041408795128140633","status":"ok"}
+{"ts-ms":1796587513773,"event":"start","qid":"13436887673864322948","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdf:type ?o1 . ?s rdfs:label ?o2 }"}
+{"ts-ms":1796587513796,"event":"end","qid":"13436887673864322948","status":"ok"}
+{"ts-ms":1796587514443,"event":"start","qid":"14821206278034717267","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . ?s olympics:games ?o2 . ?s olympics:athlete ?o3 }"}
+{"ts-ms":1796587514533,"event":"end","qid":"14821206278034717267","status":"ok"}
+{"ts-ms":1796587515193,"event":"start","qid":"7958993300967331852","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . ?b dbo:team ?c . ?c rdf:type ?d }"}
+{"ts-ms":1796587515249,"event":"end","qid":"7958993300967331852","status":"ok"}
+{"ts-ms":1796587515901,"event":"start","qid":"2711169260597671319","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:subClassOf ?o0 . ?s <http://dbpedia.org/property/location> ?o1 . ?s <http://dbpedia.org/property/year> ?o2 . ?s olympics:season ?o3 }"}
+{"ts-ms":1796587515905,"event":"end","qid":"2711169260597671319","status":"ok"}
+{"ts-ms":1796587516556,"event":"start","qid":"5452899416819977746","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?v0 rdfs:subClassOf ?v1 . ?v1 <http://dbpedia.org/property/location> ?v2 . ?v2 <http://dbpedia.org/property/year> ?v3 . ?v3 olympics:season ?v4 }"}
+{"ts-ms":1796587516559,"event":"end","qid":"5452899416819977746","status":"ok"}
+{"ts-ms":1796587517218,"event":"start","qid":"15417552371709251645","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:subClassOf ?o1 OPTIONAL { ?s olympics:athlete ?o2 } }"}
+{"ts-ms":1796587517220,"event":"end","qid":"15417552371709251645","status":"ok"}
+{"ts-ms":1796587517867,"event":"start","qid":"17170177762571396212","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 OPTIONAL { ?s rdfs:subClassOf ?o2 } }"}
+{"ts-ms":1796587517870,"event":"end","qid":"17170177762571396212","status":"ok"}
+{"ts-ms":1796587518525,"event":"start","qid":"13411545041669544828","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 OPTIONAL { ?s olympics:event ?o2 } }"}
+{"ts-ms":1796587518569,"event":"end","qid":"13411545041669544828","status":"ok"}
+{"ts-ms":1796587519204,"event":"start","qid":"17263219244586187890","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . OPTIONAL { ?s olympics:athlete ?o2 } }"}
+{"ts-ms":1796587519249,"event":"end","qid":"17263219244586187890","status":"ok"}
+{"ts-ms":1796587519902,"event":"start","qid":"11616718251828373230","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdf:type ?o1 . OPTIONAL { ?s rdfs:label ?o2 } }"}
+{"ts-ms":1796587519933,"event":"end","qid":"11616718251828373230","status":"ok"}
+{"ts-ms":1796587520591,"event":"start","qid":"17338843163833221365","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o1 . OPTIONAL { ?s rdf:type ?o2 } }"}
+{"ts-ms":1796587520615,"event":"end","qid":"17338843163833221365","status":"ok"}
+{"ts-ms":1796587521266,"event":"start","qid":"15607553682374153754","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . ?s olympics:games ?o2 . OPTIONAL { ?s olympics:athlete ?o3 } }"}
+{"ts-ms":1796587521355,"event":"end","qid":"15607553682374153754","status":"ok"}
+{"ts-ms":1796587522015,"event":"start","qid":"5109312863719575194","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . OPTIONAL { ?s olympics:games ?o2 . ?s olympics:athlete ?o3 } }"}
+{"ts-ms":1796587522103,"event":"end","qid":"5109312863719575194","status":"ok"}
+{"ts-ms":1796587522754,"event":"start","qid":"8233351594562493612","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . ?b dbo:team ?c . OPTIONAL { ?c rdf:type ?d } }"}
+{"ts-ms":1796587522811,"event":"end","qid":"8233351594562493612","status":"ok"}
+{"ts-ms":1796587523468,"event":"start","qid":"7493170710956168203","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . OPTIONAL { ?b dbo:team ?c . ?c rdf:type ?d } }"}
+{"ts-ms":1796587523522,"event":"end","qid":"7493170710956168203","status":"ok"}
+{"ts-ms":1796587524173,"event":"start","qid":"4156612497632273069","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:subClassOf ?o1 MINUS { ?s olympics:athlete ?o2 } }"}
+{"ts-ms":1796587524175,"event":"end","qid":"4156612497632273069","status":"ok"}
+{"ts-ms":1796587524827,"event":"start","qid":"14612719665501518095","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 MINUS { ?s rdfs:subClassOf ?o2 } }"}
+{"ts-ms":1796587524832,"event":"end","qid":"14612719665501518095","status":"ok"}
+{"ts-ms":1796587525577,"event":"start","qid":"8442711432785255448","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 MINUS { ?s olympics:event ?o2 } }"}
+{"ts-ms":1796587525617,"event":"end","qid":"8442711432785255448","status":"ok"}
+{"ts-ms":1796587526264,"event":"start","qid":"9289323033344563691","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . MINUS { ?s olympics:athlete ?o2 } }"}
+{"ts-ms":1796587526305,"event":"end","qid":"9289323033344563691","status":"ok"}
+{"ts-ms":1796587526966,"event":"start","qid":"2754982466312720994","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdf:type ?o1 . MINUS { ?s rdfs:label ?o2 } }"}
+{"ts-ms":1796587526988,"event":"end","qid":"2754982466312720994","status":"ok"}
+{"ts-ms":1796587527639,"event":"start","qid":"12587772578561962308","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o1 . MINUS { ?s rdf:type ?o2 } }"}
+{"ts-ms":1796587527661,"event":"end","qid":"12587772578561962308","status":"ok"}
+{"ts-ms":1796587528310,"event":"start","qid":"13545825527492331240","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . ?s olympics:games ?o2 . MINUS { ?s olympics:athlete ?o3 } }"}
+{"ts-ms":1796587528397,"event":"end","qid":"13545825527492331240","status":"ok"}
+{"ts-ms":1796587529053,"event":"start","qid":"14481904560031480927","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . MINUS { ?s olympics:games ?o2 . ?s olympics:athlete ?o3 } }"}
+{"ts-ms":1796587529139,"event":"end","qid":"14481904560031480927","status":"ok"}
+{"ts-ms":1796587529793,"event":"start","qid":"6013241318735601534","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . ?b dbo:team ?c . MINUS { ?c rdf:type ?d } }"}
+{"ts-ms":1796587529947,"event":"end","qid":"6013241318735601534","status":"ok"}
+{"ts-ms":1796587530618,"event":"start","qid":"10441568705744488583","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . MINUS { ?b dbo:team ?c . ?c rdf:type ?d } }"}
+{"ts-ms":1796587530670,"event":"end","qid":"10441568705744488583","status":"ok"}
+{"ts-ms":1796587531319,"event":"start","qid":"3030666040440023556","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:subClassOf ?o1 FILTER EXISTS { ?s olympics:athlete ?o2 } }"}
+{"ts-ms":1796587531322,"event":"end","qid":"3030666040440023556","status":"ok"}
+{"ts-ms":1796587531970,"event":"start","qid":"13906423386998544400","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 FILTER EXISTS { ?s rdfs:subClassOf ?o2 } }"}
+{"ts-ms":1796587531978,"event":"end","qid":"13906423386998544400","status":"ok"}
+{"ts-ms":1796587532633,"event":"start","qid":"11560273067199314970","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:athlete ?o1 FILTER EXISTS { ?s olympics:event ?o2 } }"}
+{"ts-ms":1796587532655,"event":"end","qid":"11560273067199314970","status":"ok"}
+{"ts-ms":1796587533300,"event":"start","qid":"6171563401064632402","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . FILTER EXISTS { ?s olympics:athlete ?o2 } }"}
+{"ts-ms":1796587533321,"event":"end","qid":"6171563401064632402","status":"ok"}
+{"ts-ms":1796587533967,"event":"start","qid":"12300470404279487464","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdf:type ?o1 . FILTER EXISTS { ?s rdfs:label ?o2 } }"}
+{"ts-ms":1796587533978,"event":"end","qid":"12300470404279487464","status":"ok"}
+{"ts-ms":1796587534635,"event":"start","qid":"985777123937081045","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o1 . FILTER EXISTS { ?s rdf:type ?o2 } }"}
+{"ts-ms":1796587534646,"event":"end","qid":"985777123937081045","status":"ok"}
+{"ts-ms":1796587535295,"event":"start","qid":"615846179243697721","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . ?s olympics:games ?o2 . FILTER EXISTS { ?s olympics:athlete ?o3 } }"}
+{"ts-ms":1796587535371,"event":"end","qid":"615846179243697721","status":"ok"}
+{"ts-ms":1796587536016,"event":"start","qid":"3666791841472890187","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { ?s olympics:event ?o1 . FILTER EXISTS { ?s olympics:games ?o2 . ?s olympics:athlete ?o3 } }"}
+{"ts-ms":1796587536091,"event":"end","qid":"3666791841472890187","status":"ok"}
+{"ts-ms":1796587536745,"event":"start","qid":"16755132521394399655","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . ?b dbo:team ?c . FILTER EXISTS { ?c rdf:type ?d } }"}
+{"ts-ms":1796587536921,"event":"end","qid":"16755132521394399655","status":"ok"}
+{"ts-ms":1796587537602,"event":"start","qid":"4342732486972539154","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> PREFIX dbo: <http://dbpedia.org/ontology/> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> SELECT (COUNT(*) AS ?count) WHERE { ?a olympics:athlete ?b . FILTER EXISTS { ?b dbo:team ?c . ?c rdf:type ?d } }"}
+{"ts-ms":1796587537648,"event":"end","qid":"4342732486972539154","status":"ok"}
+{"ts-ms":1796587538298,"event":"start","qid":"18161843581354309460","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { { ?s olympics:athlete ?o } UNION { ?s olympics:event ?o } }"}
+{"ts-ms":1796587538300,"event":"end","qid":"18161843581354309460","status":"ok"}
+{"ts-ms":1796587538971,"event":"start","qid":"297410564691162866","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { { ?s olympics:event ?o1 } UNION { ?s olympics:games ?o1 } ?s olympics:athlete ?o2 }"}
+{"ts-ms":1796587539055,"event":"end","qid":"297410564691162866","status":"ok"}
+{"ts-ms":1796587539704,"event":"start","qid":"1987273955892083654","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (COUNT(*) AS ?count) WHERE { { ?s rdf:type ?o1 } UNION { ?s dbo:team ?o1 } ?s rdfs:label ?o2 }"}
+{"ts-ms":1796587539748,"event":"end","qid":"1987273955892083654","status":"ok"}
+{"ts-ms":1796587540399,"event":"start","qid":"8750354184891089047","type":"query","client-ip":"","query":"PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> PREFIX foaf: <http://xmlns.com/foaf/0.1/> SELECT (COUNT(*) AS ?count) WHERE { { ?s foaf:age ?o1 } UNION { ?s rdf:type ?o1 } ?s foaf:gender ?o2 }"}
+{"ts-ms":1796587540442,"event":"end","qid":"8750354184891089047","status":"ok"}
+{"ts-ms":1796587541098,"event":"start","qid":"18124452199315194967","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(*) AS ?count) WHERE { { ?s olympics:athlete ?o } UNION { ?s olympics:event ?o } FILTER (?s = ?o) }"}
+{"ts-ms":1796587541128,"event":"end","qid":"18124452199315194967","status":"ok"}
+{"ts-ms":1796587541776,"event":"start","qid":"15940219813426432451","type":"query","client-ip":"","query":"PREFIX foaf: <http://xmlns.com/foaf/0.1/> SELECT ?object (COUNT(?subject) AS ?count) { ?subject foaf:gender ?object } GROUP BY ?object ORDER BY DESC(?count) LIMIT 10"}
+{"ts-ms":1796587541781,"event":"end","qid":"15940219813426432451","status":"ok"}
+{"ts-ms":1796587542430,"event":"start","qid":"1575139038140464837","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT ?object (COUNT(?subject) AS ?count) { ?subject rdfs:label ?object } GROUP BY ?object ORDER BY DESC(?count) LIMIT 10"}
+{"ts-ms":1796587542447,"event":"end","qid":"1575139038140464837","status":"ok"}
+{"ts-ms":1796587543083,"event":"start","qid":"9663405023398315733","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (COUNT(?o) AS ?count) { ?s dbo:height ?o }"}
+{"ts-ms":1796587543084,"event":"end","qid":"9663405023398315733","status":"ok"}
+{"ts-ms":1796587543726,"event":"start","qid":"15349092607608908247","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(?o) AS ?sum) { ?s dbo:height ?o }"}
+{"ts-ms":1796587543729,"event":"end","qid":"15349092607608908247","status":"ok"}
+{"ts-ms":1796587544379,"event":"start","qid":"14617675455873249981","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (MIN(?o) AS ?min) { ?s dbo:height ?o }"}
+{"ts-ms":1796587544382,"event":"end","qid":"14617675455873249981","status":"ok"}
+{"ts-ms":1796587545036,"event":"start","qid":"1902528920793306374","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (MAX(?o) AS ?max) { ?s dbo:height ?o }"}
+{"ts-ms":1796587545039,"event":"end","qid":"1902528920793306374","status":"ok"}
+{"ts-ms":1796587545682,"event":"start","qid":"2599904971872707483","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (AVG(?o) AS ?avg) { ?s dbo:height ?o }"}
+{"ts-ms":1796587545686,"event":"end","qid":"2599904971872707483","status":"ok"}
+{"ts-ms":1796587546335,"event":"start","qid":"15553142516225616185","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(?o) AS ?count) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587546336,"event":"end","qid":"15553142516225616185","status":"ok"}
+{"ts-ms":1796587546988,"event":"start","qid":"17107173595403337489","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (MIN(?o) AS ?min) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587546992,"event":"end","qid":"17107173595403337489","status":"ok"}
+{"ts-ms":1796587547637,"event":"start","qid":"2139503243986966927","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (MAX(?o) AS ?max) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587547640,"event":"end","qid":"2139503243986966927","status":"ok"}
+{"ts-ms":1796587548289,"event":"start","qid":"16204453360745566248","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (SUM(STRLEN(?cat)) AS ?sum) { { SELECT (GROUP_CONCAT(?o; SEPARATOR=\" \") AS ?cat) { ?s rdfs:label ?o } GROUP BY ?s } }"}
+{"ts-ms":1796587548358,"event":"end","qid":"16204453360745566248","status":"ok"}
+{"ts-ms":1796587549012,"event":"start","qid":"15024318212211141380","type":"query","client-ip":"","query":"PREFIX foaf: <http://xmlns.com/foaf/0.1/> SELECT (COUNT(DISTINCT ?object) AS ?count) { ?subject foaf:gender ?object }"}
+{"ts-ms":1796587549015,"event":"end","qid":"15024318212211141380","status":"ok"}
+{"ts-ms":1796587549661,"event":"start","qid":"10503837096024712374","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(DISTINCT ?object) AS ?count) { ?subject rdfs:label ?object }"}
+{"ts-ms":1796587549667,"event":"end","qid":"10503837096024712374","status":"ok"}
+{"ts-ms":1796587550319,"event":"start","qid":"7588018820062771400","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o FILTER CONTAINS(?o, \"com\") }"}
+{"ts-ms":1796587550350,"event":"end","qid":"7588018820062771400","status":"ok"}
+{"ts-ms":1796587551012,"event":"start","qid":"12770417336281749210","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o FILTER REGEX(?o, \"com\") }"}
+{"ts-ms":1796587551045,"event":"end","qid":"12770417336281749210","status":"ok"}
+{"ts-ms":1796587551707,"event":"start","qid":"6186113213546342904","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o FILTER REGEX(?o, \"c.m\") }"}
+{"ts-ms":1796587551740,"event":"end","qid":"6186113213546342904","status":"ok"}
+{"ts-ms":1796587552410,"event":"start","qid":"15102778984355858304","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?o FILTER REGEX(?o, \"^C\") }"}
+{"ts-ms":1796587552411,"event":"end","qid":"15102778984355858304","status":"ok"}
+{"ts-ms":1796587553074,"event":"start","qid":"7240618160753695534","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?object FILTER REGEX(?object, \"^Co\") }"}
+{"ts-ms":1796587553075,"event":"end","qid":"7240618160753695534","status":"ok"}
+{"ts-ms":1796587553737,"event":"start","qid":"2996551901311833908","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(*) AS ?count) WHERE { ?s rdfs:label ?object FILTER REGEX(?object, \"^Com\") }"}
+{"ts-ms":1796587553738,"event":"end","qid":"2996551901311833908","status":"ok"}
+{"ts-ms":1796587554396,"event":"start","qid":"7431722887050122096","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (SUM(STRLEN(?o)) AS ?checksum) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587554428,"event":"end","qid":"7431722887050122096","status":"ok"}
+{"ts-ms":1796587555086,"event":"start","qid":"13013955336954233041","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (SUM(STRLEN(STRBEFORE(?o, \"a\"))) AS ?checksum) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587555126,"event":"end","qid":"13013955336954233041","status":"ok"}
+{"ts-ms":1796587555782,"event":"start","qid":"2762871065080529998","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (SUM(STRLEN(STRAFTER(?o, \"a\"))) AS ?checksum) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587555823,"event":"end","qid":"2762871065080529998","status":"ok"}
+{"ts-ms":1796587556476,"event":"start","qid":"3376133208553484306","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> SELECT (SUM(xsd:integer(STRSTARTS(?o, \"a\"))) AS ?count) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587556508,"event":"end","qid":"3376133208553484306","status":"ok"}
+{"ts-ms":1796587557168,"event":"start","qid":"1063735927682920575","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> SELECT (SUM(xsd:integer(STRENDS(?o, \"a\"))) AS ?count) { ?s rdfs:label ?o }"}
+{"ts-ms":1796587557200,"event":"end","qid":"1063735927682920575","status":"ok"}
+{"ts-ms":1796587557885,"event":"start","qid":"18428835466171173049","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT ?s ?o WHERE { ?s olympics:athlete ?o } LIMIT 10"}
+{"ts-ms":1796587557886,"event":"end","qid":"18428835466171173049","status":"ok"}
+{"ts-ms":1796587558524,"event":"start","qid":"4689394699421265681","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT ?s ?o WHERE { ?s olympics:athlete ?o } LIMIT 1000"}
+{"ts-ms":1796587558527,"event":"end","qid":"4689394699421265681","status":"ok"}
+{"ts-ms":1796587559168,"event":"start","qid":"263075397441413745","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT ?s ?o WHERE { ?s olympics:athlete ?o } LIMIT 100000"}
+{"ts-ms":1796587559389,"event":"end","qid":"263075397441413745","status":"ok"}
+{"ts-ms":1796587560413,"event":"start","qid":"12999088143819544009","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT ?s ?o WHERE { ?s olympics:athlete ?o } LIMIT 1000000"}
+{"ts-ms":1796587561015,"event":"end","qid":"12999088143819544009","status":"ok"}
+{"ts-ms":1796587562554,"event":"start","qid":"10194042872084190233","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT ?s ?o WHERE { ?s olympics:athlete ?o } LIMIT 10000000"}
+{"ts-ms":1796587563163,"event":"end","qid":"10194042872084190233","status":"ok"}
+{"ts-ms":1796587564656,"event":"start","qid":"11416145120730572234","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(?o) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587564663,"event":"end","qid":"11416145120730572234","status":"ok"}
+{"ts-ms":1796587565346,"event":"start","qid":"2288055990740135268","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(ABS(?o)) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587565349,"event":"end","qid":"2288055990740135268","status":"ok"}
+{"ts-ms":1796587565992,"event":"start","qid":"2176808625520598832","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(CEIL(?o)) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587565995,"event":"end","qid":"2176808625520598832","status":"ok"}
+{"ts-ms":1796587566647,"event":"start","qid":"7301771312441370471","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(FLOOR(?o)) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587566650,"event":"end","qid":"7301771312441370471","status":"ok"}
+{"ts-ms":1796587567302,"event":"start","qid":"14679107223048390032","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(ROUND(?o)) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587567305,"event":"end","qid":"14679107223048390032","status":"ok"}
+{"ts-ms":1796587567960,"event":"start","qid":"12795034209666601571","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(?o + ?o) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587567963,"event":"end","qid":"12795034209666601571","status":"ok"}
+{"ts-ms":1796587568615,"event":"start","qid":"1577410643224979009","type":"query","client-ip":"","query":"PREFIX dbo: <http://dbpedia.org/ontology/> SELECT (SUM(?o > 0) AS ?sum) WHERE { ?s dbo:height ?o }"}
+{"ts-ms":1796587568621,"event":"end","qid":"1577410643224979009","status":"ok"}
+{"ts-ms":1796587569267,"event":"start","qid":"16103715660435116084","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(?s) AS ?count) { ?s olympics:athlete ?o . FILTER (?s = ?o) }"}
+{"ts-ms":1796587569282,"event":"end","qid":"16103715660435116084","status":"ok"}
+{"ts-ms":1796587569928,"event":"start","qid":"14708481861365428794","type":"query","client-ip":"","query":"PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/> SELECT (COUNT(?s) AS ?count) { ?s olympics:athlete ?o . FILTER (?s != ?o) }"}
+{"ts-ms":1796587569950,"event":"end","qid":"14708481861365428794","status":"ok"}
+{"ts-ms":1796587570616,"event":"start","qid":"7843005811443408943","type":"query","client-ip":"","query":"PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> SELECT (COUNT(?s) AS ?count) { ?s rdfs:label ?o . FILTER(LANG(?o) = \"en\") }"}
+{"ts-ms":1796587570620,"event":"end","qid":"7843005811443408943","status":"ok"}
+{"ts-ms":1796587571268,"event":"start","qid":"12535837278680983976","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796587571269,"event":"end","qid":"12535837278680983976","status":"ok"}
+{"ts-ms":1796587571914,"event":"start","qid":"4755701456224058518","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?s) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796587571914,"event":"end","qid":"4755701456224058518","status":"ok"}
+{"ts-ms":1796587572576,"event":"start","qid":"13858549517856752517","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?p) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796587572576,"event":"end","qid":"13858549517856752517","status":"ok"}
+{"ts-ms":1796587573226,"event":"start","qid":"860725353129504755","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?o) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796587573227,"event":"end","qid":"860725353129504755","status":"ok"}
+{"ts-ms":1796587573873,"event":"start","qid":"15488756072175823797","type":"query","client-ip":"","query":"SELECT (COUNT(?o) AS ?count) WHERE { ?s ?p ?o FILTER ISLITERAL(?o) }"}
+{"ts-ms":1796587573895,"event":"end","qid":"15488756072175823797","status":"ok"}
+{"ts-ms":1796587574548,"event":"start","qid":"13957060428105634890","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) WHERE { ?s ?p ?o FILTER ISBLANK(?s) }"}
+{"ts-ms":1796587574549,"event":"end","qid":"13957060428105634890","status":"ok"}

@@ -1,0 +1,272 @@
+{
+ "time": {
+  "computeResult": "27ms",
+  "total": "28ms"
+ },
+ "reps": 82,
+ "client_times": [
+  0.05592083930969238,
+  0.033087968826293945,
+  0.035346269607543945,
+  0.028454065322875977,
+  0.029254913330078125,
+  0.03624892234802246,
+  0.029114961624145508,
+  0.0293118953704834,
+  0.03828597068786621,
+  0.0286099910736084,
+  0.031614065170288086,
+  0.0356447696685791,
+  0.028783798217773438,
+  0.028914928436279297,
+  0.029008865356445312,
+  0.03716588020324707,
+  0.029007911682128906,
+  0.035243988037109375,
+  0.02870917320251465,
+  0.028982877731323242,
+  0.028728008270263672,
+  0.04178023338317871,
+  0.029526948928833008,
+  0.030332088470458984,
+  0.034787893295288086,
+  0.028827905654907227,
+  0.02928900718688965,
+  0.03869986534118652,
+  0.02921581268310547,
+  0.032876014709472656,
+  0.03727102279663086,
+  0.0304262638092041,
+  0.030129194259643555,
+  0.03711104393005371,
+  0.028940200805664062,
+  0.03221607208251953,
+  0.036829233169555664,
+  0.029571056365966797,
+  0.03630805015563965,
+  0.03079390525817871,
+  0.02941417694091797,
+  0.03518271446228027,
+  0.03218698501586914,
+  0.029006004333496094,
+  0.02953505516052246,
+  0.0374300479888916,
+  0.029378652572631836,
+  0.029599905014038086,
+  0.03850603103637695,
+  0.028867244720458984,
+  0.03125572204589844,
+  0.03597402572631836,
+  0.029083967208862305,
+  0.029304027557373047,
+  0.035929203033447266,
+  0.02935504913330078,
+  0.03386998176574707,
+  0.03944873809814453,
+  0.030540943145751953,
+  0.03284502029418945,
+  0.03228497505187988,
+  0.02945423126220703,
+  0.030023813247680664,
+  0.03974294662475586,
+  0.030320167541503906,
+  0.044415950775146484,
+  0.02900099754333496,
+  0.02878737449645996,
+  0.0390019416809082,
+  0.029016971588134766,
+  0.03109121322631836,
+  0.037867069244384766,
+  0.029574155807495117,
+  0.029072999954223633,
+  0.03950691223144531,
+  0.028850793838500977,
+  0.029248952865600586,
+  0.038780927658081055,
+  0.029307842254638672,
+  0.030303001403808594,
+  0.03817582130432129,
+  0.029185056686401367
+ ],
+ "runtimeInformation": {
+  "meta": {
+   "query_planning": [
+    {
+     "algorithm": "dynamic-programming",
+     "budget": 1500,
+     "num_candidate_plans": 0,
+     "num_connected_subgraphs": 3,
+     "num_nodes": 1
+    }
+   ],
+   "time_query_planning": 0
+  },
+  "query_execution_tree": {
+   "cache_status": "computed",
+   "children": [
+    {
+     "cache_status": "computed",
+     "children": [
+      {
+       "cache_status": "computed",
+       "children": [
+        {
+         "cache_status": "computed",
+         "children": [
+          {
+           "cache_status": "computed",
+           "children": [
+            {
+             "cache_status": "computed",
+             "children": [],
+             "column_names": [
+              "?s",
+              "?o1"
+             ],
+             "description": "IndexScan PSO ?s <https://dblp.org/rdf/schema#publishedAsPartOf> ?o1",
+             "details": null,
+             "estimated_column_multiplicities": [
+              1.0,
+              59.81073760986328
+             ],
+             "estimated_operation_cost": 4072573,
+             "estimated_size": 4072573,
+             "estimated_total_cost": 4072573,
+             "operation_time": 1,
+             "original_operation_time": 1,
+             "original_total_time": 1,
+             "result_cols": 2,
+             "result_rows": 4072573,
+             "status": "lazily materialized completed",
+             "total_time": 1
+            },
+            {
+             "cache_status": "computed",
+             "children": [],
+             "column_names": [
+              "?s",
+              "?o2"
+             ],
+             "description": "IndexScan PSO ?s <https://dblp.org/rdf/schema#publishedInJournalVolume> ?o2",
+             "details": null,
+             "estimated_column_multiplicities": [
+              1.0,
+              4.421673774719238
+             ],
+             "estimated_operation_cost": 4529421,
+             "estimated_size": 4529421,
+             "estimated_total_cost": 4529421,
+             "operation_time": 0,
+             "original_operation_time": 0,
+             "original_total_time": 0,
+             "result_cols": 2,
+             "result_rows": 4529421,
+             "status": "lazily materialized completed",
+             "total_time": 0
+            }
+           ],
+           "column_names": [
+            "?s",
+            "?o1",
+            "?ql_internal_exists_168"
+           ],
+           "description": "Exists Join",
+           "details": null,
+           "estimated_column_multiplicities": [
+            1.0,
+            59.81073760986328,
+            1.0
+           ],
+           "estimated_operation_cost": 8601994,
+           "estimated_size": 4072573,
+           "estimated_total_cost": 17203988,
+           "operation_time": 17,
+           "original_operation_time": 17,
+           "original_total_time": 19,
+           "result_cols": 3,
+           "result_rows": 4072573,
+           "status": "lazily materialized completed",
+           "total_time": 19
+          }
+         ],
+         "column_names": [
+          "?ql_internal_exists_168",
+          "?s"
+         ],
+         "description": "Strip Columns",
+         "details": null,
+         "estimated_column_multiplicities": [
+          1.0,
+          1.0
+         ],
+         "estimated_operation_cost": 0,
+         "estimated_size": 4072573,
+         "estimated_total_cost": 17203988,
+         "operation_time": 0,
+         "original_operation_time": 0,
+         "original_total_time": 19,
+         "result_cols": 2,
+         "result_rows": 4072573,
+         "status": "lazily materialized completed",
+         "total_time": 19
+        }
+       ],
+       "column_names": [
+        "_",
+        "?s"
+       ],
+       "description": "Filter EXISTS { ?s dblp:publishedInJournalVolume ?o2 }",
+       "details": null,
+       "estimated_column_multiplicities": [
+        1.0,
+        1.0
+       ],
+       "estimated_operation_cost": 4072573,
+       "estimated_size": 4072573,
+       "estimated_total_cost": 21276561,
+       "operation_time": 7,
+       "original_operation_time": 7,
+       "original_total_time": 27,
+       "result_cols": 2,
+       "result_rows": 2150,
+       "status": "lazily materialized completed",
+       "total_time": 27
+      }
+     ],
+     "column_names": [],
+     "description": "Strip Columns",
+     "details": null,
+     "estimated_column_multiplicities": [],
+     "estimated_operation_cost": 0,
+     "estimated_size": 4072573,
+     "estimated_total_cost": 21276561,
+     "operation_time": 0,
+     "original_operation_time": 0,
+     "original_total_time": 27,
+     "result_cols": 0,
+     "result_rows": 2150,
+     "status": "lazily materialized completed",
+     "total_time": 27
+    }
+   ],
+   "column_names": [
+    "?count (U)"
+   ],
+   "description": "GroupBy (implicit)",
+   "details": null,
+   "estimated_column_multiplicities": [
+    1.0
+   ],
+   "estimated_operation_cost": 0,
+   "estimated_size": 1,
+   "estimated_total_cost": 21276561,
+   "operation_time": 0,
+   "original_operation_time": 0,
+   "original_total_time": 0,
+   "result_cols": 1,
+   "result_rows": 1,
+   "status": "fully materialized completed",
+   "total_time": 27
+  }
+ }
+}

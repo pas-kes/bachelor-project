@@ -1,0 +1,122 @@
+{
+ "time": {
+  "computeResult": "861ms",
+  "total": "862ms"
+ },
+ "reps": 4,
+ "client_times": [
+  0.8056960105895996,
+  0.7845737934112549,
+  0.7603421211242676,
+  0.8637681007385254
+ ],
+ "runtimeInformation": {
+  "meta": {
+   "query_planning": [
+    {
+     "algorithm": "dynamic-programming",
+     "budget": 1500,
+     "num_candidate_plans": 0,
+     "num_connected_subgraphs": 3,
+     "num_nodes": 1
+    }
+   ],
+   "time_query_planning": 0
+  },
+  "query_execution_tree": {
+   "cache_status": "computed",
+   "children": [
+    {
+     "cache_status": "computed",
+     "children": [
+      {
+       "cache_status": "computed",
+       "children": [
+        {
+         "cache_status": "computed",
+         "children": [],
+         "column_names": [
+          "?s",
+          "?o"
+         ],
+         "description": "IndexScan PSO ?s <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?o",
+         "details": null,
+         "estimated_column_multiplicities": [
+          1.9826401472091675,
+          3152649.25
+         ],
+         "estimated_operation_cost": 132411268,
+         "estimated_size": 132411268,
+         "estimated_total_cost": 132411268,
+         "operation_time": 4,
+         "original_operation_time": 4,
+         "original_total_time": 4,
+         "result_cols": 2,
+         "result_rows": 132411268,
+         "status": "lazily materialized completed",
+         "total_time": 4
+        }
+       ],
+       "column_names": [
+        "?s",
+        "?o"
+       ],
+       "description": "Filter (?s != ?o)",
+       "details": null,
+       "estimated_column_multiplicities": [
+        1.9826401472091675,
+        3152649.25
+       ],
+       "estimated_operation_cost": 264822536,
+       "estimated_size": 132411268,
+       "estimated_total_cost": 397233804,
+       "operation_time": 782,
+       "original_operation_time": 782,
+       "original_total_time": 787,
+       "result_cols": 2,
+       "result_rows": 26122311,
+       "status": "lazily materialized completed",
+       "total_time": 787
+      }
+     ],
+     "column_names": [
+      "?s"
+     ],
+     "description": "Strip Columns",
+     "details": null,
+     "estimated_column_multiplicities": [
+      1.9826401472091675
+     ],
+     "estimated_operation_cost": 0,
+     "estimated_size": 132411268,
+     "estimated_total_cost": 397233804,
+     "operation_time": 1,
+     "original_operation_time": 1,
+     "original_total_time": 788,
+     "result_cols": 1,
+     "result_rows": 26122311,
+     "status": "lazily materialized completed",
+     "total_time": 788
+    }
+   ],
+   "column_names": [
+    "?count (U)"
+   ],
+   "description": "GroupBy (implicit)",
+   "details": null,
+   "estimated_column_multiplicities": [
+    1.0
+   ],
+   "estimated_operation_cost": 0,
+   "estimated_size": 1,
+   "estimated_total_cost": 397233804,
+   "operation_time": 72,
+   "original_operation_time": 72,
+   "original_total_time": 861,
+   "result_cols": 1,
+   "result_rows": 1,
+   "status": "lazily materialized completed",
+   "total_time": 861
+  }
+ }
+}

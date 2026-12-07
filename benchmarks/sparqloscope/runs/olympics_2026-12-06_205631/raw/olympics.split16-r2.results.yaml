@@ -1,0 +1,1636 @@
+name: Olympics
+description: Olympics benchmark ran using qlever benchmark-queries
+queries:
+- name: join-2-small-large [JOIN of a small and a large predicate]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s rdfs:subClassOf ?o1 .
+      ?s olympics:athlete ?o2 .
+    }
+  runtime_info:
+    client_time: 0.015867948532104492
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"0"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: join-2-large-small [JOIN of a large and a small predicate]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s olympics:athlete ?o1 .
+      ?s rdfs:subClassOf ?o2 .
+    }
+  runtime_info:
+    client_time: 0.012142181396484375
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"0"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: join-2-large-large [JOIN of two large predicates]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s olympics:athlete ?o1 .
+      ?s olympics:event ?o2 .
+    }
+  runtime_info:
+    client_time: 0.014690876007080078
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"269625"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: join-2-largest-result [JOIN of two predicates with the largest possible result]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s olympics:event ?o1 .
+      ?s olympics:athlete ?o2 .
+    }
+  runtime_info:
+    client_time: 0.014960050582885742
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"269625"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: join-2-large-large-with-large-result [JOIN of two large predicates with a
+    reasonably large result]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s olympics:event ?o1 .
+      ?s olympics:athlete ?o2 .
+    }
+  runtime_info:
+    client_time: 0.0153350830078125
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"269625"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: join-2-large-large-with-small-result [JOIN of two large predicates with a
+    small result]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s rdf:type ?o1 .
+      ?s rdfs:label ?o2 .
+    }
+  runtime_info:
+    client_time: 0.01313471794128418
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"136793"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: join-3-star-largest-sum-of-join-sizes [JOIN star of three large predicates
+    with the largest sum of join sizes]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s olympics:event ?o1 .
+      ?s olympics:games ?o2 .
+      ?s olympics:athlete ?o3 .
+    }
+  runtime_info:
+    client_time: 0.019588708877563477
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"269625"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: join-3-chain-largest-sum-of-join-sizes [JOIN chain of three large predicates
+    with the largest sum of join sizes]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?a olympics:athlete ?b .
+      ?b dbo:team ?c .
+      ?c rdf:type ?d .
+    }
+  runtime_info:
+    client_time: 0.02378392219543457
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"286872"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: join-xlarge-star-on-small-predicates [JOIN star of many small predicates]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s rdfs:subClassOf ?o0 .
+      ?s <http://dbpedia.org/property/location> ?o1 .
+      ?s <http://dbpedia.org/property/year> ?o2 .
+      ?s olympics:season ?o3 .
+    }
+  runtime_info:
+    client_time: 0.013458728790283203
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"0"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: join-xlarge-chain-on-small-predicates [JOIN chain of many small predicates]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?v0 rdfs:subClassOf ?v1 .
+      ?v1 <http://dbpedia.org/property/location> ?v2 .
+      ?v2 <http://dbpedia.org/property/year> ?v3 .
+      ?v3 olympics:season ?v4 .
+    }
+  runtime_info:
+    client_time: 0.011471271514892578
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"0"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: optional-join-small-large [OPTIONAL JOIN of a small and a large predicate]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s rdfs:subClassOf ?o1 .
+      OPTIONAL {
+        ?s olympics:athlete ?o2 .
+      }
+    }
+  runtime_info:
+    client_time: 0.01137089729309082
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"765"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: optional-join-large-small [OPTIONAL JOIN of a large and a small predicate]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s olympics:athlete ?o1 .
+      OPTIONAL {
+        ?s rdfs:subClassOf ?o2 .
+      }
+    }
+  runtime_info:
+    client_time: 0.01262974739074707
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"269625"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: optional-join-large-large [OPTIONAL JOIN of two large predicates]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s olympics:athlete ?o1 .
+      OPTIONAL {
+        ?s olympics:event ?o2 .
+      }
+    }
+  runtime_info:
+    client_time: 0.019596099853515625
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"269625"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: optional-join-2-large-large-with-large-result [OPTIONAL JOIN of two large
+    predicates with a reasonably large join result]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s olympics:event ?o1 .
+      OPTIONAL {
+        ?s olympics:athlete ?o2 .
+      }
+    }
+  runtime_info:
+    client_time: 0.020335912704467773
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"269625"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: optional-join-2-large-large-with-small-join-result-1 [OPTIONAL JOIN of two
+    large predicates with a small join result]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s rdf:type ?o1 .
+      OPTIONAL {
+        ?s rdfs:label ?o2 .
+      }
+    }
+  runtime_info:
+    client_time: 0.01497793197631836
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"136844"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: optional-join-2-large-large-with-small-join-result-2 [OPTIONAL JOIN of two
+    large predicates with a small join result]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s rdfs:label ?o1 .
+      OPTIONAL {
+        ?s rdf:type ?o2 .
+      }
+    }
+  runtime_info:
+    client_time: 0.014789819717407227
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"137026"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: optional-join-3-star-1 [OPTIONAL JOIN star of three large predicates with
+    the largest sum of join sizes]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s olympics:event ?o1 .
+      ?s olympics:games ?o2 .
+      OPTIONAL {
+        ?s olympics:athlete ?o3 .
+      }
+    }
+  runtime_info:
+    client_time: 0.02165699005126953
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"269625"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: optional-join-3-star-2 [OPTIONAL JOIN star of three large predicates with
+    the largest sum of join sizes]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s olympics:event ?o1 .
+      OPTIONAL {
+        ?s olympics:games ?o2 .
+        ?s olympics:athlete ?o3 .
+      }
+    }
+  runtime_info:
+    client_time: 0.022186994552612305
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"269625"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: optional-join-3-chain-1 [OPTIONAL JOIN chain of three large predicates with
+    the largest sum of join sizes]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?a olympics:athlete ?b .
+      ?b dbo:team ?c .
+      OPTIONAL {
+        ?c rdf:type ?d .
+      }
+    }
+  runtime_info:
+    client_time: 0.027270793914794922
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"286872"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: optional-join-3-chain-2 [OPTIONAL JOIN chain of three large predicates with
+    the largest sum of join sizes]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?a olympics:athlete ?b .
+      OPTIONAL {
+        ?b dbo:team ?c .
+        ?c rdf:type ?d .
+      }
+    }
+  runtime_info:
+    client_time: 0.022124052047729492
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"286872"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: minus-join-small-large [MINUS JOIN of a small and a large predicate]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s rdfs:subClassOf ?o1 .
+      MINUS {
+        ?s olympics:athlete ?o2 .
+      }
+    }
+  runtime_info:
+    client_time: 0.010572195053100586
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"765"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: minus-join-large-small [MINUS JOIN of a large and a small predicate]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s olympics:athlete ?o1 .
+      MINUS {
+        ?s rdfs:subClassOf ?o2 .
+      }
+    }
+  runtime_info:
+    client_time: 0.013727903366088867
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"269625"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: minus-join-large-large [MINUS JOIN of two large predicates]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s olympics:athlete ?o1 .
+      MINUS {
+        ?s olympics:event ?o2 .
+      }
+    }
+  runtime_info:
+    client_time: 0.014776229858398438
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"0"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: minus-join-2-large-large-with-large-result [MINUS JOIN of two large predicates
+    with a reasonably large join result]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s olympics:event ?o1 .
+      MINUS {
+        ?s olympics:athlete ?o2 .
+      }
+    }
+  runtime_info:
+    client_time: 0.014751195907592773
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"0"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: minus-join-2-large-large-with-small-join-result-1 [MINUS JOIN of two large
+    predicates with a small join result]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s rdf:type ?o1 .
+      MINUS {
+        ?s rdfs:label ?o2 .
+      }
+    }
+  runtime_info:
+    client_time: 0.012536764144897461
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"51"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: minus-join-2-large-large-with-small-join-result-2 [MINUS JOIN of two large
+    predicates with a small join result]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s rdfs:label ?o1 .
+      MINUS {
+        ?s rdf:type ?o2 .
+      }
+    }
+  runtime_info:
+    client_time: 0.012742042541503906
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"233"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: minus-join-3-star-1 [MINUS JOIN star of three large predicates with the largest
+    sum of join sizes]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s olympics:event ?o1 .
+      ?s olympics:games ?o2 .
+      MINUS {
+        ?s olympics:athlete ?o3 .
+      }
+    }
+  runtime_info:
+    client_time: 0.02068305015563965
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"0"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: minus-join-3-star-2 [MINUS JOIN star of three large predicates with the largest
+    sum of join sizes]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s olympics:event ?o1 .
+      MINUS {
+        ?s olympics:games ?o2 .
+        ?s olympics:athlete ?o3 .
+      }
+    }
+  runtime_info:
+    client_time: 0.020142078399658203
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"0"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: minus-join-3-chain-1 [MINUS JOIN chain of three large predicates with the
+    largest sum of join sizes]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?a olympics:athlete ?b .
+      ?b dbo:team ?c .
+      MINUS {
+        ?c rdf:type ?d .
+      }
+    }
+  runtime_info:
+    client_time: 0.022669076919555664
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"0"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: minus-join-3-chain-2 [MINUS JOIN chain of three large predicates with the
+    largest sum of join sizes]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?a olympics:athlete ?b .
+      MINUS {
+        ?b dbo:team ?c .
+        ?c rdf:type ?d .
+      }
+    }
+  runtime_info:
+    client_time: 0.018647193908691406
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"0"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: exists-join-small-large [EXISTS JOIN of a small and a large predicate]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s rdfs:subClassOf ?o1 .
+      FILTER EXISTS {
+        ?s olympics:athlete ?o2 .
+      }
+    }
+  runtime_info:
+    client_time: 0.011230230331420898
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"0"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: exists-join-large-small [EXISTS JOIN of a large and a small predicate]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s olympics:athlete ?o1 .
+      FILTER EXISTS {
+        ?s rdfs:subClassOf ?o2 .
+      }
+    }
+  runtime_info:
+    client_time: 0.012619972229003906
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"0"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: exists-join-large-large [EXISTS JOIN of two large predicates]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s olympics:athlete ?o1 .
+      FILTER EXISTS {
+        ?s olympics:event ?o2 .
+      }
+    }
+  runtime_info:
+    client_time: 0.018500089645385742
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"269625"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: exists-join-2-large-large-with-large-result [EXISTS JOIN of two large predicates
+    with a reasonably large join result]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s olympics:event ?o1 .
+      FILTER EXISTS {
+        ?s olympics:athlete ?o2 .
+      }
+    }
+  runtime_info:
+    client_time: 0.019277095794677734
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"269625"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: exists-join-2-large-large-with-small-join-result-1 [EXISTS JOIN of two large
+    predicates with a small join result]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s rdf:type ?o1 .
+      FILTER EXISTS {
+        ?s rdfs:label ?o2 .
+      }
+    }
+  runtime_info:
+    client_time: 0.015320062637329102
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"136791"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: exists-join-2-large-large-with-small-join-result-2 [EXISTS JOIN of two large
+    predicates with a small join result]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s rdfs:label ?o1 .
+      FILTER EXISTS {
+        ?s rdf:type ?o2 .
+      }
+    }
+  runtime_info:
+    client_time: 0.01610708236694336
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"136793"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: exists-join-3-star-1 [EXISTS JOIN star of three large predicates with the
+    largest sum of join sizes]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s olympics:event ?o1 .
+      ?s olympics:games ?o2 .
+      FILTER EXISTS {
+        ?s olympics:athlete ?o3 .
+      }
+    }
+  runtime_info:
+    client_time: 0.02603316307067871
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"269625"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: exists-join-3-star-2 [EXISTS JOIN star of three large predicates with the
+    largest sum of join sizes]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s olympics:event ?o1 .
+      FILTER EXISTS {
+        ?s olympics:games ?o2 .
+        ?s olympics:athlete ?o3 .
+      }
+    }
+  runtime_info:
+    client_time: 0.025103092193603516
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"269625"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: exists-join-3-chain-1 [EXISTS JOIN chain of three large predicates with the
+    largest sum of join sizes]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?a olympics:athlete ?b .
+      ?b dbo:team ?c .
+      FILTER EXISTS {
+        ?c rdf:type ?d .
+      }
+    }
+  runtime_info:
+    client_time: 0.03545188903808594
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"286872"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: exists-join-3-chain-2 [EXISTS JOIN chain of three large predicates with the
+    largest sum of join sizes]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?a olympics:athlete ?b .
+      FILTER EXISTS {
+        ?b dbo:team ?c .
+        ?c rdf:type ?d .
+      }
+    }
+  runtime_info:
+    client_time: 0.025541067123413086
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"269625"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: union-no-constraint [UNION of two large predicates, no constraint]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      {
+        ?s olympics:athlete ?o .
+      }
+      UNION
+      {
+        ?s olympics:event ?o .
+      }
+    }
+  runtime_info:
+    client_time: 0.010469913482666016
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"539250"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: union-constraint-from-star [UNION of two large predicates, constrained by
+    a large predicate known to have join partners]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      {
+        ?s olympics:event ?o1 .
+      }
+      UNION
+      {
+        ?s olympics:games ?o1 .
+      }
+      ?s olympics:athlete ?o2 .
+    }
+  runtime_info:
+    client_time: 0.020205974578857422
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"539250"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: union-constraint-small-join [UNION of two large predicates, constrained by
+    a join with a small result]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      {
+        ?s rdf:type ?o1 .
+      }
+      UNION
+      {
+        ?s dbo:team ?o1 .
+      }
+      ?s rdfs:label ?o2 .
+    }
+  runtime_info:
+    client_time: 0.015621185302734375
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"276073"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: union-constraint-large-join [UNION of two large predicates, constrained by
+    a join with a large result]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      {
+        ?s foaf:age ?o1 .
+      }
+      UNION
+      {
+        ?s rdf:type ?o1 .
+      }
+      ?s foaf:gender ?o2 .
+    }
+  runtime_info:
+    client_time: 0.017740964889526367
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"315586"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: union-constraint-filter-restrictive [UNION of two large predicates, constraint
+    by restrictive FILTER]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      {
+        ?s olympics:athlete ?o .
+      }
+      UNION
+      {
+        ?s olympics:event ?o .
+      }
+      FILTER (?s = ?o)
+    }
+  runtime_info:
+    client_time: 0.020205974578857422
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"0"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: group-by-count-object-high-multiplicity [GROUP BY with COUNT, for object with
+    high multiplicity]
+  description: ''
+  query: |-
+    SELECT ?object (COUNT(?subject) AS ?count)
+    WHERE {
+      ?subject foaf:gender ?object .
+    }
+    GROUP BY ?object
+    ORDER BY DESC(?count)
+    LIMIT 10
+  runtime_info:
+    client_time: 0.01129913330078125
+  server_restarted: false
+  result_size: 2
+  headers:
+  - object
+  - count
+  results:
+  - - <http://wallscope.co.uk/resource/olympics/gender/M>
+    - '"100977"^^<http://www.w3.org/2001/XMLSchema#int>'
+  - - <http://wallscope.co.uk/resource/olympics/gender/F>
+    - '"33808"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: group-by-count-object-low-multiplicity [GROUP BY with COUNT, for object with
+    low multiplicity]
+  description: ''
+  query: |-
+    SELECT ?object (COUNT(?subject) AS ?count)
+    WHERE {
+      ?subject rdfs:label ?object .
+    }
+    GROUP BY ?object
+    ORDER BY DESC(?count)
+    LIMIT 10
+  runtime_info:
+    client_time: 0.018879175186157227
+  server_restarted: false
+  result_size: 10
+  headers:
+  - object
+  - count
+  results:
+  - - '"Roma"@en'
+    - '"2"^^<http://www.w3.org/2001/XMLSchema#int>'
+  - - '"Atlanta"@en'
+    - '"2"^^<http://www.w3.org/2001/XMLSchema#int>'
+  - - '"Roy"@en'
+    - '"2"^^<http://www.w3.org/2001/XMLSchema#int>'
+  - - '"Nelly Wies-Weyrich"@en'
+    - '"1"^^<http://www.w3.org/2001/XMLSchema#int>'
+  - - '"Mikls Ambrus"@en'
+    - '"1"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: group-by-implicit-numeric-baseline [Implicit GROUP BY with COUNT on numeric
+    predicate as baseline]
+  description: ''
+  query: |-
+    SELECT (COUNT(?o) AS ?count)
+    WHERE {
+      ?s dbo:height ?o .
+    }
+  runtime_info:
+    client_time: 0.010084867477416992
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"101632"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: group-by-implicit-numeric-sum [Implicit GROUP BY with SUM on numeric predicate]
+  description: ''
+  query: |-
+    SELECT (sum(?o) AS ?sum)
+    WHERE {
+      ?s dbo:height ?o .
+    }
+  runtime_info:
+    client_time: 0.0126800537109375
+  server_restarted: false
+  result_size: 1
+  headers:
+  - sum
+  results:
+  - - '"17919385"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: group-by-implicit-numeric-min [Implicit GROUP BY with MIN on numeric predicate]
+  description: ''
+  query: |-
+    SELECT (MIN(?o) AS ?min)
+    WHERE {
+      ?s dbo:height ?o .
+    }
+  runtime_info:
+    client_time: 0.011127233505249023
+  server_restarted: false
+  result_size: 1
+  headers:
+  - min
+  results:
+  - - '"127"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: group-by-implicit-numeric-max [Implicit GROUP BY with MAX on numeric predicate]
+  description: ''
+  query: |-
+    SELECT (MAX(?o) AS ?max)
+    WHERE {
+      ?s dbo:height ?o .
+    }
+  runtime_info:
+    client_time: 0.010543107986450195
+  server_restarted: false
+  result_size: 1
+  headers:
+  - max
+  results:
+  - - '"226"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: group-by-implicit-numeric-avg [Implicit GROUP BY with AVG on numeric predicate]
+  description: ''
+  query: |-
+    SELECT (AVG(?o) AS ?avg)
+    WHERE {
+      ?s dbo:height ?o .
+    }
+  runtime_info:
+    client_time: 0.010579824447631836
+  server_restarted: false
+  result_size: 1
+  headers:
+  - avg
+  results:
+  - - '"176.3163668923"^^<http://www.w3.org/2001/XMLSchema#decimal>'
+- name: group-by-implicit-string-baseline [Implicit GROUP BY with COUNT on string
+    predicate as baseline]
+  description: ''
+  query: |-
+    SELECT (COUNT(?o) AS ?count)
+    WHERE {
+      ?s rdfs:label ?o .
+    }
+  runtime_info:
+    client_time: 0.0104217529296875
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"137026"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: group-by-implicit-string-min [Implicit GROUP BY with MIN on string predicate]
+  description: ''
+  query: |-
+    SELECT (MIN(?o) AS ?min)
+    WHERE {
+      ?s rdfs:label ?o .
+    }
+  runtime_info:
+    client_time: 0.011059999465942383
+  server_restarted: false
+  result_size: 1
+  headers:
+  - min
+  results:
+  - - '"  Gabrielle Marie Gabby Adcock (White-)"@en'
+- name: group-by-implicit-string-max [Implicit GROUP BY with MAX on string predicate]
+  description: ''
+  query: |-
+    SELECT (MAX(?o) AS ?max)
+    WHERE {
+      ?s rdfs:label ?o .
+    }
+  runtime_info:
+    client_time: 0.01127314567565918
+  server_restarted: false
+  result_size: 1
+  headers:
+  - max
+  results:
+  - - '"Zzimo Alves Calazans"@en'
+- name: group-by-string-groupconcat [GROUP BY with GROUP_CONCAT on string predicate
+    with high subject multiplicity]
+  description: ''
+  query: |-
+    SELECT (sum(STRLEN(?cat)) AS ?sum)
+    WHERE {
+      {
+        SELECT (GROUP_CONCAT(?o; SEPARATOR = " ") AS ?cat)
+        WHERE {
+          ?s rdfs:label ?o .
+        }
+        GROUP BY ?s
+      }
+    }
+  runtime_info:
+    client_time: 0.0757901668548584
+  server_restarted: false
+  result_size: 1
+  headers:
+  - sum
+  results:
+  - - '"2579792"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: distinct-count-object-high-multiplicity [COUNT DISTINCT, for object with high
+    multiplicity]
+  description: ''
+  query: |-
+    SELECT (COUNT(DISTINCT ?object) AS ?count)
+    WHERE {
+      ?subject foaf:gender ?object .
+    }
+  runtime_info:
+    client_time: 0.009788274765014648
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"2"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: distinct-count-object-low-multiplicity [COUNT DISTINCT, for object with low
+    multiplicity]
+  description: ''
+  query: |-
+    SELECT (COUNT(DISTINCT ?object) AS ?count)
+    WHERE {
+      ?subject rdfs:label ?object .
+    }
+  runtime_info:
+    client_time: 0.012803792953491211
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"137023"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: regex-3-contains [CONTAINS filter with fixed string of length 3]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s rdfs:label ?o .
+      FILTER CONTAINS(?o, "com")
+    }
+  runtime_info:
+    client_time: 0.04047107696533203
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"92"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: regex-3-fixed [REGEX filter with fixed string of length 3]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s rdfs:label ?o .
+      FILTER regex(?o, "com")
+    }
+  runtime_info:
+    client_time: 0.04229474067687988
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"92"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: regex-3 [REGEX filter with expression of length 3]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s rdfs:label ?o .
+      FILTER regex(?o, "c.m")
+    }
+  runtime_info:
+    client_time: 0.04108691215515137
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"669"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: regex-prefix-1 [REGEX filter with prefix of length 1]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s rdfs:label ?o .
+      FILTER regex(?o, "^C")
+    }
+  runtime_info:
+    client_time: 0.010483980178833008
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"6551"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: regex-prefix-2 [REGEX filter with prefix of length 2]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s rdfs:label ?object .
+      FILTER regex(?object, "^Co")
+    }
+  runtime_info:
+    client_time: 0.01116180419921875
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"616"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: regex-prefix-3 [REGEX filter with prefix of length 3]
+  description: ''
+  query: |-
+    SELECT (COUNT(*) AS ?count)
+    WHERE {
+      ?s rdfs:label ?object .
+      FILTER regex(?object, "^Com")
+    }
+  runtime_info:
+    client_time: 0.011076927185058594
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"10"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: strlen [String length for large string predicate]
+  description: ''
+  query: |-
+    SELECT (sum(STRLEN(?o)) AS ?checksum)
+    WHERE {
+      ?s rdfs:label ?o .
+    }
+  runtime_info:
+    client_time: 0.03924894332885742
+  server_restarted: false
+  result_size: 1
+  headers:
+  - checksum
+  results:
+  - - '"2579790"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: strbefore [STRBEFORE string function]
+  description: ''
+  query: |-
+    SELECT (sum(STRLEN(STRBEFORE(?o, "a"))) AS ?checksum)
+    WHERE {
+      ?s rdfs:label ?o .
+    }
+  runtime_info:
+    client_time: 0.05048108100891113
+  server_restarted: false
+  result_size: 1
+  headers:
+  - checksum
+  results:
+  - - '"597009"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: strafter [STRAFTER string function]
+  description: ''
+  query: |-
+    SELECT (sum(STRLEN(STRAFTER(?o, "a"))) AS ?checksum)
+    WHERE {
+      ?s rdfs:label ?o .
+    }
+  runtime_info:
+    client_time: 0.049935102462768555
+  server_restarted: false
+  result_size: 1
+  headers:
+  - checksum
+  results:
+  - - '"1520538"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: strstarts [STRSTARTS string function]
+  description: ''
+  query: |-
+    SELECT (sum(xsd:integer(STRSTARTS(?o, "a"))) AS ?count)
+    WHERE {
+      ?s rdfs:label ?o .
+    }
+  runtime_info:
+    client_time: 0.04163360595703125
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"36"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: strends [STRENDS string function]
+  description: ''
+  query: |-
+    SELECT (sum(xsd:integer(STRENDS(?o, "a"))) AS ?count)
+    WHERE {
+      ?s rdfs:label ?o .
+    }
+  runtime_info:
+    client_time: 0.03892993927001953
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"13955"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: result-size-tiny [Export 10 tuples]
+  description: ''
+  query: |-
+    SELECT ?s ?o
+    WHERE {
+      ?s olympics:athlete ?o .
+    }
+    LIMIT 10
+  runtime_info:
+    client_time: 0.009954214096069336
+  server_restarted: false
+  result_size: 10
+  headers:
+  - s
+  - o
+  results:
+  - - <http://wallscope.co.uk/resource/olympics/instance/AeronauticsMixedAeronautics/1936Summer/HermannSchreiber>
+    - <http://wallscope.co.uk/resource/olympics/athlete/HermannSchreiber>
+  - - <http://wallscope.co.uk/resource/olympics/instance/AlpineSkiingMensCombined/1936Winter/AdrianoGuarnieri>
+    - <http://wallscope.co.uk/resource/olympics/athlete/AdrianoGuarnieri>
+  - - <http://wallscope.co.uk/resource/olympics/instance/AlpineSkiingMensCombined/1936Winter/AlbertLincolnLinkWashburn>
+    - <http://wallscope.co.uk/resource/olympics/athlete/AlbertLincolnLinkWashburn>
+  - - <http://wallscope.co.uk/resource/olympics/instance/AlpineSkiingMensCombined/1936Winter/AlfBertilPersson>
+    - <http://wallscope.co.uk/resource/olympics/athlete/AlfBertilPersson>
+  - - <http://wallscope.co.uk/resource/olympics/instance/AlpineSkiingMensCombined/1936Winter/AlfKonningen>
+    - <http://wallscope.co.uk/resource/olympics/athlete/AlfKonningen>
+- name: result-size-small [Export 1000 tuples]
+  description: ''
+  query: |-
+    SELECT ?s ?o
+    WHERE {
+      ?s olympics:athlete ?o .
+    }
+    LIMIT 1000
+  runtime_info:
+    client_time: 0.013094902038574219
+  server_restarted: false
+  result_size: 1000
+  headers:
+  - s
+  - o
+  results:
+  - - <http://wallscope.co.uk/resource/olympics/instance/AeronauticsMixedAeronautics/1936Summer/HermannSchreiber>
+    - <http://wallscope.co.uk/resource/olympics/athlete/HermannSchreiber>
+  - - <http://wallscope.co.uk/resource/olympics/instance/AlpineSkiingMensCombined/1936Winter/AdrianoGuarnieri>
+    - <http://wallscope.co.uk/resource/olympics/athlete/AdrianoGuarnieri>
+  - - <http://wallscope.co.uk/resource/olympics/instance/AlpineSkiingMensCombined/1936Winter/AlbertLincolnLinkWashburn>
+    - <http://wallscope.co.uk/resource/olympics/athlete/AlbertLincolnLinkWashburn>
+  - - <http://wallscope.co.uk/resource/olympics/instance/AlpineSkiingMensCombined/1936Winter/AlfBertilPersson>
+    - <http://wallscope.co.uk/resource/olympics/athlete/AlfBertilPersson>
+  - - <http://wallscope.co.uk/resource/olympics/instance/AlpineSkiingMensCombined/1936Winter/AlfKonningen>
+    - <http://wallscope.co.uk/resource/olympics/athlete/AlfKonningen>
+- name: result-size-medium [Export 100K tuples]
+  description: ''
+  query: |-
+    SELECT ?s ?o
+    WHERE {
+      ?s olympics:athlete ?o .
+    }
+    LIMIT 100000
+  runtime_info:
+    client_time: 0.23142123222351074
+  server_restarted: false
+  result_size: 100000
+  headers:
+  - s
+  - o
+  results:
+  - - <http://wallscope.co.uk/resource/olympics/instance/AeronauticsMixedAeronautics/1936Summer/HermannSchreiber>
+    - <http://wallscope.co.uk/resource/olympics/athlete/HermannSchreiber>
+  - - <http://wallscope.co.uk/resource/olympics/instance/AlpineSkiingMensCombined/1936Winter/AdrianoGuarnieri>
+    - <http://wallscope.co.uk/resource/olympics/athlete/AdrianoGuarnieri>
+  - - <http://wallscope.co.uk/resource/olympics/instance/AlpineSkiingMensCombined/1936Winter/AlbertLincolnLinkWashburn>
+    - <http://wallscope.co.uk/resource/olympics/athlete/AlbertLincolnLinkWashburn>
+  - - <http://wallscope.co.uk/resource/olympics/instance/AlpineSkiingMensCombined/1936Winter/AlfBertilPersson>
+    - <http://wallscope.co.uk/resource/olympics/athlete/AlfBertilPersson>
+  - - <http://wallscope.co.uk/resource/olympics/instance/AlpineSkiingMensCombined/1936Winter/AlfKonningen>
+    - <http://wallscope.co.uk/resource/olympics/athlete/AlfKonningen>
+- name: result-size-large [Export 1M tuples]
+  description: ''
+  query: |-
+    SELECT ?s ?o
+    WHERE {
+      ?s olympics:athlete ?o .
+    }
+    LIMIT 1000000
+  runtime_info:
+    client_time: 0.5947849750518799
+  server_restarted: false
+  result_size: 269625
+  headers:
+  - s
+  - o
+  results:
+  - - <http://wallscope.co.uk/resource/olympics/instance/AeronauticsMixedAeronautics/1936Summer/HermannSchreiber>
+    - <http://wallscope.co.uk/resource/olympics/athlete/HermannSchreiber>
+  - - <http://wallscope.co.uk/resource/olympics/instance/AlpineSkiingMensCombined/1936Winter/AdrianoGuarnieri>
+    - <http://wallscope.co.uk/resource/olympics/athlete/AdrianoGuarnieri>
+  - - <http://wallscope.co.uk/resource/olympics/instance/AlpineSkiingMensCombined/1936Winter/AlbertLincolnLinkWashburn>
+    - <http://wallscope.co.uk/resource/olympics/athlete/AlbertLincolnLinkWashburn>
+  - - <http://wallscope.co.uk/resource/olympics/instance/AlpineSkiingMensCombined/1936Winter/AlfBertilPersson>
+    - <http://wallscope.co.uk/resource/olympics/athlete/AlfBertilPersson>
+  - - <http://wallscope.co.uk/resource/olympics/instance/AlpineSkiingMensCombined/1936Winter/AlfKonningen>
+    - <http://wallscope.co.uk/resource/olympics/athlete/AlfKonningen>
+- name: result-size-xlarge [Export 10M tuples]
+  description: ''
+  query: |-
+    SELECT ?s ?o
+    WHERE {
+      ?s olympics:athlete ?o .
+    }
+    LIMIT 10000000
+  runtime_info:
+    client_time: 0.6151638031005859
+  server_restarted: false
+  result_size: 269625
+  headers:
+  - s
+  - o
+  results:
+  - - <http://wallscope.co.uk/resource/olympics/instance/AeronauticsMixedAeronautics/1936Summer/HermannSchreiber>
+    - <http://wallscope.co.uk/resource/olympics/athlete/HermannSchreiber>
+  - - <http://wallscope.co.uk/resource/olympics/instance/AlpineSkiingMensCombined/1936Winter/AdrianoGuarnieri>
+    - <http://wallscope.co.uk/resource/olympics/athlete/AdrianoGuarnieri>
+  - - <http://wallscope.co.uk/resource/olympics/instance/AlpineSkiingMensCombined/1936Winter/AlbertLincolnLinkWashburn>
+    - <http://wallscope.co.uk/resource/olympics/athlete/AlbertLincolnLinkWashburn>
+  - - <http://wallscope.co.uk/resource/olympics/instance/AlpineSkiingMensCombined/1936Winter/AlfBertilPersson>
+    - <http://wallscope.co.uk/resource/olympics/athlete/AlfBertilPersson>
+  - - <http://wallscope.co.uk/resource/olympics/instance/AlpineSkiingMensCombined/1936Winter/AlfKonningen>
+    - <http://wallscope.co.uk/resource/olympics/athlete/AlfKonningen>
+- name: numeric-baseline [Baseline for numeric queries]
+  description: ''
+  query: |-
+    SELECT (sum(?o) AS ?sum)
+    WHERE {
+      ?s dbo:height ?o .
+    }
+  runtime_info:
+    client_time: 0.01624608039855957
+  server_restarted: false
+  result_size: 1
+  headers:
+  - sum
+  results:
+  - - '"17919385"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: numeric-abs [ABS function]
+  description: ''
+  query: |-
+    SELECT (sum(abs(?o)) AS ?sum)
+    WHERE {
+      ?s dbo:height ?o .
+    }
+  runtime_info:
+    client_time: 0.011602401733398438
+  server_restarted: false
+  result_size: 1
+  headers:
+  - sum
+  results:
+  - - '"17919385"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: numeric-ceil [CEIL function]
+  description: ''
+  query: |-
+    SELECT (sum(ceil(?o)) AS ?sum)
+    WHERE {
+      ?s dbo:height ?o .
+    }
+  runtime_info:
+    client_time: 0.011003732681274414
+  server_restarted: false
+  result_size: 1
+  headers:
+  - sum
+  results:
+  - - '"17919385"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: numeric-floor [FLOOR function]
+  description: ''
+  query: |-
+    SELECT (sum(floor(?o)) AS ?sum)
+    WHERE {
+      ?s dbo:height ?o .
+    }
+  runtime_info:
+    client_time: 0.01101994514465332
+  server_restarted: false
+  result_size: 1
+  headers:
+  - sum
+  results:
+  - - '"17919385"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: numeric-round [ROUND function]
+  description: ''
+  query: |-
+    SELECT (sum(round(?o)) AS ?sum)
+    WHERE {
+      ?s dbo:height ?o .
+    }
+  runtime_info:
+    client_time: 0.011305809020996094
+  server_restarted: false
+  result_size: 1
+  headers:
+  - sum
+  results:
+  - - '"17919385"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: numeric-add [Addition]
+  description: ''
+  query: |-
+    SELECT (sum(?o + ?o) AS ?sum)
+    WHERE {
+      ?s dbo:height ?o .
+    }
+  runtime_info:
+    client_time: 0.011311054229736328
+  server_restarted: false
+  result_size: 1
+  headers:
+  - sum
+  results:
+  - - '"35838770"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: numeric-greater [Greater than]
+  description: ''
+  query: |-
+    SELECT (sum(?o > 0) AS ?sum)
+    WHERE {
+      ?s dbo:height ?o .
+    }
+  runtime_info:
+    client_time: 0.01256871223449707
+  server_restarted: false
+  result_size: 1
+  headers:
+  - sum
+  results:
+  - - '"101632"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: filter-few-results [FILTER that filters out most rows and has few results]
+  description: ''
+  query: |-
+    SELECT (COUNT(?s) AS ?count)
+    WHERE {
+      ?s olympics:athlete ?o .
+      FILTER (?s = ?o)
+    }
+  runtime_info:
+    client_time: 0.014935970306396484
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"0"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: filter-many-results [FILTER that filters out few rows and has many results]
+  description: ''
+  query: |-
+    SELECT (COUNT(?s) AS ?count)
+    WHERE {
+      ?s olympics:athlete ?o .
+      FILTER (?s != ?o)
+    }
+  runtime_info:
+    client_time: 0.016985177993774414
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"269625"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: filter-language-en [FILTER on string predicate for only English literals]
+  description: ''
+  query: |-
+    SELECT (COUNT(?s) AS ?count)
+    WHERE {
+      ?s rdfs:label ?o .
+      FILTER (lang(?o) = "en")
+    }
+  runtime_info:
+    client_time: 0.010610103607177734
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"137026"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: number-of-triples [Total number of triples]
+  description: ''
+  query: |-
+    SELECT (COUNT(?s) AS ?count)
+    WHERE {
+      ?s ?p ?o .
+    }
+  runtime_info:
+    client_time: 0.009371757507324219
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"1781625"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: number-of-subjects [Total number of distinct subjects]
+  description: ''
+  query: |-
+    SELECT (COUNT(DISTINCT ?s) AS ?count)
+    WHERE {
+      ?s ?p ?o .
+    }
+  runtime_info:
+    client_time: 0.008507966995239258
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"406700"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: number-of-predicates [Total number of distinct predicates]
+  description: ''
+  query: |-
+    SELECT (COUNT(DISTINCT ?p) AS ?count)
+    WHERE {
+      ?s ?p ?o .
+    }
+  runtime_info:
+    client_time: 0.009408950805664062
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"16"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: number-of-objects [Total number of distinct objects]
+  description: ''
+  query: |-
+    SELECT (COUNT(DISTINCT ?o) AS ?count)
+    WHERE {
+      ?s ?p ?o .
+    }
+  runtime_info:
+    client_time: 0.009124994277954102
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"274300"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: number-of-literals [Total number of literals]
+  description: ''
+  query: |-
+    SELECT (COUNT(?o) AS ?count)
+    WHERE {
+      ?s ?p ?o .
+      FILTER isLiteral(?o)
+    }
+  runtime_info:
+    client_time: 0.018406152725219727
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"519979"^^<http://www.w3.org/2001/XMLSchema#int>'
+- name: number-of-blank-nodes [Total number of blank nodes]
+  description: ''
+  query: |-
+    SELECT (COUNT(?s) AS ?count)
+    WHERE {
+      ?s ?p ?o .
+      FILTER isBlank(?s)
+    }
+  runtime_info:
+    client_time: 0.009811878204345703
+  server_restarted: false
+  result_size: 1
+  headers:
+  - count
+  results:
+  - - '"0"^^<http://www.w3.org/2001/XMLSchema#int>'
+timeout: 180
+index_time: 1.0
+index_size: 36626890.0

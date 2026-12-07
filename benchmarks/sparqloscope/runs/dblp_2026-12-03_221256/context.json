@@ -1,0 +1,90 @@
+{
+  "machine": {
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.15.2",
+    "cpu_count": 10,
+    "cpu": "Apple M5",
+    "memory_bytes": "17179869184",
+    "power": [
+      "Now drawing from 'AC Power'"
+    ]
+  },
+  "load_average": "{ 2.51 1.72 1.80 }",
+  "benchmark": "/Users/pascalkessler/dev-builds/sparqloscope/benchmarks/dblp.benchmark.tsv",
+  "benchmark_sha256": "272129197e8a153e9723bb8535b44fb3eb1895c3ac1365b26499c317db586c5e",
+  "timeout": "180s",
+  "rounds": 3,
+  "setup": "docker 14g, queries 12G, purge VM",
+  "note": "dblp-large, 14g, queries 12G, purge VM",
+  "index_memory": null,
+  "stxxl_memory": null,
+  "memory_for_queries": "12G",
+  "disable_kernel_bug_workaround": true,
+  "targets": {
+    "legacy": {
+      "dir": "/Users/pascalkessler/dev-builds/qlever/qlever",
+      "image": "qlever-bench-legacy:a5a0a61d7d30-legacy",
+      "volume": "qlsq-dblp-large-dblp-legacy",
+      "build": "legacy d002d306"
+    },
+    "split": {
+      "dir": "/Users/pascalkessler/dev-builds/qlever/qlever",
+      "image": "qlever-bench-split:a5a0a61d7d30-split",
+      "volume": "qlsq-dblp-large-dblp-split",
+      "build": "split d002d306"
+    }
+  },
+  "rounds_state": [
+    {
+      "round": 1,
+      "target": "legacy",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796332376000.0,
+      "end_ms": 1796332843961.486
+    },
+    {
+      "round": 1,
+      "target": "split",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796332843961.486,
+      "end_ms": 1796333880606.0618
+    },
+    {
+      "round": 2,
+      "target": "split",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796333880606.0618,
+      "end_ms": 1796334917558.9805
+    },
+    {
+      "round": 2,
+      "target": "legacy",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796334917558.9805,
+      "end_ms": 1796335382186.7502
+    },
+    {
+      "round": 3,
+      "target": "legacy",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796335382186.7502,
+      "end_ms": 1796335847220.8386
+    },
+    {
+      "round": 3,
+      "target": "split",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796335847220.8386,
+      "end_ms": 1796336883914.5752
+    }
+  ],
+  "round_times_note": "start_ms and end_ms were added on 2026-12-07 from the start of the run and the times of the result files, the run itself did not record them",
+  "data_dir": "dblp-large"
+}

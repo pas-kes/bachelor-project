@@ -1,0 +1,121 @@
+{
+  "machine": {
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.15.2",
+    "cpu_count": 10,
+    "cpu": "Apple M5",
+    "memory_bytes": "17179869184",
+    "power": [
+      "Now drawing from 'AC Power'"
+    ]
+  },
+  "load_average": "{ 3.53 5.23 5.00 }",
+  "benchmark": "/Users/pascalkessler/dev-builds/sparqloscope/benchmarks/dblp.benchmark.tsv",
+  "benchmark_sha256": "272129197e8a153e9723bb8535b44fb3eb1895c3ac1365b26499c317db586c5e",
+  "timeout": "180s",
+  "rounds": 3,
+  "setup": "docker 14g, queries 12G, purge VM, no workaround",
+  "note": "legacy, split and split16 in one run; split16 = split layout without split columns (IdTable stores the 16-byte SplitLayoutId), patch on d002d306; split16 index with --stxxl-memory 6G (3G fails in the merge, run aborted/dblp_2026-12-06_214051), legacy and split indexes with 3G from aborted/dblp_2026-12-03_103507",
+  "index_memory": null,
+  "stxxl_memory": "6G",
+  "memory_for_queries": "12G",
+  "disable_kernel_bug_workaround": true,
+  "targets": {
+    "legacy": {
+      "dir": "/Users/pascalkessler/dev-builds/qlever/qlever",
+      "image": "qlever-bench-legacy:a5a0a61d7d30-legacy",
+      "volume": "qlsq-dblp-large-dblp-legacy",
+      "build": "legacy d002d306"
+    },
+    "split": {
+      "dir": "/Users/pascalkessler/dev-builds/qlever/qlever",
+      "image": "qlever-bench-split:a5a0a61d7d30-split",
+      "volume": "qlsq-dblp-large-dblp-split",
+      "build": "split d002d306"
+    },
+    "split16": {
+      "dir": "/Users/pascalkessler/dev-builds/qlever/checkouts/split16",
+      "image": "qlever-bench-split16:c308fdd9f654-split",
+      "volume": "qlsq-dblp-large-dblp-split16",
+      "build": "split d002d306+dirty",
+      "index_s": 3488.1962905420223
+    }
+  },
+  "rounds_state": [
+    {
+      "round": 1,
+      "target": "legacy",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796591750000.0,
+      "end_ms": 1796595733573.5847
+    },
+    {
+      "round": 1,
+      "target": "split",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796595733573.5847,
+      "end_ms": 1796596793354.373
+    },
+    {
+      "round": 1,
+      "target": "split16",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796596793354.373,
+      "end_ms": 1796597331592.8557
+    },
+    {
+      "round": 2,
+      "target": "split",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796597331592.8557,
+      "end_ms": 1796598365946.121
+    },
+    {
+      "round": 2,
+      "target": "split16",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796598365946.121,
+      "end_ms": 1796598875246.559
+    },
+    {
+      "round": 2,
+      "target": "legacy",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796598875246.559,
+      "end_ms": 1796599338217.5654
+    },
+    {
+      "round": 3,
+      "target": "split16",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796599338217.5654,
+      "end_ms": 1796599853428.4534
+    },
+    {
+      "round": 3,
+      "target": "legacy",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796599853428.4534,
+      "end_ms": 1796600316279.2798
+    },
+    {
+      "round": 3,
+      "target": "split",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796600316279.2798,
+      "end_ms": 1796601339561.801
+    }
+  ],
+  "round_times_note": "start_ms and end_ms were added on 2026-12-07 from the start of the run and the times of the result files, the run itself did not record them",
+  "data_dir": "dblp-large"
+}

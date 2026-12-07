@@ -1,0 +1,37 @@
+number,phase,group,opened,merged,state,short_title
+3442,first approach,X,2026-09-23,,closed,big in-place branch of the first approach
+3457,A1,A,2026-09-24,,closed,column aliases (first version)
+3458,A6,A,2026-09-24,,closed,lambdas (first version)
+3459,A1,A,2026-09-25,2026-09-27,merged,IdColumnRef and ConstIdColumnRef
+3460,A6,A,2026-09-25,2026-10-07,merged,lambdas instead of pointers to members
+3462,B0,B,2026-09-25,2026-10-08,merged,column types of the split layout
+3553,A7,A,2026-09-29,2026-10-16,merged,BYTES_PER_ID_COLUMN_ENTRY
+3575,A3,A,2026-09-30,,closed,unqualified swap (moved into 3577)
+3576,A5,A,2026-09-30,2026-10-09,merged,owning alias IdColumn
+3577,A4,A,2026-09-30,2026-10-23,merged,row comparisons in LocatedTriples
+3578,A2,A,2026-09-30,2026-10-16,merged,element access for proxies
+3615,B1,B,2026-10-05,2026-10-09,merged,Datatype.h
+3646,C7,C,2026-10-07,2026-10-10,merged,foldedValueId and the alias ValueId
+3677,C1,C,2026-10-12,,closed,datatype and payload getters (replaced by 3695)
+3695,B3 C1,B,2026-10-14,2026-10-21,merged,getters and fromBits for datatype and payload
+3719,C1 C2,C,2026-10-16,2026-10-23,merged,type aliases of the bit representation
+3721,B9,B,2026-10-16,2026-10-23,merged,restricted IdRef
+3776,C8,C,2026-10-21,2026-10-23,merged,ValueId::incremented
+3792,C3,C,2026-10-22,2026-10-31,merged,marker bits from the width of a vocabulary index
+3793,C3,C,2026-10-22,2026-10-27,merged,no 60-bit maxIndex
+3796,C6,C,2026-10-23,2026-10-31,merged,no 8 bytes per Id in tests
+3797,C1,C,2026-10-23,2026-11-04,merged,bit representation not as an integer
+3798,C3,C,2026-10-23,2026-10-31,merged,no reduced precision of doubles in tests
+3862,B2-B8 D2,B,2026-10-30,2026-11-13,merged,SplitLayoutId behind USE_SPLIT_LAYOUT
+3869,C3,C,2026-11-01,2026-11-06,merged,WKT type bits from GeoPoint
+3874,C9,C,2026-11-02,2026-11-06,merged,binary export version by layout
+3880,C4 C5,C,2026-11-02,2026-11-08,merged,bytes of Id columns on disk
+3882,D3,D,2026-11-02,2026-11-14,merged,CI job with USE_SPLIT_LAYOUT
+3894,later,X,2026-11-05,,open,64-bit GeoPoint (draft)
+3942,D1d-2,D,2026-11-12,2026-11-20,merged,joins and other call sites
+3943,D1c,D,2026-11-12,2026-11-21,merged,serialization of split columns
+3944,D1b,D,2026-11-12,2026-11-21,merged,IdRef and split column iterator
+3945,D1a,D,2026-11-12,2026-11-21,merged,ColumnStorageTraits in IdTable
+3946,D1e,D,2026-11-12,2026-11-21,merged,tests for both layouts
+3947,D1f,D,2026-11-12,,open,the switch
+3962,D1d-1,D,2026-11-13,2026-11-21,merged,SPARQL expressions

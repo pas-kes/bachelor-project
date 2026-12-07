@@ -1,0 +1,121 @@
+{
+  "machine": {
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.15.2",
+    "cpu_count": 10,
+    "cpu": "Apple M5",
+    "memory_bytes": "17179869184",
+    "power": [
+      "Now drawing from 'AC Power'"
+    ]
+  },
+  "load_average": "{ 1.34 1.13 1.05 }",
+  "benchmark": "/Users/pascalkessler/dev-builds/sparqloscope/benchmarks/dblp.benchmark.tsv",
+  "benchmark_sha256": "272129197e8a153e9723bb8535b44fb3eb1895c3ac1365b26499c317db586c5e",
+  "timeout": "180s",
+  "rounds": 3,
+  "setup": "docker 14g, queries 12G, purge VM, no workaround",
+  "note": "splitp0 = split with the comparisons of IdRef done directly on the datatype and payload, always inlined (P0 experiment, patch on d002d306); legacy and split indexes reused from dblp_2026-12-04_064139",
+  "index_memory": null,
+  "stxxl_memory": null,
+  "memory_for_queries": "12G",
+  "disable_kernel_bug_workaround": true,
+  "targets": {
+    "legacy": {
+      "dir": "/Users/pascalkessler/dev-builds/qlever/qlever",
+      "image": "qlever-bench-legacy:a5a0a61d7d30-legacy",
+      "volume": "qlsq-dblp-medium-dblp-legacy",
+      "build": "legacy d002d306"
+    },
+    "split": {
+      "dir": "/Users/pascalkessler/dev-builds/qlever/qlever",
+      "image": "qlever-bench-split:a5a0a61d7d30-split",
+      "volume": "qlsq-dblp-medium-dblp-split",
+      "build": "split d002d306"
+    },
+    "splitp0": {
+      "dir": "/Users/pascalkessler/dev-builds/qlever/checkouts/p0",
+      "image": "qlever-bench-splitp0:315b39b8f206-split",
+      "volume": "qlsq-dblp-medium-dblp-splitp0",
+      "build": "split d002d306+dirty",
+      "index_s": 1169.3081368749845
+    }
+  },
+  "rounds_state": [
+    {
+      "round": 1,
+      "target": "legacy",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796618353000.0,
+      "end_ms": 1796620916196.3896
+    },
+    {
+      "round": 1,
+      "target": "split",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796620916196.3896,
+      "end_ms": 1796621739417.306
+    },
+    {
+      "round": 1,
+      "target": "splitp0",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796621739417.306,
+      "end_ms": 1796622135855.491
+    },
+    {
+      "round": 2,
+      "target": "split",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796622135855.491,
+      "end_ms": 1796622953542.8486
+    },
+    {
+      "round": 2,
+      "target": "splitp0",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796622953542.8486,
+      "end_ms": 1796623340117.3528
+    },
+    {
+      "round": 2,
+      "target": "legacy",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796623340117.3528,
+      "end_ms": 1796623659444.7402
+    },
+    {
+      "round": 3,
+      "target": "splitp0",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796623659444.7402,
+      "end_ms": 1796624046359.579
+    },
+    {
+      "round": 3,
+      "target": "legacy",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796624046359.579,
+      "end_ms": 1796624364804.2969
+    },
+    {
+      "round": 3,
+      "target": "split",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796624364804.2969,
+      "end_ms": 1796625184998.3582
+    }
+  ],
+  "round_times_note": "start_ms and end_ms were added on 2026-12-07 from the start of the run and the times of the result files, the run itself did not record them",
+  "data_dir": "dblp-medium"
+}

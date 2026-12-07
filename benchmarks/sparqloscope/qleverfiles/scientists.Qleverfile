@@ -1,0 +1,24 @@
+# Qleverfile for the Sparqloscope runs on scientists, use with QLever CLI
+#
+# QLever's e2e scientists data (0.37 M triples), copy of benchmarks/dataset/scientists.nt of the docs
+
+[data]
+NAME         = scientists
+DESCRIPTION  = QLever's e2e scientists data (0.37 M triples), copy of benchmarks/dataset/scientists.nt of the docs
+FORMAT       = nt
+
+[index]
+INPUT_FILES      = scientists.nt
+CAT_INPUT_FILES  = cat ${INPUT_FILES}
+SETTINGS_JSON    = { "num-triples-per-batch": 40000, "ascii-prefixes-only": false }
+STXXL_MEMORY     = 3G
+
+[server]
+PORT               = 7015
+MEMORY_FOR_QUERIES = 4G
+CACHE_MAX_SIZE     = 1G
+TIMEOUT            = 180s
+
+[runtime]
+SYSTEM = native
+IMAGE  = docker.io/adfreiburg/qlever:latest

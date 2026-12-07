@@ -1,0 +1,77 @@
+{
+ "time": {
+  "computeResult": "316ms",
+  "total": "317ms"
+ },
+ "reps": 9,
+ "client_times": [
+  0.3523519039154053,
+  0.3194773197174072,
+  0.3244447708129883,
+  0.3249490261077881,
+  0.3196749687194824,
+  0.3186469078063965,
+  0.31844186782836914,
+  0.32392406463623047,
+  0.3182840347290039
+ ],
+ "runtimeInformation": {
+  "meta": {
+   "query_planning": [
+    {
+     "algorithm": "dynamic-programming",
+     "budget": 1500,
+     "num_candidate_plans": 0,
+     "num_connected_subgraphs": 1,
+     "num_nodes": 1
+    }
+   ],
+   "time_query_planning": 0
+  },
+  "query_execution_tree": {
+   "cache_status": "computed",
+   "children": [
+    {
+     "cache_status": "computed",
+     "children": [],
+     "column_names": [
+      "?o"
+     ],
+     "description": "IndexScan PSO <https://dblp.org/rdf/schema#numberOfCreators> ?o",
+     "details": null,
+     "estimated_column_multiplicities": [
+      48891.77734375
+     ],
+     "estimated_operation_cost": 8800520,
+     "estimated_size": 8800520,
+     "estimated_total_cost": 8800520,
+     "operation_time": 1,
+     "original_operation_time": 1,
+     "original_total_time": 1,
+     "result_cols": 1,
+     "result_rows": 8800520,
+     "status": "lazily materialized completed",
+     "total_time": 1
+    }
+   ],
+   "column_names": [
+    "?sum (U)"
+   ],
+   "description": "GroupBy (implicit)",
+   "details": null,
+   "estimated_column_multiplicities": [
+    1.0
+   ],
+   "estimated_operation_cost": 0,
+   "estimated_size": 1,
+   "estimated_total_cost": 8800520,
+   "operation_time": 315,
+   "original_operation_time": 315,
+   "original_total_time": 316,
+   "result_cols": 1,
+   "result_rows": 1,
+   "status": "lazily materialized completed",
+   "total_time": 316
+  }
+ }
+}

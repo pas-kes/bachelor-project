@@ -1,0 +1,129 @@
+{
+ "time": {
+  "computeResult": "871ms",
+  "total": "872ms"
+ },
+ "reps": 3,
+ "client_times": [
+  0.9830400943756104,
+  0.9536619186401367,
+  0.8738269805908203
+ ],
+ "runtimeInformation": {
+  "meta": {
+   "query_planning": [
+    {
+     "algorithm": "dynamic-programming",
+     "budget": 1500,
+     "num_candidate_plans": 0,
+     "num_connected_subgraphs": 1,
+     "num_nodes": 1
+    }
+   ],
+   "time_query_planning": 0
+  },
+  "query_execution_tree": {
+   "cache_status": "computed",
+   "children": [
+    {
+     "cache_status": "computed",
+     "children": [
+      {
+       "cache_status": "computed",
+       "children": [
+        {
+         "cache_status": "computed",
+         "children": [],
+         "column_names": [
+          "?object",
+          "?subject"
+         ],
+         "description": "IndexScan POS ?subject <https://dblp.org/rdf/schema#hasSignature> ?object",
+         "details": null,
+         "estimated_column_multiplicities": [
+          1.0,
+          3.5271568298339844
+         ],
+         "estimated_operation_cost": 30796404,
+         "estimated_size": 30796404,
+         "estimated_total_cost": 30796404,
+         "operation_time": 0,
+         "original_operation_time": 0,
+         "original_total_time": 0,
+         "result_cols": 2,
+         "result_rows": 0,
+         "status": "optimized out",
+         "total_time": 0
+        }
+       ],
+       "column_names": [
+        "?object",
+        "?count (U)"
+       ],
+       "description": "GroupBy on ?object",
+       "details": null,
+       "estimated_column_multiplicities": [
+        1.0,
+        1.0
+       ],
+       "estimated_operation_cost": 0,
+       "estimated_size": 30796404,
+       "estimated_total_cost": 30796404,
+       "operation_time": 309,
+       "original_operation_time": 0,
+       "original_total_time": 0,
+       "result_cols": 2,
+       "result_rows": 30796404,
+       "status": "fully materialized completed",
+       "total_time": 309
+      }
+     ],
+     "column_names": [
+      "?object",
+      "?count (U)"
+     ],
+     "description": "OrderBy on DESC(?count)",
+     "details": {
+      "not-written-to-cache-because-child-of-limit": false
+     },
+     "estimated_column_multiplicities": [
+      1.0,
+      1.0
+     ],
+     "estimated_operation_cost": 739113696,
+     "estimated_size": 30796404,
+     "estimated_total_cost": 769910100,
+     "operation_time": 562,
+     "original_operation_time": 0,
+     "original_total_time": 0,
+     "result_cols": 2,
+     "result_rows": 30796404,
+     "status": "fully materialized completed",
+     "total_time": 871
+    }
+   ],
+   "column_names": [
+    "?object",
+    "?count (U)"
+   ],
+   "description": "LIMIT 10",
+   "details": {
+    "executed-implicitly-during-query-export": true
+   },
+   "estimated_column_multiplicities": [
+    1.0,
+    1.0
+   ],
+   "estimated_operation_cost": 0,
+   "estimated_size": 10,
+   "estimated_total_cost": 769910100,
+   "operation_time": 0,
+   "original_operation_time": 0,
+   "original_total_time": 0,
+   "result_cols": 2,
+   "result_rows": 10,
+   "status": "fully materialized completed",
+   "total_time": 871
+  }
+ }
+}

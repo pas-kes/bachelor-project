@@ -1,0 +1,11 @@
+PREFIX athlete: <http://wallscope.co.uk/resource/olympics/athlete/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX event: <http://wallscope.co.uk/resource/olympics/event/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX gender: <http://wallscope.co.uk/resource/olympics/gender/>
+PREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>
+PREFIX olympics: <http://wallscope.co.uk/ontology/olympics/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX team: <http://wallscope.co.uk/resource/olympics/team/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>

@@ -1,0 +1,540 @@
+{"ts-ms":1796586491930,"event":"start","qid":"12348728120355168641","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Cause_of_death> ?o1 . ?s <is-a> ?o2 }"}
+{"ts-ms":1796586491941,"event":"end","qid":"12348728120355168641","status":"ok"}
+{"ts-ms":1796586492633,"event":"start","qid":"6982511632046241575","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 . ?s <Cause_of_death> ?o2 }"}
+{"ts-ms":1796586492640,"event":"end","qid":"6982511632046241575","status":"ok"}
+{"ts-ms":1796586493284,"event":"start","qid":"2723793635523935330","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 . ?s <Profession> ?o2 }"}
+{"ts-ms":1796586493296,"event":"end","qid":"2723793635523935330","status":"ok"}
+{"ts-ms":1796586493958,"event":"start","qid":"11708958539540770283","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Profession> ?o1 . ?s <is-a> ?o2 }"}
+{"ts-ms":1796586493970,"event":"end","qid":"11708958539540770283","status":"ok"}
+{"ts-ms":1796586494627,"event":"start","qid":"15020096896223459327","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Profession> ?o1 . ?s <is-a> ?o2 }"}
+{"ts-ms":1796586494638,"event":"end","qid":"15020096896223459327","status":"ok"}
+{"ts-ms":1796586495285,"event":"start","qid":"9431944826506918467","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Employment_history> ?o1 . ?s <Place_of_death> ?o2 }"}
+{"ts-ms":1796586495293,"event":"end","qid":"9431944826506918467","status":"ok"}
+{"ts-ms":1796586495933,"event":"start","qid":"12457792991484355998","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . ?s <is-a> ?o2 . ?s <kg/object_profile/prominent_type> ?o3 }"}
+{"ts-ms":1796586495957,"event":"end","qid":"12457792991484355998","status":"ok"}
+{"ts-ms":1796586496684,"event":"start","qid":"3734120431862801451","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . ?b <is-a> ?c . ?c <Specialization_Of> ?d }"}
+{"ts-ms":1796586496699,"event":"end","qid":"3734120431862801451","status":"ok"}
+{"ts-ms":1796586497355,"event":"start","qid":"2549899267698440914","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Cause_of_death> ?o0 . ?s <Project> ?o1 . ?s <Governance_of> ?o2 . ?s <Department> ?o3 . ?s <Starring_TV_role> ?o4 . ?s <Peer> ?o5 . ?s <TV_regular_appearance> ?o6 . ?s <Research_area> ?o7 . ?s <Party> ?o8 . ?s <Leader_of> ?o9 . ?s <Specialization_Of> ?o10 . ?s <Language> ?o11 . ?s <Patent> ?o12 . ?s <Space_Mission> ?o13 . ?s <Musical_Genre> ?o14 . ?s <uri> ?o15 . ?s <Episode_appearance> ?o16 . ?s <Height> ?o17 . ?s <Languages_Designed> ?o18 . ?s <Participated_in_conflict> ?o19 . ?s <Member_of> ?o20 . ?s <Film_Executive_Produced> ?o21 . ?s <Service> ?o22 . ?s <First_ascent> ?o23 . ?s <Belongs_to_Order> ?o24 }"}
+{"ts-ms":1796586497447,"event":"end","qid":"2549899267698440914","status":"ok"}
+{"ts-ms":1796586498115,"event":"start","qid":"11058253220433494168","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?v0 <Cause_of_death> ?v1 . ?v1 <Project> ?v2 . ?v2 <Governance_of> ?v3 . ?v3 <Department> ?v4 . ?v4 <Starring_TV_role> ?v5 . ?v5 <Peer> ?v6 . ?v6 <TV_regular_appearance> ?v7 . ?v7 <Research_area> ?v8 . ?v8 <Party> ?v9 . ?v9 <Leader_of> ?v10 . ?v10 <Specialization_Of> ?v11 . ?v11 <Language> ?v12 . ?v12 <Patent> ?v13 . ?v13 <Space_Mission> ?v14 . ?v14 <Musical_Genre> ?v15 . ?v15 <uri> ?v16 . ?v16 <Episode_appearance> ?v17 . ?v17 <Height> ?v18 . ?v18 <Languages_Designed> ?v19 . ?v19 <Participated_in_conflict> ?v20 . ?v20 <Member_of> ?v21 . ?v21 <Film_Executive_Produced> ?v22 . ?v22 <Service> ?v23 . ?v23 <First_ascent> ?v24 . ?v24 <Belongs_to_Order> ?v25 }"}
+{"ts-ms":1796586498828,"event":"end","qid":"11058253220433494168","status":"ok"}
+{"ts-ms":1796586499500,"event":"start","qid":"12624055498795050930","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Cause_of_death> ?o1 OPTIONAL { ?s <is-a> ?o2 } }"}
+{"ts-ms":1796586499506,"event":"end","qid":"12624055498795050930","status":"ok"}
+{"ts-ms":1796586500164,"event":"start","qid":"5681696036676740257","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 OPTIONAL { ?s <Cause_of_death> ?o2 } }"}
+{"ts-ms":1796586500171,"event":"end","qid":"5681696036676740257","status":"ok"}
+{"ts-ms":1796586500828,"event":"start","qid":"3093467405167865421","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 OPTIONAL { ?s <Profession> ?o2 } }"}
+{"ts-ms":1796586500840,"event":"end","qid":"3093467405167865421","status":"ok"}
+{"ts-ms":1796586501483,"event":"start","qid":"13374308362056777863","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Profession> ?o1 . OPTIONAL { ?s <is-a> ?o2 } }"}
+{"ts-ms":1796586501494,"event":"end","qid":"13374308362056777863","status":"ok"}
+{"ts-ms":1796586502151,"event":"start","qid":"7896617616068028918","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Employment_history> ?o1 . OPTIONAL { ?s <Place_of_death> ?o2 } }"}
+{"ts-ms":1796586502159,"event":"end","qid":"7896617616068028918","status":"ok"}
+{"ts-ms":1796586502806,"event":"start","qid":"5241313074923997975","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Place_of_death> ?o1 . OPTIONAL { ?s <Employment_history> ?o2 } }"}
+{"ts-ms":1796586502813,"event":"end","qid":"5241313074923997975","status":"ok"}
+{"ts-ms":1796586503471,"event":"start","qid":"8544206621494056516","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . ?s <is-a> ?o2 . OPTIONAL { ?s <kg/object_profile/prominent_type> ?o3 } }"}
+{"ts-ms":1796586503501,"event":"end","qid":"8544206621494056516","status":"ok"}
+{"ts-ms":1796586504168,"event":"start","qid":"17526179755507959458","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . OPTIONAL { ?s <is-a> ?o2 . ?s <kg/object_profile/prominent_type> ?o3 } }"}
+{"ts-ms":1796586504208,"event":"end","qid":"17526179755507959458","status":"ok"}
+{"ts-ms":1796586504891,"event":"start","qid":"17034144596797625703","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . ?b <is-a> ?c . OPTIONAL { ?c <Specialization_Of> ?d } }"}
+{"ts-ms":1796586504911,"event":"end","qid":"17034144596797625703","status":"ok"}
+{"ts-ms":1796586505552,"event":"start","qid":"1223234070725326081","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . OPTIONAL { ?b <is-a> ?c . ?c <Specialization_Of> ?d } }"}
+{"ts-ms":1796586505569,"event":"end","qid":"1223234070725326081","status":"ok"}
+{"ts-ms":1796586506210,"event":"start","qid":"1018425711021829580","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Cause_of_death> ?o1 MINUS { ?s <is-a> ?o2 } }"}
+{"ts-ms":1796586506215,"event":"end","qid":"1018425711021829580","status":"ok"}
+{"ts-ms":1796586506857,"event":"start","qid":"4583781418722626149","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 MINUS { ?s <Cause_of_death> ?o2 } }"}
+{"ts-ms":1796586506863,"event":"end","qid":"4583781418722626149","status":"ok"}
+{"ts-ms":1796586507512,"event":"start","qid":"12755060486099090641","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 MINUS { ?s <Profession> ?o2 } }"}
+{"ts-ms":1796586507523,"event":"end","qid":"12755060486099090641","status":"ok"}
+{"ts-ms":1796586508172,"event":"start","qid":"281104108331132158","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Profession> ?o1 . MINUS { ?s <is-a> ?o2 } }"}
+{"ts-ms":1796586508183,"event":"end","qid":"281104108331132158","status":"ok"}
+{"ts-ms":1796586508825,"event":"start","qid":"14736353861507777302","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Employment_history> ?o1 . MINUS { ?s <Place_of_death> ?o2 } }"}
+{"ts-ms":1796586508829,"event":"end","qid":"14736353861507777302","status":"ok"}
+{"ts-ms":1796586509477,"event":"start","qid":"8914559712472180060","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Place_of_death> ?o1 . MINUS { ?s <Employment_history> ?o2 } }"}
+{"ts-ms":1796586509481,"event":"end","qid":"8914559712472180060","status":"ok"}
+{"ts-ms":1796586510129,"event":"start","qid":"17584449108275916732","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . ?s <is-a> ?o2 . MINUS { ?s <kg/object_profile/prominent_type> ?o3 } }"}
+{"ts-ms":1796586510154,"event":"end","qid":"17584449108275916732","status":"ok"}
+{"ts-ms":1796586510800,"event":"start","qid":"14596874818479785295","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . MINUS { ?s <is-a> ?o2 . ?s <kg/object_profile/prominent_type> ?o3 } }"}
+{"ts-ms":1796586510826,"event":"end","qid":"14596874818479785295","status":"ok"}
+{"ts-ms":1796586511476,"event":"start","qid":"1057886673963780845","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . ?b <is-a> ?c . MINUS { ?c <Specialization_Of> ?d } }"}
+{"ts-ms":1796586511512,"event":"end","qid":"1057886673963780845","status":"ok"}
+{"ts-ms":1796586512166,"event":"start","qid":"14203148184961489018","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . MINUS { ?b <is-a> ?c . ?c <Specialization_Of> ?d } }"}
+{"ts-ms":1796586512184,"event":"end","qid":"14203148184961489018","status":"ok"}
+{"ts-ms":1796586512819,"event":"start","qid":"9224796899938599492","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Cause_of_death> ?o1 FILTER EXISTS { ?s <is-a> ?o2 } }"}
+{"ts-ms":1796586512823,"event":"end","qid":"9224796899938599492","status":"ok"}
+{"ts-ms":1796586513468,"event":"start","qid":"5547315061888689912","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 FILTER EXISTS { ?s <Cause_of_death> ?o2 } }"}
+{"ts-ms":1796586513478,"event":"end","qid":"5547315061888689912","status":"ok"}
+{"ts-ms":1796586514124,"event":"start","qid":"9141809603882139366","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 FILTER EXISTS { ?s <Profession> ?o2 } }"}
+{"ts-ms":1796586514136,"event":"end","qid":"9141809603882139366","status":"ok"}
+{"ts-ms":1796586514773,"event":"start","qid":"16212367851969255063","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Profession> ?o1 . FILTER EXISTS { ?s <is-a> ?o2 } }"}
+{"ts-ms":1796586514780,"event":"end","qid":"16212367851969255063","status":"ok"}
+{"ts-ms":1796586515426,"event":"start","qid":"4356044008980138449","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Employment_history> ?o1 . FILTER EXISTS { ?s <Place_of_death> ?o2 } }"}
+{"ts-ms":1796586515430,"event":"end","qid":"4356044008980138449","status":"ok"}
+{"ts-ms":1796586516068,"event":"start","qid":"3277826368450830116","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Place_of_death> ?o1 . FILTER EXISTS { ?s <Employment_history> ?o2 } }"}
+{"ts-ms":1796586516072,"event":"end","qid":"3277826368450830116","status":"ok"}
+{"ts-ms":1796586516703,"event":"start","qid":"39844387157915836","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . ?s <is-a> ?o2 . FILTER EXISTS { ?s <kg/object_profile/prominent_type> ?o3 } }"}
+{"ts-ms":1796586516736,"event":"end","qid":"39844387157915836","status":"ok"}
+{"ts-ms":1796586517381,"event":"start","qid":"1838742490864125550","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . FILTER EXISTS { ?s <is-a> ?o2 . ?s <kg/object_profile/prominent_type> ?o3 } }"}
+{"ts-ms":1796586517408,"event":"end","qid":"1838742490864125550","status":"ok"}
+{"ts-ms":1796586518053,"event":"start","qid":"14850109423012021283","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . ?b <is-a> ?c . FILTER EXISTS { ?c <Specialization_Of> ?d } }"}
+{"ts-ms":1796586518096,"event":"end","qid":"14850109423012021283","status":"ok"}
+{"ts-ms":1796586518744,"event":"start","qid":"16377538916215576129","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . FILTER EXISTS { ?b <is-a> ?c . ?c <Specialization_Of> ?d } }"}
+{"ts-ms":1796586518765,"event":"end","qid":"16377538916215576129","status":"ok"}
+{"ts-ms":1796586519405,"event":"start","qid":"7739512410147789874","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { { ?s <is-a> ?o } UNION { ?s <Profession> ?o } }"}
+{"ts-ms":1796586519406,"event":"end","qid":"7739512410147789874","status":"ok"}
+{"ts-ms":1796586520049,"event":"start","qid":"14377122439665533602","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { { ?s <label> ?o1 } UNION { ?s <is-a> ?o1 } ?s <kg/object_profile/prominent_type> ?o2 }"}
+{"ts-ms":1796586520078,"event":"end","qid":"14377122439665533602","status":"ok"}
+{"ts-ms":1796586520731,"event":"start","qid":"10136291301992560823","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { { ?s <Employment_history> ?o1 } UNION { ?s <Invention> ?o1 } ?s <Place_of_death> ?o2 }"}
+{"ts-ms":1796586520747,"event":"end","qid":"10136291301992560823","status":"ok"}
+{"ts-ms":1796586521389,"event":"start","qid":"7247016366726254489","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { { ?s <is-a> ?o1 } UNION { ?s <Profession> ?o1 } ?s <kg/object_profile/prominent_type> ?o2 }"}
+{"ts-ms":1796586521415,"event":"end","qid":"7247016366726254489","status":"ok"}
+{"ts-ms":1796586522064,"event":"start","qid":"4461529075741250756","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { { ?s <is-a> ?o } UNION { ?s <Profession> ?o } FILTER (?s = ?o) }"}
+{"ts-ms":1796586522076,"event":"end","qid":"4461529075741250756","status":"ok"}
+{"ts-ms":1796586522722,"event":"start","qid":"8329742883376793128","type":"query","client-ip":"","query":"SELECT ?object (COUNT(?subject) AS ?count) { ?subject <Gender> ?object } GROUP BY ?object ORDER BY DESC(?count) LIMIT 10"}
+{"ts-ms":1796586522730,"event":"end","qid":"8329742883376793128","status":"ok"}
+{"ts-ms":1796586523369,"event":"start","qid":"3083613990287534713","type":"query","client-ip":"","query":"SELECT ?object (COUNT(?subject) AS ?count) { ?subject <label> ?object } GROUP BY ?object ORDER BY DESC(?count) LIMIT 10"}
+{"ts-ms":1796586523374,"event":"end","qid":"3083613990287534713","status":"ok"}
+{"ts-ms":1796586524021,"event":"start","qid":"11287713919571726633","type":"query","client-ip":"","query":"SELECT (COUNT(?o) AS ?count) { ?s <Height> ?o }"}
+{"ts-ms":1796586524022,"event":"end","qid":"11287713919571726633","status":"ok"}
+{"ts-ms":1796586524677,"event":"start","qid":"15350756040878416379","type":"query","client-ip":"","query":"SELECT (SUM(?o) AS ?sum) { ?s <Height> ?o }"}
+{"ts-ms":1796586524678,"event":"end","qid":"15350756040878416379","status":"ok"}
+{"ts-ms":1796586525310,"event":"start","qid":"11485676366772485413","type":"query","client-ip":"","query":"SELECT (MIN(?o) AS ?min) { ?s <Height> ?o }"}
+{"ts-ms":1796586525312,"event":"end","qid":"11485676366772485413","status":"ok"}
+{"ts-ms":1796586525950,"event":"start","qid":"6663894127649522196","type":"query","client-ip":"","query":"SELECT (MAX(?o) AS ?max) { ?s <Height> ?o }"}
+{"ts-ms":1796586525951,"event":"end","qid":"6663894127649522196","status":"ok"}
+{"ts-ms":1796586526602,"event":"start","qid":"1042463002399543830","type":"query","client-ip":"","query":"SELECT (AVG(?o) AS ?avg) { ?s <Height> ?o }"}
+{"ts-ms":1796586526603,"event":"end","qid":"1042463002399543830","status":"ok"}
+{"ts-ms":1796586527250,"event":"start","qid":"548445756731765240","type":"query","client-ip":"","query":"SELECT (COUNT(?o) AS ?count) { ?s <label> ?o }"}
+{"ts-ms":1796586527252,"event":"end","qid":"548445756731765240","status":"ok"}
+{"ts-ms":1796586527894,"event":"start","qid":"5080943300562159170","type":"query","client-ip":"","query":"SELECT (MIN(?o) AS ?min) { ?s <label> ?o }"}
+{"ts-ms":1796586527897,"event":"end","qid":"5080943300562159170","status":"ok"}
+{"ts-ms":1796586528550,"event":"start","qid":"10738558114733624540","type":"query","client-ip":"","query":"SELECT (MAX(?o) AS ?max) { ?s <label> ?o }"}
+{"ts-ms":1796586528553,"event":"end","qid":"10738558114733624540","status":"ok"}
+{"ts-ms":1796586529193,"event":"start","qid":"14971595231265110986","type":"query","client-ip":"","query":"SELECT (SUM(STRLEN(?cat)) AS ?sum) { { SELECT (GROUP_CONCAT(?o; SEPARATOR=\" \") AS ?cat) { ?s <label> ?o } GROUP BY ?s } }"}
+{"ts-ms":1796586529209,"event":"end","qid":"14971595231265110986","status":"ok"}
+{"ts-ms":1796586529860,"event":"start","qid":"10583679566198943201","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?object) AS ?count) { ?subject <Gender> ?object }"}
+{"ts-ms":1796586529862,"event":"end","qid":"10583679566198943201","status":"ok"}
+{"ts-ms":1796586530511,"event":"start","qid":"7478174578119419396","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?object) AS ?count) { ?subject <label> ?object }"}
+{"ts-ms":1796586530515,"event":"end","qid":"7478174578119419396","status":"ok"}
+{"ts-ms":1796586531159,"event":"start","qid":"6760864826932180208","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) { ?s <Influenced_By>+ ?o }"}
+{"ts-ms":1796586531174,"event":"end","qid":"6760864826932180208","status":"ok"}
+{"ts-ms":1796586531816,"event":"start","qid":"7674473588338673469","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) { <Anthony_Giddens> <Influenced_By>+ ?o }"}
+{"ts-ms":1796586531818,"event":"end","qid":"7674473588338673469","status":"ok"}
+{"ts-ms":1796586532469,"event":"start","qid":"1799681318454455159","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) { ?s <Academic_advisor>/<Influenced_By>+ ?o }"}
+{"ts-ms":1796586532479,"event":"end","qid":"1799681318454455159","status":"ok"}
+{"ts-ms":1796586533124,"event":"start","qid":"369878124609492981","type":"query","client-ip":"","query":"SELECT (SUM(STRLEN(?o)) AS ?checksum) { ?s <http://www.w3.org/2000/01/rdf-schema#label> ?o }"}
+{"ts-ms":1796586533125,"event":"end","qid":"369878124609492981","status":"ok"}
+{"ts-ms":1796586533776,"event":"start","qid":"10660047726023834400","type":"query","client-ip":"","query":"SELECT (SUM(STRLEN(STRBEFORE(?o, \"a\"))) AS ?checksum) { ?s <http://www.w3.org/2000/01/rdf-schema#label> ?o }"}
+{"ts-ms":1796586533777,"event":"end","qid":"10660047726023834400","status":"ok"}
+{"ts-ms":1796586534428,"event":"start","qid":"14790625841299289778","type":"query","client-ip":"","query":"SELECT (SUM(STRLEN(STRAFTER(?o, \"a\"))) AS ?checksum) { ?s <http://www.w3.org/2000/01/rdf-schema#label> ?o }"}
+{"ts-ms":1796586534428,"event":"end","qid":"14790625841299289778","status":"ok"}
+{"ts-ms":1796586535069,"event":"start","qid":"22217954269313033","type":"query","client-ip":"","query":"PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> SELECT (SUM(xsd:integer(STRSTARTS(?o, \"a\"))) AS ?count) { ?s <http://www.w3.org/2000/01/rdf-schema#label> ?o }"}
+{"ts-ms":1796586535070,"event":"end","qid":"22217954269313033","status":"ok"}
+{"ts-ms":1796586535719,"event":"start","qid":"7645374112368174693","type":"query","client-ip":"","query":"PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> SELECT (SUM(xsd:integer(STRENDS(?o, \"a\"))) AS ?count) { ?s <http://www.w3.org/2000/01/rdf-schema#label> ?o }"}
+{"ts-ms":1796586535720,"event":"end","qid":"7645374112368174693","status":"ok"}
+{"ts-ms":1796586536369,"event":"start","qid":"10738268251498490220","type":"query","client-ip":"","query":"SELECT ?s ?o WHERE { ?s <is-a> ?o } LIMIT 10"}
+{"ts-ms":1796586536370,"event":"end","qid":"10738268251498490220","status":"ok"}
+{"ts-ms":1796586536997,"event":"start","qid":"6025466240776601914","type":"query","client-ip":"","query":"SELECT ?s ?o WHERE { ?s <is-a> ?o } LIMIT 1000"}
+{"ts-ms":1796586537000,"event":"end","qid":"6025466240776601914","status":"ok"}
+{"ts-ms":1796586537651,"event":"start","qid":"4366239148806315878","type":"query","client-ip":"","query":"SELECT ?s ?o WHERE { ?s <is-a> ?o } LIMIT 100000"}
+{"ts-ms":1796586537848,"event":"end","qid":"4366239148806315878","status":"ok"}
+{"ts-ms":1796586538728,"event":"start","qid":"12443561186994273384","type":"query","client-ip":"","query":"SELECT ?s ?o WHERE { ?s <is-a> ?o } LIMIT 1000000"}
+{"ts-ms":1796586539009,"event":"end","qid":"12443561186994273384","status":"ok"}
+{"ts-ms":1796586539947,"event":"start","qid":"18279832849489757123","type":"query","client-ip":"","query":"SELECT ?s ?o WHERE { ?s <is-a> ?o } LIMIT 10000000"}
+{"ts-ms":1796586540233,"event":"end","qid":"18279832849489757123","status":"ok"}
+{"ts-ms":1796586541177,"event":"start","qid":"18380873015636557816","type":"query","client-ip":"","query":"SELECT (SUM(?o) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586541179,"event":"end","qid":"18380873015636557816","status":"ok"}
+{"ts-ms":1796586541839,"event":"start","qid":"16642023663433870873","type":"query","client-ip":"","query":"SELECT (SUM(ABS(?o)) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586541840,"event":"end","qid":"16642023663433870873","status":"ok"}
+{"ts-ms":1796586542482,"event":"start","qid":"6207492555065071792","type":"query","client-ip":"","query":"SELECT (SUM(CEIL(?o)) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586542483,"event":"end","qid":"6207492555065071792","status":"ok"}
+{"ts-ms":1796586543126,"event":"start","qid":"10489298162772642915","type":"query","client-ip":"","query":"SELECT (SUM(FLOOR(?o)) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586543127,"event":"end","qid":"10489298162772642915","status":"ok"}
+{"ts-ms":1796586543763,"event":"start","qid":"14620908770519023620","type":"query","client-ip":"","query":"SELECT (SUM(ROUND(?o)) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586543765,"event":"end","qid":"14620908770519023620","status":"ok"}
+{"ts-ms":1796586544418,"event":"start","qid":"13544590916052062478","type":"query","client-ip":"","query":"SELECT (SUM(?o + ?o) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586544419,"event":"end","qid":"13544590916052062478","status":"ok"}
+{"ts-ms":1796586545060,"event":"start","qid":"356339068691405772","type":"query","client-ip":"","query":"SELECT (SUM(?o > 0) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586545061,"event":"end","qid":"356339068691405772","status":"ok"}
+{"ts-ms":1796586545712,"event":"start","qid":"905965747928484817","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) { ?s <is-a> ?o . FILTER (?s = ?o) }"}
+{"ts-ms":1796586545720,"event":"end","qid":"905965747928484817","status":"ok"}
+{"ts-ms":1796586546368,"event":"start","qid":"13585698933495757927","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) { ?s <is-a> ?o . FILTER (?s != ?o) }"}
+{"ts-ms":1796586546381,"event":"end","qid":"13585698933495757927","status":"ok"}
+{"ts-ms":1796586547036,"event":"start","qid":"5169120707512272663","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) { ?s <label> ?o . FILTER(LANG(?o) = \"en\") }"}
+{"ts-ms":1796586547037,"event":"end","qid":"5169120707512272663","status":"ok"}
+{"ts-ms":1796586547688,"event":"start","qid":"8234845447077184359","type":"query","client-ip":"","query":"SELECT (SUM(YEAR(?o)) AS ?sum) WHERE { ?s <Date_of_birth> ?o }"}
+{"ts-ms":1796586547691,"event":"end","qid":"8234845447077184359","status":"ok"}
+{"ts-ms":1796586548343,"event":"start","qid":"1345602877910920861","type":"query","client-ip":"","query":"SELECT (SUM(MONTH(?o)) AS ?sum) WHERE { ?s <Date_of_birth> ?o }"}
+{"ts-ms":1796586548346,"event":"end","qid":"1345602877910920861","status":"ok"}
+{"ts-ms":1796586548991,"event":"start","qid":"14028890414617787412","type":"query","client-ip":"","query":"SELECT (SUM(DAY(?o)) AS ?sum) WHERE { ?s <Date_of_birth> ?o }"}
+{"ts-ms":1796586548994,"event":"end","qid":"14028890414617787412","status":"ok"}
+{"ts-ms":1796586549642,"event":"start","qid":"10495974692812197504","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796586549643,"event":"end","qid":"10495974692812197504","status":"ok"}
+{"ts-ms":1796586550279,"event":"start","qid":"5366732015432098195","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?s) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796586550279,"event":"end","qid":"5366732015432098195","status":"ok"}
+{"ts-ms":1796586550916,"event":"start","qid":"9256400359281304693","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?p) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796586550917,"event":"end","qid":"9256400359281304693","status":"ok"}
+{"ts-ms":1796586551563,"event":"start","qid":"14424501912231303669","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?o) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796586551564,"event":"end","qid":"14424501912231303669","status":"ok"}
+{"ts-ms":1796586552222,"event":"start","qid":"6758986112356323247","type":"query","client-ip":"","query":"SELECT (COUNT(?o) AS ?count) WHERE { ?s ?p ?o FILTER ISLITERAL(?o) }"}
+{"ts-ms":1796586552232,"event":"end","qid":"6758986112356323247","status":"ok"}
+{"ts-ms":1796586552873,"event":"start","qid":"9816452839959593817","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) WHERE { ?s ?p ?o FILTER ISBLANK(?s) }"}
+{"ts-ms":1796586552874,"event":"end","qid":"9816452839959593817","status":"ok"}
+{"ts-ms":1796586616570,"event":"start","qid":"17917351457750715162","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Cause_of_death> ?o1 . ?s <is-a> ?o2 }"}
+{"ts-ms":1796586616582,"event":"end","qid":"17917351457750715162","status":"ok"}
+{"ts-ms":1796586617255,"event":"start","qid":"14329637293310485755","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 . ?s <Cause_of_death> ?o2 }"}
+{"ts-ms":1796586617262,"event":"end","qid":"14329637293310485755","status":"ok"}
+{"ts-ms":1796586617904,"event":"start","qid":"5138996510410677768","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 . ?s <Profession> ?o2 }"}
+{"ts-ms":1796586617916,"event":"end","qid":"5138996510410677768","status":"ok"}
+{"ts-ms":1796586618564,"event":"start","qid":"16333419624669294800","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Profession> ?o1 . ?s <is-a> ?o2 }"}
+{"ts-ms":1796586618576,"event":"end","qid":"16333419624669294800","status":"ok"}
+{"ts-ms":1796586619220,"event":"start","qid":"12618233213216934510","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Profession> ?o1 . ?s <is-a> ?o2 }"}
+{"ts-ms":1796586619231,"event":"end","qid":"12618233213216934510","status":"ok"}
+{"ts-ms":1796586619870,"event":"start","qid":"418308671048429462","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Employment_history> ?o1 . ?s <Place_of_death> ?o2 }"}
+{"ts-ms":1796586619879,"event":"end","qid":"418308671048429462","status":"ok"}
+{"ts-ms":1796586620519,"event":"start","qid":"6087708033274841100","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . ?s <is-a> ?o2 . ?s <kg/object_profile/prominent_type> ?o3 }"}
+{"ts-ms":1796586620545,"event":"end","qid":"6087708033274841100","status":"ok"}
+{"ts-ms":1796586621192,"event":"start","qid":"12397840234378668157","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . ?b <is-a> ?c . ?c <Specialization_Of> ?d }"}
+{"ts-ms":1796586621210,"event":"end","qid":"12397840234378668157","status":"ok"}
+{"ts-ms":1796586621861,"event":"start","qid":"5078440207829123290","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Cause_of_death> ?o0 . ?s <Project> ?o1 . ?s <Governance_of> ?o2 . ?s <Department> ?o3 . ?s <Starring_TV_role> ?o4 . ?s <Peer> ?o5 . ?s <TV_regular_appearance> ?o6 . ?s <Research_area> ?o7 . ?s <Party> ?o8 . ?s <Leader_of> ?o9 . ?s <Specialization_Of> ?o10 . ?s <Language> ?o11 . ?s <Patent> ?o12 . ?s <Space_Mission> ?o13 . ?s <Musical_Genre> ?o14 . ?s <uri> ?o15 . ?s <Episode_appearance> ?o16 . ?s <Height> ?o17 . ?s <Languages_Designed> ?o18 . ?s <Participated_in_conflict> ?o19 . ?s <Member_of> ?o20 . ?s <Film_Executive_Produced> ?o21 . ?s <Service> ?o22 . ?s <First_ascent> ?o23 . ?s <Belongs_to_Order> ?o24 }"}
+{"ts-ms":1796586621950,"event":"end","qid":"5078440207829123290","status":"ok"}
+{"ts-ms":1796586622604,"event":"start","qid":"3995257095107796757","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?v0 <Cause_of_death> ?v1 . ?v1 <Project> ?v2 . ?v2 <Governance_of> ?v3 . ?v3 <Department> ?v4 . ?v4 <Starring_TV_role> ?v5 . ?v5 <Peer> ?v6 . ?v6 <TV_regular_appearance> ?v7 . ?v7 <Research_area> ?v8 . ?v8 <Party> ?v9 . ?v9 <Leader_of> ?v10 . ?v10 <Specialization_Of> ?v11 . ?v11 <Language> ?v12 . ?v12 <Patent> ?v13 . ?v13 <Space_Mission> ?v14 . ?v14 <Musical_Genre> ?v15 . ?v15 <uri> ?v16 . ?v16 <Episode_appearance> ?v17 . ?v17 <Height> ?v18 . ?v18 <Languages_Designed> ?v19 . ?v19 <Participated_in_conflict> ?v20 . ?v20 <Member_of> ?v21 . ?v21 <Film_Executive_Produced> ?v22 . ?v22 <Service> ?v23 . ?v23 <First_ascent> ?v24 . ?v24 <Belongs_to_Order> ?v25 }"}
+{"ts-ms":1796586623322,"event":"end","qid":"3995257095107796757","status":"ok"}
+{"ts-ms":1796586624005,"event":"start","qid":"8615961604135464125","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Cause_of_death> ?o1 OPTIONAL { ?s <is-a> ?o2 } }"}
+{"ts-ms":1796586624012,"event":"end","qid":"8615961604135464125","status":"ok"}
+{"ts-ms":1796586624667,"event":"start","qid":"5050968058355890329","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 OPTIONAL { ?s <Cause_of_death> ?o2 } }"}
+{"ts-ms":1796586624674,"event":"end","qid":"5050968058355890329","status":"ok"}
+{"ts-ms":1796586625364,"event":"start","qid":"6119115749866412710","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 OPTIONAL { ?s <Profession> ?o2 } }"}
+{"ts-ms":1796586625376,"event":"end","qid":"6119115749866412710","status":"ok"}
+{"ts-ms":1796586626020,"event":"start","qid":"6448329888072065116","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Profession> ?o1 . OPTIONAL { ?s <is-a> ?o2 } }"}
+{"ts-ms":1796586626031,"event":"end","qid":"6448329888072065116","status":"ok"}
+{"ts-ms":1796586626682,"event":"start","qid":"16467901613742035227","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Employment_history> ?o1 . OPTIONAL { ?s <Place_of_death> ?o2 } }"}
+{"ts-ms":1796586626690,"event":"end","qid":"16467901613742035227","status":"ok"}
+{"ts-ms":1796586627333,"event":"start","qid":"17788180821154293957","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Place_of_death> ?o1 . OPTIONAL { ?s <Employment_history> ?o2 } }"}
+{"ts-ms":1796586627341,"event":"end","qid":"17788180821154293957","status":"ok"}
+{"ts-ms":1796586627983,"event":"start","qid":"1244088641989383122","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . ?s <is-a> ?o2 . OPTIONAL { ?s <kg/object_profile/prominent_type> ?o3 } }"}
+{"ts-ms":1796586628013,"event":"end","qid":"1244088641989383122","status":"ok"}
+{"ts-ms":1796586628663,"event":"start","qid":"15628823054128012169","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . OPTIONAL { ?s <is-a> ?o2 . ?s <kg/object_profile/prominent_type> ?o3 } }"}
+{"ts-ms":1796586628692,"event":"end","qid":"15628823054128012169","status":"ok"}
+{"ts-ms":1796586629348,"event":"start","qid":"17989017411867868221","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . ?b <is-a> ?c . OPTIONAL { ?c <Specialization_Of> ?d } }"}
+{"ts-ms":1796586629368,"event":"end","qid":"17989017411867868221","status":"ok"}
+{"ts-ms":1796586630026,"event":"start","qid":"2111706871460576588","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . OPTIONAL { ?b <is-a> ?c . ?c <Specialization_Of> ?d } }"}
+{"ts-ms":1796586630042,"event":"end","qid":"2111706871460576588","status":"ok"}
+{"ts-ms":1796586630686,"event":"start","qid":"1878257669448989094","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Cause_of_death> ?o1 MINUS { ?s <is-a> ?o2 } }"}
+{"ts-ms":1796586630692,"event":"end","qid":"1878257669448989094","status":"ok"}
+{"ts-ms":1796586631365,"event":"start","qid":"4930051254895042604","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 MINUS { ?s <Cause_of_death> ?o2 } }"}
+{"ts-ms":1796586631372,"event":"end","qid":"4930051254895042604","status":"ok"}
+{"ts-ms":1796586632042,"event":"start","qid":"12884891186609700023","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 MINUS { ?s <Profession> ?o2 } }"}
+{"ts-ms":1796586632053,"event":"end","qid":"12884891186609700023","status":"ok"}
+{"ts-ms":1796586632707,"event":"start","qid":"1896962103622035193","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Profession> ?o1 . MINUS { ?s <is-a> ?o2 } }"}
+{"ts-ms":1796586632717,"event":"end","qid":"1896962103622035193","status":"ok"}
+{"ts-ms":1796586633378,"event":"start","qid":"14755797141431929951","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Employment_history> ?o1 . MINUS { ?s <Place_of_death> ?o2 } }"}
+{"ts-ms":1796586633382,"event":"end","qid":"14755797141431929951","status":"ok"}
+{"ts-ms":1796586634048,"event":"start","qid":"5351139901621171119","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Place_of_death> ?o1 . MINUS { ?s <Employment_history> ?o2 } }"}
+{"ts-ms":1796586634052,"event":"end","qid":"5351139901621171119","status":"ok"}
+{"ts-ms":1796586634706,"event":"start","qid":"492826353220348049","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . ?s <is-a> ?o2 . MINUS { ?s <kg/object_profile/prominent_type> ?o3 } }"}
+{"ts-ms":1796586634733,"event":"end","qid":"492826353220348049","status":"ok"}
+{"ts-ms":1796586635391,"event":"start","qid":"9695837166016315936","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . MINUS { ?s <is-a> ?o2 . ?s <kg/object_profile/prominent_type> ?o3 } }"}
+{"ts-ms":1796586635417,"event":"end","qid":"9695837166016315936","status":"ok"}
+{"ts-ms":1796586636074,"event":"start","qid":"5621981366839226007","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . ?b <is-a> ?c . MINUS { ?c <Specialization_Of> ?d } }"}
+{"ts-ms":1796586636113,"event":"end","qid":"5621981366839226007","status":"ok"}
+{"ts-ms":1796586636772,"event":"start","qid":"14665906277515624797","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . MINUS { ?b <is-a> ?c . ?c <Specialization_Of> ?d } }"}
+{"ts-ms":1796586636791,"event":"end","qid":"14665906277515624797","status":"ok"}
+{"ts-ms":1796586637457,"event":"start","qid":"9407259786140844289","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Cause_of_death> ?o1 FILTER EXISTS { ?s <is-a> ?o2 } }"}
+{"ts-ms":1796586637462,"event":"end","qid":"9407259786140844289","status":"ok"}
+{"ts-ms":1796586638122,"event":"start","qid":"7305388446671575960","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 FILTER EXISTS { ?s <Cause_of_death> ?o2 } }"}
+{"ts-ms":1796586638132,"event":"end","qid":"7305388446671575960","status":"ok"}
+{"ts-ms":1796586638796,"event":"start","qid":"16571986880512978744","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 FILTER EXISTS { ?s <Profession> ?o2 } }"}
+{"ts-ms":1796586638807,"event":"end","qid":"16571986880512978744","status":"ok"}
+{"ts-ms":1796586639458,"event":"start","qid":"13798309585060821188","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Profession> ?o1 . FILTER EXISTS { ?s <is-a> ?o2 } }"}
+{"ts-ms":1796586639465,"event":"end","qid":"13798309585060821188","status":"ok"}
+{"ts-ms":1796586640117,"event":"start","qid":"14207642244040340081","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Employment_history> ?o1 . FILTER EXISTS { ?s <Place_of_death> ?o2 } }"}
+{"ts-ms":1796586640120,"event":"end","qid":"14207642244040340081","status":"ok"}
+{"ts-ms":1796586640764,"event":"start","qid":"16291405295293861644","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Place_of_death> ?o1 . FILTER EXISTS { ?s <Employment_history> ?o2 } }"}
+{"ts-ms":1796586640768,"event":"end","qid":"16291405295293861644","status":"ok"}
+{"ts-ms":1796586641423,"event":"start","qid":"144918566258355370","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . ?s <is-a> ?o2 . FILTER EXISTS { ?s <kg/object_profile/prominent_type> ?o3 } }"}
+{"ts-ms":1796586641456,"event":"end","qid":"144918566258355370","status":"ok"}
+{"ts-ms":1796586642098,"event":"start","qid":"5792701585517605014","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . FILTER EXISTS { ?s <is-a> ?o2 . ?s <kg/object_profile/prominent_type> ?o3 } }"}
+{"ts-ms":1796586642126,"event":"end","qid":"5792701585517605014","status":"ok"}
+{"ts-ms":1796586642763,"event":"start","qid":"14953069819964210612","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . ?b <is-a> ?c . FILTER EXISTS { ?c <Specialization_Of> ?d } }"}
+{"ts-ms":1796586642805,"event":"end","qid":"14953069819964210612","status":"ok"}
+{"ts-ms":1796586643461,"event":"start","qid":"7967733713568020105","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . FILTER EXISTS { ?b <is-a> ?c . ?c <Specialization_Of> ?d } }"}
+{"ts-ms":1796586643482,"event":"end","qid":"7967733713568020105","status":"ok"}
+{"ts-ms":1796586644135,"event":"start","qid":"10326237862295210676","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { { ?s <is-a> ?o } UNION { ?s <Profession> ?o } }"}
+{"ts-ms":1796586644137,"event":"end","qid":"10326237862295210676","status":"ok"}
+{"ts-ms":1796586644788,"event":"start","qid":"12504385001115272967","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { { ?s <label> ?o1 } UNION { ?s <is-a> ?o1 } ?s <kg/object_profile/prominent_type> ?o2 }"}
+{"ts-ms":1796586644815,"event":"end","qid":"12504385001115272967","status":"ok"}
+{"ts-ms":1796586645479,"event":"start","qid":"16146240276103805981","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { { ?s <Employment_history> ?o1 } UNION { ?s <Invention> ?o1 } ?s <Place_of_death> ?o2 }"}
+{"ts-ms":1796586645490,"event":"end","qid":"16146240276103805981","status":"ok"}
+{"ts-ms":1796586646140,"event":"start","qid":"4506467035877248416","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { { ?s <is-a> ?o1 } UNION { ?s <Profession> ?o1 } ?s <kg/object_profile/prominent_type> ?o2 }"}
+{"ts-ms":1796586646166,"event":"end","qid":"4506467035877248416","status":"ok"}
+{"ts-ms":1796586646815,"event":"start","qid":"6483446572247930561","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { { ?s <is-a> ?o } UNION { ?s <Profession> ?o } FILTER (?s = ?o) }"}
+{"ts-ms":1796586646827,"event":"end","qid":"6483446572247930561","status":"ok"}
+{"ts-ms":1796586647472,"event":"start","qid":"9305036977744329739","type":"query","client-ip":"","query":"SELECT ?object (COUNT(?subject) AS ?count) { ?subject <Gender> ?object } GROUP BY ?object ORDER BY DESC(?count) LIMIT 10"}
+{"ts-ms":1796586647475,"event":"end","qid":"9305036977744329739","status":"ok"}
+{"ts-ms":1796586648120,"event":"start","qid":"14001175037771436685","type":"query","client-ip":"","query":"SELECT ?object (COUNT(?subject) AS ?count) { ?subject <label> ?object } GROUP BY ?object ORDER BY DESC(?count) LIMIT 10"}
+{"ts-ms":1796586648126,"event":"end","qid":"14001175037771436685","status":"ok"}
+{"ts-ms":1796586648767,"event":"start","qid":"10111132231651443347","type":"query","client-ip":"","query":"SELECT (COUNT(?o) AS ?count) { ?s <Height> ?o }"}
+{"ts-ms":1796586648768,"event":"end","qid":"10111132231651443347","status":"ok"}
+{"ts-ms":1796586649425,"event":"start","qid":"3976221619401398944","type":"query","client-ip":"","query":"SELECT (SUM(?o) AS ?sum) { ?s <Height> ?o }"}
+{"ts-ms":1796586649426,"event":"end","qid":"3976221619401398944","status":"ok"}
+{"ts-ms":1796586650071,"event":"start","qid":"14783439606573227614","type":"query","client-ip":"","query":"SELECT (MIN(?o) AS ?min) { ?s <Height> ?o }"}
+{"ts-ms":1796586650072,"event":"end","qid":"14783439606573227614","status":"ok"}
+{"ts-ms":1796586650726,"event":"start","qid":"16934544521568815896","type":"query","client-ip":"","query":"SELECT (MAX(?o) AS ?max) { ?s <Height> ?o }"}
+{"ts-ms":1796586650727,"event":"end","qid":"16934544521568815896","status":"ok"}
+{"ts-ms":1796586651364,"event":"start","qid":"4355375696619287243","type":"query","client-ip":"","query":"SELECT (AVG(?o) AS ?avg) { ?s <Height> ?o }"}
+{"ts-ms":1796586651365,"event":"end","qid":"4355375696619287243","status":"ok"}
+{"ts-ms":1796586652047,"event":"start","qid":"12816583320792218939","type":"query","client-ip":"","query":"SELECT (COUNT(?o) AS ?count) { ?s <label> ?o }"}
+{"ts-ms":1796586652049,"event":"end","qid":"12816583320792218939","status":"ok"}
+{"ts-ms":1796586652724,"event":"start","qid":"2252282243399382912","type":"query","client-ip":"","query":"SELECT (MIN(?o) AS ?min) { ?s <label> ?o }"}
+{"ts-ms":1796586652727,"event":"end","qid":"2252282243399382912","status":"ok"}
+{"ts-ms":1796586653439,"event":"start","qid":"9821725216248085643","type":"query","client-ip":"","query":"SELECT (MAX(?o) AS ?max) { ?s <label> ?o }"}
+{"ts-ms":1796586653442,"event":"end","qid":"9821725216248085643","status":"ok"}
+{"ts-ms":1796586654095,"event":"start","qid":"12415845733963023864","type":"query","client-ip":"","query":"SELECT (SUM(STRLEN(?cat)) AS ?sum) { { SELECT (GROUP_CONCAT(?o; SEPARATOR=\" \") AS ?cat) { ?s <label> ?o } GROUP BY ?s } }"}
+{"ts-ms":1796586654108,"event":"end","qid":"12415845733963023864","status":"ok"}
+{"ts-ms":1796586654768,"event":"start","qid":"1493394319196008555","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?object) AS ?count) { ?subject <Gender> ?object }"}
+{"ts-ms":1796586654770,"event":"end","qid":"1493394319196008555","status":"ok"}
+{"ts-ms":1796586655424,"event":"start","qid":"14313207108324593585","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?object) AS ?count) { ?subject <label> ?object }"}
+{"ts-ms":1796586655427,"event":"end","qid":"14313207108324593585","status":"ok"}
+{"ts-ms":1796586656092,"event":"start","qid":"6946015051716027859","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) { ?s <Influenced_By>+ ?o }"}
+{"ts-ms":1796586656106,"event":"end","qid":"6946015051716027859","status":"ok"}
+{"ts-ms":1796586656766,"event":"start","qid":"2342604708972275158","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) { <Anthony_Giddens> <Influenced_By>+ ?o }"}
+{"ts-ms":1796586656768,"event":"end","qid":"2342604708972275158","status":"ok"}
+{"ts-ms":1796586657442,"event":"start","qid":"9622520840787008710","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) { ?s <Academic_advisor>/<Influenced_By>+ ?o }"}
+{"ts-ms":1796586657452,"event":"end","qid":"9622520840787008710","status":"ok"}
+{"ts-ms":1796586658111,"event":"start","qid":"7458263631949686263","type":"query","client-ip":"","query":"SELECT (SUM(STRLEN(?o)) AS ?checksum) { ?s <http://www.w3.org/2000/01/rdf-schema#label> ?o }"}
+{"ts-ms":1796586658112,"event":"end","qid":"7458263631949686263","status":"ok"}
+{"ts-ms":1796586658768,"event":"start","qid":"15451947599285282873","type":"query","client-ip":"","query":"SELECT (SUM(STRLEN(STRBEFORE(?o, \"a\"))) AS ?checksum) { ?s <http://www.w3.org/2000/01/rdf-schema#label> ?o }"}
+{"ts-ms":1796586658768,"event":"end","qid":"15451947599285282873","status":"ok"}
+{"ts-ms":1796586659414,"event":"start","qid":"4051050214829131224","type":"query","client-ip":"","query":"SELECT (SUM(STRLEN(STRAFTER(?o, \"a\"))) AS ?checksum) { ?s <http://www.w3.org/2000/01/rdf-schema#label> ?o }"}
+{"ts-ms":1796586659414,"event":"end","qid":"4051050214829131224","status":"ok"}
+{"ts-ms":1796586660059,"event":"start","qid":"2996815266462565903","type":"query","client-ip":"","query":"PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> SELECT (SUM(xsd:integer(STRSTARTS(?o, \"a\"))) AS ?count) { ?s <http://www.w3.org/2000/01/rdf-schema#label> ?o }"}
+{"ts-ms":1796586660060,"event":"end","qid":"2996815266462565903","status":"ok"}
+{"ts-ms":1796586660728,"event":"start","qid":"17467201992723291769","type":"query","client-ip":"","query":"PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> SELECT (SUM(xsd:integer(STRENDS(?o, \"a\"))) AS ?count) { ?s <http://www.w3.org/2000/01/rdf-schema#label> ?o }"}
+{"ts-ms":1796586660729,"event":"end","qid":"17467201992723291769","status":"ok"}
+{"ts-ms":1796586661394,"event":"start","qid":"473571235157817371","type":"query","client-ip":"","query":"SELECT ?s ?o WHERE { ?s <is-a> ?o } LIMIT 10"}
+{"ts-ms":1796586661395,"event":"end","qid":"473571235157817371","status":"ok"}
+{"ts-ms":1796586662044,"event":"start","qid":"6156391861567864334","type":"query","client-ip":"","query":"SELECT ?s ?o WHERE { ?s <is-a> ?o } LIMIT 1000"}
+{"ts-ms":1796586662047,"event":"end","qid":"6156391861567864334","status":"ok"}
+{"ts-ms":1796586662692,"event":"start","qid":"261552641805112708","type":"query","client-ip":"","query":"SELECT ?s ?o WHERE { ?s <is-a> ?o } LIMIT 100000"}
+{"ts-ms":1796586662875,"event":"end","qid":"261552641805112708","status":"ok"}
+{"ts-ms":1796586663772,"event":"start","qid":"6596361460613131619","type":"query","client-ip":"","query":"SELECT ?s ?o WHERE { ?s <is-a> ?o } LIMIT 1000000"}
+{"ts-ms":1796586664038,"event":"end","qid":"6596361460613131619","status":"ok"}
+{"ts-ms":1796586664989,"event":"start","qid":"4100750027069777226","type":"query","client-ip":"","query":"SELECT ?s ?o WHERE { ?s <is-a> ?o } LIMIT 10000000"}
+{"ts-ms":1796586665258,"event":"end","qid":"4100750027069777226","status":"ok"}
+{"ts-ms":1796586666196,"event":"start","qid":"8427311466982673943","type":"query","client-ip":"","query":"SELECT (SUM(?o) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586666198,"event":"end","qid":"8427311466982673943","status":"ok"}
+{"ts-ms":1796586666871,"event":"start","qid":"15096752044266258235","type":"query","client-ip":"","query":"SELECT (SUM(ABS(?o)) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586666872,"event":"end","qid":"15096752044266258235","status":"ok"}
+{"ts-ms":1796586667534,"event":"start","qid":"10485123531383592162","type":"query","client-ip":"","query":"SELECT (SUM(CEIL(?o)) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586667535,"event":"end","qid":"10485123531383592162","status":"ok"}
+{"ts-ms":1796586668199,"event":"start","qid":"5953616967594352434","type":"query","client-ip":"","query":"SELECT (SUM(FLOOR(?o)) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586668200,"event":"end","qid":"5953616967594352434","status":"ok"}
+{"ts-ms":1796586668873,"event":"start","qid":"1643009201417273269","type":"query","client-ip":"","query":"SELECT (SUM(ROUND(?o)) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586668874,"event":"end","qid":"1643009201417273269","status":"ok"}
+{"ts-ms":1796586669560,"event":"start","qid":"4835620446166360596","type":"query","client-ip":"","query":"SELECT (SUM(?o + ?o) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586669561,"event":"end","qid":"4835620446166360596","status":"ok"}
+{"ts-ms":1796586670228,"event":"start","qid":"16946795880019943474","type":"query","client-ip":"","query":"SELECT (SUM(?o > 0) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586670229,"event":"end","qid":"16946795880019943474","status":"ok"}
+{"ts-ms":1796586670891,"event":"start","qid":"1291322389169757230","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) { ?s <is-a> ?o . FILTER (?s = ?o) }"}
+{"ts-ms":1796586670900,"event":"end","qid":"1291322389169757230","status":"ok"}
+{"ts-ms":1796586671557,"event":"start","qid":"8950241551594293751","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) { ?s <is-a> ?o . FILTER (?s != ?o) }"}
+{"ts-ms":1796586671571,"event":"end","qid":"8950241551594293751","status":"ok"}
+{"ts-ms":1796586672229,"event":"start","qid":"1415271177675467756","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) { ?s <label> ?o . FILTER(LANG(?o) = \"en\") }"}
+{"ts-ms":1796586672230,"event":"end","qid":"1415271177675467756","status":"ok"}
+{"ts-ms":1796586672898,"event":"start","qid":"2715869429223802597","type":"query","client-ip":"","query":"SELECT (SUM(YEAR(?o)) AS ?sum) WHERE { ?s <Date_of_birth> ?o }"}
+{"ts-ms":1796586672901,"event":"end","qid":"2715869429223802597","status":"ok"}
+{"ts-ms":1796586673563,"event":"start","qid":"1369131807859796018","type":"query","client-ip":"","query":"SELECT (SUM(MONTH(?o)) AS ?sum) WHERE { ?s <Date_of_birth> ?o }"}
+{"ts-ms":1796586673566,"event":"end","qid":"1369131807859796018","status":"ok"}
+{"ts-ms":1796586674228,"event":"start","qid":"15540576725698688284","type":"query","client-ip":"","query":"SELECT (SUM(DAY(?o)) AS ?sum) WHERE { ?s <Date_of_birth> ?o }"}
+{"ts-ms":1796586674231,"event":"end","qid":"15540576725698688284","status":"ok"}
+{"ts-ms":1796586674882,"event":"start","qid":"13746268639540108939","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796586674883,"event":"end","qid":"13746268639540108939","status":"ok"}
+{"ts-ms":1796586675546,"event":"start","qid":"14753983213882588250","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?s) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796586675546,"event":"end","qid":"14753983213882588250","status":"ok"}
+{"ts-ms":1796586676194,"event":"start","qid":"8025411025292958223","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?p) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796586676194,"event":"end","qid":"8025411025292958223","status":"ok"}
+{"ts-ms":1796586676837,"event":"start","qid":"2899709634096236231","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?o) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796586676837,"event":"end","qid":"2899709634096236231","status":"ok"}
+{"ts-ms":1796586677487,"event":"start","qid":"17297834208400456446","type":"query","client-ip":"","query":"SELECT (COUNT(?o) AS ?count) WHERE { ?s ?p ?o FILTER ISLITERAL(?o) }"}
+{"ts-ms":1796586677497,"event":"end","qid":"17297834208400456446","status":"ok"}
+{"ts-ms":1796586678145,"event":"start","qid":"7101708624424332762","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) WHERE { ?s ?p ?o FILTER ISBLANK(?s) }"}
+{"ts-ms":1796586678146,"event":"end","qid":"7101708624424332762","status":"ok"}
+{"ts-ms":1796586929179,"event":"start","qid":"17793958286633959588","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Cause_of_death> ?o1 . ?s <is-a> ?o2 }"}
+{"ts-ms":1796586929188,"event":"end","qid":"17793958286633959588","status":"ok"}
+{"ts-ms":1796586929876,"event":"start","qid":"8919691447928268557","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 . ?s <Cause_of_death> ?o2 }"}
+{"ts-ms":1796586929883,"event":"end","qid":"8919691447928268557","status":"ok"}
+{"ts-ms":1796586930534,"event":"start","qid":"16800820094677001295","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 . ?s <Profession> ?o2 }"}
+{"ts-ms":1796586930545,"event":"end","qid":"16800820094677001295","status":"ok"}
+{"ts-ms":1796586931194,"event":"start","qid":"6172150140443635227","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Profession> ?o1 . ?s <is-a> ?o2 }"}
+{"ts-ms":1796586931205,"event":"end","qid":"6172150140443635227","status":"ok"}
+{"ts-ms":1796586931853,"event":"start","qid":"9597115895583980801","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Profession> ?o1 . ?s <is-a> ?o2 }"}
+{"ts-ms":1796586931864,"event":"end","qid":"9597115895583980801","status":"ok"}
+{"ts-ms":1796586932516,"event":"start","qid":"13110509270491267059","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Employment_history> ?o1 . ?s <Place_of_death> ?o2 }"}
+{"ts-ms":1796586932523,"event":"end","qid":"13110509270491267059","status":"ok"}
+{"ts-ms":1796586933174,"event":"start","qid":"17929078361894624652","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . ?s <is-a> ?o2 . ?s <kg/object_profile/prominent_type> ?o3 }"}
+{"ts-ms":1796586933203,"event":"end","qid":"17929078361894624652","status":"ok"}
+{"ts-ms":1796586933896,"event":"start","qid":"7738967293853544153","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . ?b <is-a> ?c . ?c <Specialization_Of> ?d }"}
+{"ts-ms":1796586933916,"event":"end","qid":"7738967293853544153","status":"ok"}
+{"ts-ms":1796586934559,"event":"start","qid":"13108857126913374151","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Cause_of_death> ?o0 . ?s <Project> ?o1 . ?s <Governance_of> ?o2 . ?s <Department> ?o3 . ?s <Starring_TV_role> ?o4 . ?s <Peer> ?o5 . ?s <TV_regular_appearance> ?o6 . ?s <Research_area> ?o7 . ?s <Party> ?o8 . ?s <Leader_of> ?o9 . ?s <Specialization_Of> ?o10 . ?s <Language> ?o11 . ?s <Patent> ?o12 . ?s <Space_Mission> ?o13 . ?s <Musical_Genre> ?o14 . ?s <uri> ?o15 . ?s <Episode_appearance> ?o16 . ?s <Height> ?o17 . ?s <Languages_Designed> ?o18 . ?s <Participated_in_conflict> ?o19 . ?s <Member_of> ?o20 . ?s <Film_Executive_Produced> ?o21 . ?s <Service> ?o22 . ?s <First_ascent> ?o23 . ?s <Belongs_to_Order> ?o24 }"}
+{"ts-ms":1796586934649,"event":"end","qid":"13108857126913374151","status":"ok"}
+{"ts-ms":1796586935316,"event":"start","qid":"369451776383730739","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?v0 <Cause_of_death> ?v1 . ?v1 <Project> ?v2 . ?v2 <Governance_of> ?v3 . ?v3 <Department> ?v4 . ?v4 <Starring_TV_role> ?v5 . ?v5 <Peer> ?v6 . ?v6 <TV_regular_appearance> ?v7 . ?v7 <Research_area> ?v8 . ?v8 <Party> ?v9 . ?v9 <Leader_of> ?v10 . ?v10 <Specialization_Of> ?v11 . ?v11 <Language> ?v12 . ?v12 <Patent> ?v13 . ?v13 <Space_Mission> ?v14 . ?v14 <Musical_Genre> ?v15 . ?v15 <uri> ?v16 . ?v16 <Episode_appearance> ?v17 . ?v17 <Height> ?v18 . ?v18 <Languages_Designed> ?v19 . ?v19 <Participated_in_conflict> ?v20 . ?v20 <Member_of> ?v21 . ?v21 <Film_Executive_Produced> ?v22 . ?v22 <Service> ?v23 . ?v23 <First_ascent> ?v24 . ?v24 <Belongs_to_Order> ?v25 }"}
+{"ts-ms":1796586936014,"event":"end","qid":"369451776383730739","status":"ok"}
+{"ts-ms":1796586936679,"event":"start","qid":"1307005725892759992","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Cause_of_death> ?o1 OPTIONAL { ?s <is-a> ?o2 } }"}
+{"ts-ms":1796586936686,"event":"end","qid":"1307005725892759992","status":"ok"}
+{"ts-ms":1796586937332,"event":"start","qid":"4717715316707610648","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 OPTIONAL { ?s <Cause_of_death> ?o2 } }"}
+{"ts-ms":1796586937339,"event":"end","qid":"4717715316707610648","status":"ok"}
+{"ts-ms":1796586937981,"event":"start","qid":"14907296218298666221","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 OPTIONAL { ?s <Profession> ?o2 } }"}
+{"ts-ms":1796586937993,"event":"end","qid":"14907296218298666221","status":"ok"}
+{"ts-ms":1796586938658,"event":"start","qid":"9433302158382396934","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Profession> ?o1 . OPTIONAL { ?s <is-a> ?o2 } }"}
+{"ts-ms":1796586938669,"event":"end","qid":"9433302158382396934","status":"ok"}
+{"ts-ms":1796586939315,"event":"start","qid":"3691119760343420415","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Employment_history> ?o1 . OPTIONAL { ?s <Place_of_death> ?o2 } }"}
+{"ts-ms":1796586939322,"event":"end","qid":"3691119760343420415","status":"ok"}
+{"ts-ms":1796586939967,"event":"start","qid":"7845247866176028661","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Place_of_death> ?o1 . OPTIONAL { ?s <Employment_history> ?o2 } }"}
+{"ts-ms":1796586939974,"event":"end","qid":"7845247866176028661","status":"ok"}
+{"ts-ms":1796586940617,"event":"start","qid":"12638387126154622526","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . ?s <is-a> ?o2 . OPTIONAL { ?s <kg/object_profile/prominent_type> ?o3 } }"}
+{"ts-ms":1796586940646,"event":"end","qid":"12638387126154622526","status":"ok"}
+{"ts-ms":1796586941291,"event":"start","qid":"16840018793228913230","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . OPTIONAL { ?s <is-a> ?o2 . ?s <kg/object_profile/prominent_type> ?o3 } }"}
+{"ts-ms":1796586941319,"event":"end","qid":"16840018793228913230","status":"ok"}
+{"ts-ms":1796586941963,"event":"start","qid":"4465127766000304767","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . ?b <is-a> ?c . OPTIONAL { ?c <Specialization_Of> ?d } }"}
+{"ts-ms":1796586941983,"event":"end","qid":"4465127766000304767","status":"ok"}
+{"ts-ms":1796586942627,"event":"start","qid":"15502844317178296550","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . OPTIONAL { ?b <is-a> ?c . ?c <Specialization_Of> ?d } }"}
+{"ts-ms":1796586942642,"event":"end","qid":"15502844317178296550","status":"ok"}
+{"ts-ms":1796586943292,"event":"start","qid":"3833761001860871779","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Cause_of_death> ?o1 MINUS { ?s <is-a> ?o2 } }"}
+{"ts-ms":1796586943298,"event":"end","qid":"3833761001860871779","status":"ok"}
+{"ts-ms":1796586943949,"event":"start","qid":"16963120590427023813","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 MINUS { ?s <Cause_of_death> ?o2 } }"}
+{"ts-ms":1796586943955,"event":"end","qid":"16963120590427023813","status":"ok"}
+{"ts-ms":1796586944600,"event":"start","qid":"2859018877939613035","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 MINUS { ?s <Profession> ?o2 } }"}
+{"ts-ms":1796586944611,"event":"end","qid":"2859018877939613035","status":"ok"}
+{"ts-ms":1796586945265,"event":"start","qid":"3741103503544289669","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Profession> ?o1 . MINUS { ?s <is-a> ?o2 } }"}
+{"ts-ms":1796586945276,"event":"end","qid":"3741103503544289669","status":"ok"}
+{"ts-ms":1796586945910,"event":"start","qid":"14542606031418396930","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Employment_history> ?o1 . MINUS { ?s <Place_of_death> ?o2 } }"}
+{"ts-ms":1796586945914,"event":"end","qid":"14542606031418396930","status":"ok"}
+{"ts-ms":1796586946562,"event":"start","qid":"7050299393528772074","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Place_of_death> ?o1 . MINUS { ?s <Employment_history> ?o2 } }"}
+{"ts-ms":1796586946566,"event":"end","qid":"7050299393528772074","status":"ok"}
+{"ts-ms":1796586947210,"event":"start","qid":"15143562480182226318","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . ?s <is-a> ?o2 . MINUS { ?s <kg/object_profile/prominent_type> ?o3 } }"}
+{"ts-ms":1796586947235,"event":"end","qid":"15143562480182226318","status":"ok"}
+{"ts-ms":1796586947885,"event":"start","qid":"6351444739226081704","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . MINUS { ?s <is-a> ?o2 . ?s <kg/object_profile/prominent_type> ?o3 } }"}
+{"ts-ms":1796586947910,"event":"end","qid":"6351444739226081704","status":"ok"}
+{"ts-ms":1796586948552,"event":"start","qid":"13808173134425456625","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . ?b <is-a> ?c . MINUS { ?c <Specialization_Of> ?d } }"}
+{"ts-ms":1796586948587,"event":"end","qid":"13808173134425456625","status":"ok"}
+{"ts-ms":1796586949240,"event":"start","qid":"12569071233903461136","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . MINUS { ?b <is-a> ?c . ?c <Specialization_Of> ?d } }"}
+{"ts-ms":1796586949260,"event":"end","qid":"12569071233903461136","status":"ok"}
+{"ts-ms":1796586949910,"event":"start","qid":"12242269709910654876","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Cause_of_death> ?o1 FILTER EXISTS { ?s <is-a> ?o2 } }"}
+{"ts-ms":1796586949915,"event":"end","qid":"12242269709910654876","status":"ok"}
+{"ts-ms":1796586950567,"event":"start","qid":"15620926856639912797","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 FILTER EXISTS { ?s <Cause_of_death> ?o2 } }"}
+{"ts-ms":1796586950576,"event":"end","qid":"15620926856639912797","status":"ok"}
+{"ts-ms":1796586951227,"event":"start","qid":"15447471576699379650","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <is-a> ?o1 FILTER EXISTS { ?s <Profession> ?o2 } }"}
+{"ts-ms":1796586951238,"event":"end","qid":"15447471576699379650","status":"ok"}
+{"ts-ms":1796586951883,"event":"start","qid":"9550661242238144854","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Profession> ?o1 . FILTER EXISTS { ?s <is-a> ?o2 } }"}
+{"ts-ms":1796586951889,"event":"end","qid":"9550661242238144854","status":"ok"}
+{"ts-ms":1796586952539,"event":"start","qid":"1150692931902889814","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Employment_history> ?o1 . FILTER EXISTS { ?s <Place_of_death> ?o2 } }"}
+{"ts-ms":1796586952543,"event":"end","qid":"1150692931902889814","status":"ok"}
+{"ts-ms":1796586953186,"event":"start","qid":"4096438518956744843","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <Place_of_death> ?o1 . FILTER EXISTS { ?s <Employment_history> ?o2 } }"}
+{"ts-ms":1796586953189,"event":"end","qid":"4096438518956744843","status":"ok"}
+{"ts-ms":1796586953833,"event":"start","qid":"15874597227802243915","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . ?s <is-a> ?o2 . FILTER EXISTS { ?s <kg/object_profile/prominent_type> ?o3 } }"}
+{"ts-ms":1796586953863,"event":"end","qid":"15874597227802243915","status":"ok"}
+{"ts-ms":1796586954509,"event":"start","qid":"13106860969201481177","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?s <label> ?o1 . FILTER EXISTS { ?s <is-a> ?o2 . ?s <kg/object_profile/prominent_type> ?o3 } }"}
+{"ts-ms":1796586954535,"event":"end","qid":"13106860969201481177","status":"ok"}
+{"ts-ms":1796586955181,"event":"start","qid":"4958552955500345192","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . ?b <is-a> ?c . FILTER EXISTS { ?c <Specialization_Of> ?d } }"}
+{"ts-ms":1796586955223,"event":"end","qid":"4958552955500345192","status":"ok"}
+{"ts-ms":1796586955878,"event":"start","qid":"10574433907795314995","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { ?a <Profession> ?b . FILTER EXISTS { ?b <is-a> ?c . ?c <Specialization_Of> ?d } }"}
+{"ts-ms":1796586955899,"event":"end","qid":"10574433907795314995","status":"ok"}
+{"ts-ms":1796586956548,"event":"start","qid":"6427053744494576989","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { { ?s <is-a> ?o } UNION { ?s <Profession> ?o } }"}
+{"ts-ms":1796586956549,"event":"end","qid":"6427053744494576989","status":"ok"}
+{"ts-ms":1796586957190,"event":"start","qid":"10303113099879351404","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { { ?s <label> ?o1 } UNION { ?s <is-a> ?o1 } ?s <kg/object_profile/prominent_type> ?o2 }"}
+{"ts-ms":1796586957215,"event":"end","qid":"10303113099879351404","status":"ok"}
+{"ts-ms":1796586957858,"event":"start","qid":"18292838105805494357","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { { ?s <Employment_history> ?o1 } UNION { ?s <Invention> ?o1 } ?s <Place_of_death> ?o2 }"}
+{"ts-ms":1796586957869,"event":"end","qid":"18292838105805494357","status":"ok"}
+{"ts-ms":1796586958526,"event":"start","qid":"3026166308256608620","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { { ?s <is-a> ?o1 } UNION { ?s <Profession> ?o1 } ?s <kg/object_profile/prominent_type> ?o2 }"}
+{"ts-ms":1796586958552,"event":"end","qid":"3026166308256608620","status":"ok"}
+{"ts-ms":1796586959203,"event":"start","qid":"16802243723549016214","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) WHERE { { ?s <is-a> ?o } UNION { ?s <Profession> ?o } FILTER (?s = ?o) }"}
+{"ts-ms":1796586959215,"event":"end","qid":"16802243723549016214","status":"ok"}
+{"ts-ms":1796586959860,"event":"start","qid":"10186387599382227969","type":"query","client-ip":"","query":"SELECT ?object (COUNT(?subject) AS ?count) { ?subject <Gender> ?object } GROUP BY ?object ORDER BY DESC(?count) LIMIT 10"}
+{"ts-ms":1796586959864,"event":"end","qid":"10186387599382227969","status":"ok"}
+{"ts-ms":1796586960517,"event":"start","qid":"10975789675052620736","type":"query","client-ip":"","query":"SELECT ?object (COUNT(?subject) AS ?count) { ?subject <label> ?object } GROUP BY ?object ORDER BY DESC(?count) LIMIT 10"}
+{"ts-ms":1796586960523,"event":"end","qid":"10975789675052620736","status":"ok"}
+{"ts-ms":1796586961162,"event":"start","qid":"5635785237567366408","type":"query","client-ip":"","query":"SELECT (COUNT(?o) AS ?count) { ?s <Height> ?o }"}
+{"ts-ms":1796586961163,"event":"end","qid":"5635785237567366408","status":"ok"}
+{"ts-ms":1796586961802,"event":"start","qid":"193286278598543390","type":"query","client-ip":"","query":"SELECT (SUM(?o) AS ?sum) { ?s <Height> ?o }"}
+{"ts-ms":1796586961803,"event":"end","qid":"193286278598543390","status":"ok"}
+{"ts-ms":1796586962456,"event":"start","qid":"6813257596774719688","type":"query","client-ip":"","query":"SELECT (MIN(?o) AS ?min) { ?s <Height> ?o }"}
+{"ts-ms":1796586962457,"event":"end","qid":"6813257596774719688","status":"ok"}
+{"ts-ms":1796586963107,"event":"start","qid":"1480630537449726241","type":"query","client-ip":"","query":"SELECT (MAX(?o) AS ?max) { ?s <Height> ?o }"}
+{"ts-ms":1796586963109,"event":"end","qid":"1480630537449726241","status":"ok"}
+{"ts-ms":1796586963750,"event":"start","qid":"15761448702477119506","type":"query","client-ip":"","query":"SELECT (AVG(?o) AS ?avg) { ?s <Height> ?o }"}
+{"ts-ms":1796586963751,"event":"end","qid":"15761448702477119506","status":"ok"}
+{"ts-ms":1796586964395,"event":"start","qid":"9543124639028860560","type":"query","client-ip":"","query":"SELECT (COUNT(?o) AS ?count) { ?s <label> ?o }"}
+{"ts-ms":1796586964398,"event":"end","qid":"9543124639028860560","status":"ok"}
+{"ts-ms":1796586965040,"event":"start","qid":"6791544752760362073","type":"query","client-ip":"","query":"SELECT (MIN(?o) AS ?min) { ?s <label> ?o }"}
+{"ts-ms":1796586965044,"event":"end","qid":"6791544752760362073","status":"ok"}
+{"ts-ms":1796586965687,"event":"start","qid":"4945830042750323907","type":"query","client-ip":"","query":"SELECT (MAX(?o) AS ?max) { ?s <label> ?o }"}
+{"ts-ms":1796586965690,"event":"end","qid":"4945830042750323907","status":"ok"}
+{"ts-ms":1796586966338,"event":"start","qid":"6395093066815730106","type":"query","client-ip":"","query":"SELECT (SUM(STRLEN(?cat)) AS ?sum) { { SELECT (GROUP_CONCAT(?o; SEPARATOR=\" \") AS ?cat) { ?s <label> ?o } GROUP BY ?s } }"}
+{"ts-ms":1796586966353,"event":"end","qid":"6395093066815730106","status":"ok"}
+{"ts-ms":1796586966991,"event":"start","qid":"11632586561644559963","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?object) AS ?count) { ?subject <Gender> ?object }"}
+{"ts-ms":1796586966993,"event":"end","qid":"11632586561644559963","status":"ok"}
+{"ts-ms":1796586967637,"event":"start","qid":"6416431034273190537","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?object) AS ?count) { ?subject <label> ?object }"}
+{"ts-ms":1796586967640,"event":"end","qid":"6416431034273190537","status":"ok"}
+{"ts-ms":1796586968284,"event":"start","qid":"5880604625457451350","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) { ?s <Influenced_By>+ ?o }"}
+{"ts-ms":1796586968298,"event":"end","qid":"5880604625457451350","status":"ok"}
+{"ts-ms":1796586968938,"event":"start","qid":"16608724371865461548","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) { <Anthony_Giddens> <Influenced_By>+ ?o }"}
+{"ts-ms":1796586968940,"event":"end","qid":"16608724371865461548","status":"ok"}
+{"ts-ms":1796586969590,"event":"start","qid":"11359954090512260244","type":"query","client-ip":"","query":"SELECT (COUNT(*) AS ?count) { ?s <Academic_advisor>/<Influenced_By>+ ?o }"}
+{"ts-ms":1796586969599,"event":"end","qid":"11359954090512260244","status":"ok"}
+{"ts-ms":1796586970247,"event":"start","qid":"8325764891583542917","type":"query","client-ip":"","query":"SELECT (SUM(STRLEN(?o)) AS ?checksum) { ?s <http://www.w3.org/2000/01/rdf-schema#label> ?o }"}
+{"ts-ms":1796586970248,"event":"end","qid":"8325764891583542917","status":"ok"}
+{"ts-ms":1796586970894,"event":"start","qid":"15384707307070997953","type":"query","client-ip":"","query":"SELECT (SUM(STRLEN(STRBEFORE(?o, \"a\"))) AS ?checksum) { ?s <http://www.w3.org/2000/01/rdf-schema#label> ?o }"}
+{"ts-ms":1796586970894,"event":"end","qid":"15384707307070997953","status":"ok"}
+{"ts-ms":1796586971540,"event":"start","qid":"16061618929268221444","type":"query","client-ip":"","query":"SELECT (SUM(STRLEN(STRAFTER(?o, \"a\"))) AS ?checksum) { ?s <http://www.w3.org/2000/01/rdf-schema#label> ?o }"}
+{"ts-ms":1796586971541,"event":"end","qid":"16061618929268221444","status":"ok"}
+{"ts-ms":1796586972188,"event":"start","qid":"4909569259616713907","type":"query","client-ip":"","query":"PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> SELECT (SUM(xsd:integer(STRSTARTS(?o, \"a\"))) AS ?count) { ?s <http://www.w3.org/2000/01/rdf-schema#label> ?o }"}
+{"ts-ms":1796586972188,"event":"end","qid":"4909569259616713907","status":"ok"}
+{"ts-ms":1796586972834,"event":"start","qid":"9940898280857285161","type":"query","client-ip":"","query":"PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> SELECT (SUM(xsd:integer(STRENDS(?o, \"a\"))) AS ?count) { ?s <http://www.w3.org/2000/01/rdf-schema#label> ?o }"}
+{"ts-ms":1796586972835,"event":"end","qid":"9940898280857285161","status":"ok"}
+{"ts-ms":1796586973478,"event":"start","qid":"113827308915827149","type":"query","client-ip":"","query":"SELECT ?s ?o WHERE { ?s <is-a> ?o } LIMIT 10"}
+{"ts-ms":1796586973479,"event":"end","qid":"113827308915827149","status":"ok"}
+{"ts-ms":1796586974121,"event":"start","qid":"15507532964125410858","type":"query","client-ip":"","query":"SELECT ?s ?o WHERE { ?s <is-a> ?o } LIMIT 1000"}
+{"ts-ms":1796586974124,"event":"end","qid":"15507532964125410858","status":"ok"}
+{"ts-ms":1796586974751,"event":"start","qid":"16426350129532770912","type":"query","client-ip":"","query":"SELECT ?s ?o WHERE { ?s <is-a> ?o } LIMIT 100000"}
+{"ts-ms":1796586974939,"event":"end","qid":"16426350129532770912","status":"ok"}
+{"ts-ms":1796586975825,"event":"start","qid":"11009874138960873150","type":"query","client-ip":"","query":"SELECT ?s ?o WHERE { ?s <is-a> ?o } LIMIT 1000000"}
+{"ts-ms":1796586976089,"event":"end","qid":"11009874138960873150","status":"ok"}
+{"ts-ms":1796586977020,"event":"start","qid":"4872999834303834966","type":"query","client-ip":"","query":"SELECT ?s ?o WHERE { ?s <is-a> ?o } LIMIT 10000000"}
+{"ts-ms":1796586977289,"event":"end","qid":"4872999834303834966","status":"ok"}
+{"ts-ms":1796586978249,"event":"start","qid":"13374292833458021800","type":"query","client-ip":"","query":"SELECT (SUM(?o) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586978252,"event":"end","qid":"13374292833458021800","status":"ok"}
+{"ts-ms":1796586978908,"event":"start","qid":"332430094881398306","type":"query","client-ip":"","query":"SELECT (SUM(ABS(?o)) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586978909,"event":"end","qid":"332430094881398306","status":"ok"}
+{"ts-ms":1796586979556,"event":"start","qid":"12973197903405110480","type":"query","client-ip":"","query":"SELECT (SUM(CEIL(?o)) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586979557,"event":"end","qid":"12973197903405110480","status":"ok"}
+{"ts-ms":1796586980202,"event":"start","qid":"15804053338473803439","type":"query","client-ip":"","query":"SELECT (SUM(FLOOR(?o)) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586980203,"event":"end","qid":"15804053338473803439","status":"ok"}
+{"ts-ms":1796586980849,"event":"start","qid":"15352935567560558245","type":"query","client-ip":"","query":"SELECT (SUM(ROUND(?o)) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586980850,"event":"end","qid":"15352935567560558245","status":"ok"}
+{"ts-ms":1796586981505,"event":"start","qid":"5471353863874354466","type":"query","client-ip":"","query":"SELECT (SUM(?o + ?o) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586981506,"event":"end","qid":"5471353863874354466","status":"ok"}
+{"ts-ms":1796586982160,"event":"start","qid":"15004500083227279694","type":"query","client-ip":"","query":"SELECT (SUM(?o > 0) AS ?sum) WHERE { ?s <Height> ?o }"}
+{"ts-ms":1796586982161,"event":"end","qid":"15004500083227279694","status":"ok"}
+{"ts-ms":1796586982803,"event":"start","qid":"12484858248719196307","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) { ?s <is-a> ?o . FILTER (?s = ?o) }"}
+{"ts-ms":1796586982811,"event":"end","qid":"12484858248719196307","status":"ok"}
+{"ts-ms":1796586983453,"event":"start","qid":"5723653183341370169","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) { ?s <is-a> ?o . FILTER (?s != ?o) }"}
+{"ts-ms":1796586983466,"event":"end","qid":"5723653183341370169","status":"ok"}
+{"ts-ms":1796586984114,"event":"start","qid":"88398540201993662","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) { ?s <label> ?o . FILTER(LANG(?o) = \"en\") }"}
+{"ts-ms":1796586984115,"event":"end","qid":"88398540201993662","status":"ok"}
+{"ts-ms":1796586984774,"event":"start","qid":"14817638453093907016","type":"query","client-ip":"","query":"SELECT (SUM(YEAR(?o)) AS ?sum) WHERE { ?s <Date_of_birth> ?o }"}
+{"ts-ms":1796586984776,"event":"end","qid":"14817638453093907016","status":"ok"}
+{"ts-ms":1796586985420,"event":"start","qid":"16334064505488805225","type":"query","client-ip":"","query":"SELECT (SUM(MONTH(?o)) AS ?sum) WHERE { ?s <Date_of_birth> ?o }"}
+{"ts-ms":1796586985423,"event":"end","qid":"16334064505488805225","status":"ok"}
+{"ts-ms":1796586986081,"event":"start","qid":"7011568509955397919","type":"query","client-ip":"","query":"SELECT (SUM(DAY(?o)) AS ?sum) WHERE { ?s <Date_of_birth> ?o }"}
+{"ts-ms":1796586986083,"event":"end","qid":"7011568509955397919","status":"ok"}
+{"ts-ms":1796586986732,"event":"start","qid":"12732336840668018282","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796586986732,"event":"end","qid":"12732336840668018282","status":"ok"}
+{"ts-ms":1796586987382,"event":"start","qid":"11253810806966624236","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?s) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796586987382,"event":"end","qid":"11253810806966624236","status":"ok"}
+{"ts-ms":1796586988028,"event":"start","qid":"7259294862816380309","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?p) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796586988028,"event":"end","qid":"7259294862816380309","status":"ok"}
+{"ts-ms":1796586988696,"event":"start","qid":"7166493368571320739","type":"query","client-ip":"","query":"SELECT (COUNT(DISTINCT ?o) AS ?count) WHERE { ?s ?p ?o }"}
+{"ts-ms":1796586988696,"event":"end","qid":"7166493368571320739","status":"ok"}
+{"ts-ms":1796586989417,"event":"start","qid":"5166552111089382040","type":"query","client-ip":"","query":"SELECT (COUNT(?o) AS ?count) WHERE { ?s ?p ?o FILTER ISLITERAL(?o) }"}
+{"ts-ms":1796586989423,"event":"end","qid":"5166552111089382040","status":"ok"}
+{"ts-ms":1796586990113,"event":"start","qid":"11959864346195032398","type":"query","client-ip":"","query":"SELECT (COUNT(?s) AS ?count) WHERE { ?s ?p ?o FILTER ISBLANK(?s) }"}
+{"ts-ms":1796586990114,"event":"end","qid":"11959864346195032398","status":"ok"}

@@ -1,0 +1,2 @@
+elapsed_s	timestamp_ms	rss	cpu_percent	read_bytes_per_s	write_bytes_per_s	io_stall_percent	index_rebuild_id
+1.0	1796586386152	459747328	380.3	0.0	30748715.6	0.2	

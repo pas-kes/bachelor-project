@@ -1,0 +1,89 @@
+{
+ "time": {
+  "computeResult": "143ms",
+  "total": "144ms"
+ },
+ "reps": 21,
+ "client_times": [
+  0.17732691764831543,
+  0.14399003982543945,
+  0.14504384994506836,
+  0.1443488597869873,
+  0.14256501197814941,
+  0.14320015907287598,
+  0.14528775215148926,
+  0.1462111473083496,
+  0.18844199180603027,
+  0.14655780792236328,
+  0.1432631015777588,
+  0.14309096336364746,
+  0.14397907257080078,
+  0.14324712753295898,
+  0.14318108558654785,
+  0.1442248821258545,
+  0.14354205131530762,
+  0.14300799369812012,
+  0.14423704147338867,
+  0.14480113983154297,
+  0.1451730728149414
+ ],
+ "runtimeInformation": {
+  "meta": {
+   "query_planning": [
+    {
+     "algorithm": "dynamic-programming",
+     "budget": 1500,
+     "num_candidate_plans": 0,
+     "num_connected_subgraphs": 1,
+     "num_nodes": 1
+    }
+   ],
+   "time_query_planning": 0
+  },
+  "query_execution_tree": {
+   "cache_status": "computed",
+   "children": [
+    {
+     "cache_status": "computed",
+     "children": [],
+     "column_names": [
+      "?o"
+     ],
+     "description": "IndexScan PSO <https://dblp.org/rdf/schema#numberOfCreators> ?o",
+     "details": null,
+     "estimated_column_multiplicities": [
+      48891.77734375
+     ],
+     "estimated_operation_cost": 8800520,
+     "estimated_size": 8800520,
+     "estimated_total_cost": 8800520,
+     "operation_time": 1,
+     "original_operation_time": 1,
+     "original_total_time": 1,
+     "result_cols": 1,
+     "result_rows": 8800520,
+     "status": "lazily materialized completed",
+     "total_time": 1
+    }
+   ],
+   "column_names": [
+    "?max (U)"
+   ],
+   "description": "GroupBy (implicit)",
+   "details": null,
+   "estimated_column_multiplicities": [
+    1.0
+   ],
+   "estimated_operation_cost": 0,
+   "estimated_size": 1,
+   "estimated_total_cost": 8800520,
+   "operation_time": 142,
+   "original_operation_time": 142,
+   "original_total_time": 143,
+   "result_cols": 1,
+   "result_rows": 1,
+   "status": "lazily materialized completed",
+   "total_time": 143
+  }
+ }
+}

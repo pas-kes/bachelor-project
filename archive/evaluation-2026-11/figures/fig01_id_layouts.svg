@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="537.505pt" height="276.624pt" viewBox="0 0 537.505 276.624" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-22T11:22:59.121867</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 276.624 
+L 537.505 276.624 
+L 537.505 0 
+L 0 0 
+z
+" style="fill: #fcfcfb"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 13.345 87.3072 
+L 27.929091 87.3072 
+L 27.929091 64.35504 
+L 13.345 64.35504 
+z
+" clip-path="url(#p8764ed8c9c)" style="fill: #eb6834; stroke: #fcfcfb; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 27.929091 87.3072 
+L 246.690455 87.3072 
+L 246.690455 64.35504 
+L 27.929091 64.35504 
+z
+" clip-path="url(#p8764ed8c9c)" style="fill: #a3a29b; stroke: #fcfcfb; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 13.345 166.36464 
+L 246.690455 166.36464 
+L 246.690455 143.41248 
+L 13.345 143.41248 
+z
+" clip-path="url(#p8764ed8c9c)" style="fill: #2a78d6; stroke: #fcfcfb; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 246.690455 166.36464 
+L 275.858636 166.36464 
+L 275.858636 143.41248 
+L 246.690455 143.41248 
+z
+" clip-path="url(#p8764ed8c9c)" style="fill: #eb6834; stroke: #fcfcfb; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 275.858636 166.36464 
+L 480.035909 166.36464 
+L 480.035909 143.41248 
+L 275.858636 143.41248 
+z
+" clip-path="url(#p8764ed8c9c)" style="fill: #e4e3df; stroke: #fcfcfb; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 13.345 245.42208 
+L 89.182273 245.42208 
+L 89.182273 222.46992 
+L 13.345 222.46992 
+z
+" clip-path="url(#p8764ed8c9c)" style="fill: #2a78d6; stroke: #fcfcfb; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 89.182273 245.42208 
+L 165.019545 245.42208 
+L 165.019545 222.46992 
+L 89.182273 222.46992 
+z
+" clip-path="url(#p8764ed8c9c)" style="fill: #2a78d6; stroke: #fcfcfb; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 165.019545 245.42208 
+L 240.856818 245.42208 
+L 240.856818 222.46992 
+L 165.019545 222.46992 
+z
+" clip-path="url(#p8764ed8c9c)" style="fill: #2a78d6; stroke: #fcfcfb; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 275.858636 245.42208 
+L 305.026818 245.42208 
+L 305.026818 222.46992 
+L 275.858636 222.46992 
+z
+" clip-path="url(#p8764ed8c9c)" style="fill: #eb6834; stroke: #fcfcfb; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 305.026818 245.42208 
+L 334.195 245.42208 
+L 334.195 222.46992 
+L 305.026818 222.46992 
+z
+" clip-path="url(#p8764ed8c9c)" style="fill: #eb6834; stroke: #fcfcfb; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 334.195 245.42208 
+L 363.363182 245.42208 
+L 363.363182 222.46992 
+L 334.195 222.46992 
+z
+" clip-path="url(#p8764ed8c9c)" style="fill: #eb6834; stroke: #fcfcfb; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 13.345 24.82632 
+L 13.345 19.72584 
+" clip-path="url(#p8764ed8c9c)" style="fill: none; stroke: #52514e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 246.690455 24.82632 
+L 246.690455 19.72584 
+" clip-path="url(#p8764ed8c9c)" style="fill: none; stroke: #52514e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 480.035909 24.82632 
+L 480.035909 19.72584 
+" clip-path="url(#p8764ed8c9c)" style="fill: none; stroke: #52514e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 13.345 22.27608 
+L 480.035909 22.27608 
+" clip-path="url(#p8764ed8c9c)" style="fill: none; stroke: #e4e3df; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="13.345" y="40.12776" transform="rotate(-0 13.345 40.12776)">Legacy Id (FoldedValueId): one 64-bit word, 8 bytes</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52514e" x="13.345" y="51.686912" transform="rotate(-0 13.345 51.686912)">4 bits datatype and 60 bits payload folded into one uint64_t</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="20.637045" y="78.039128" transform="rotate(-0 20.637045 78.039128)">4</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0b0b0b" x="137.309773" y="78.03946" transform="rotate(-0 137.309773 78.03946)">payload, 60 bits</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="13.345" y="119.1852" transform="rotate(-0 13.345 119.1852)">Split Id (SplitLayoutId) as a value: 16 bytes</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52514e" x="13.345" y="130.744352" transform="rotate(-0 13.345 130.744352)">full 64-bit payload and a datatype byte, plus 7 bytes padding</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="130.017727" y="157.0969" transform="rotate(-0 130.017727 157.0969)">payload, 64 bits</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="261.274545" y="157.096568" transform="rotate(-0 261.274545 157.096568)">type</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="377.947273" y="157.0969" transform="rotate(-0 377.947273 157.0969)">padding, 7 bytes</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="13.345" y="198.24264" transform="rotate(-0 13.345 198.24264)">Split columns in an IdTable (D1): two arrays, 9 bytes per entry</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52514e" x="13.345" y="209.801792" transform="rotate(-0 13.345 209.801792)">IdColumnVector stores all payloads and all datatypes of a column apart</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="51.263636" y="236.15434" transform="rotate(-0 51.263636 236.15434)">payload[0]</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="127.100909" y="236.15434" transform="rotate(-0 127.100909 236.15434)">payload[1]</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="202.938182" y="236.15434" transform="rotate(-0 202.938182 236.15434)">payload[2]</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52514e" x="245.232045" y="237.063188" transform="rotate(-0 245.232045 237.063188)">...</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="290.442727" y="236.15434" transform="rotate(-0 290.442727 236.15434)">t[0]</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="319.610909" y="236.15434" transform="rotate(-0 319.610909 236.15434)">t[1]</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="348.779091" y="236.15434" transform="rotate(-0 348.779091 236.15434)">t[2]</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52514e" x="369.196818" y="237.063188" transform="rotate(-0 369.196818 237.063188)">...</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="13.345" y="17.1756" transform="rotate(-0 13.345 17.1756)">0</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="246.690455" y="17.1756" transform="rotate(-0 246.690455 17.1756)">8</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="480.035909" y="17.1756" transform="rotate(-0 480.035909 17.1756)">16 bytes</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8764ed8c9c">
+   <rect x="13.345" y="10.8" width="513.36" height="255.024"/>
+  </clipPath>
+ </defs>
+</svg>

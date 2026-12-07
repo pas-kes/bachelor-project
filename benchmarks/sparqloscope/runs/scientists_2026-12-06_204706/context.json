@@ -1,0 +1,120 @@
+{
+  "machine": {
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.15.2",
+    "cpu_count": 10,
+    "cpu": "Apple M5",
+    "memory_bytes": "17179869184",
+    "power": [
+      "Now drawing from 'AC Power'"
+    ]
+  },
+  "load_average": "{ 8.98 4.04 2.92 }",
+  "benchmark": "/Users/pascalkessler/dev-builds/sparqloscope/benchmarks/scientists.benchmark.tsv",
+  "benchmark_sha256": "6d37199672a3e5bc76bbdd92c4c72917574eff97522b524a24b61845c46ab38d",
+  "timeout": "180s",
+  "rounds": 3,
+  "setup": "docker 14g, queries 12G, purge VM, no workaround",
+  "note": "legacy, split and split16 in one run; split16 = split layout without split columns (IdTable stores the 16-byte SplitLayoutId), patch on d002d306; benchmark generated for scientists (90 queries)",
+  "index_memory": null,
+  "stxxl_memory": null,
+  "memory_for_queries": "12G",
+  "disable_kernel_bug_workaround": true,
+  "targets": {
+    "legacy": {
+      "dir": "/Users/pascalkessler/dev-builds/qlever/qlever",
+      "image": "qlever-bench-legacy:a5a0a61d7d30-legacy",
+      "volume": "qlsq-scientists-scientists-legacy",
+      "build": "legacy d002d306"
+    },
+    "split": {
+      "dir": "/Users/pascalkessler/dev-builds/qlever/qlever",
+      "image": "qlever-bench-split:a5a0a61d7d30-split",
+      "volume": "qlsq-scientists-scientists-split",
+      "build": "split d002d306"
+    },
+    "split16": {
+      "dir": "/Users/pascalkessler/dev-builds/qlever/checkouts/split16",
+      "image": "qlever-bench-split16:c308fdd9f654-split",
+      "volume": "qlsq-scientists-scientists-split16",
+      "build": "split d002d306+dirty"
+    }
+  },
+  "rounds_state": [
+    {
+      "round": 1,
+      "target": "legacy",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796586426000.0,
+      "end_ms": 1796586490792.1003
+    },
+    {
+      "round": 1,
+      "target": "split",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796586490792.1003,
+      "end_ms": 1796586553480.4944
+    },
+    {
+      "round": 1,
+      "target": "split16",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796586553480.4944,
+      "end_ms": 1796586615552.066
+    },
+    {
+      "round": 2,
+      "target": "split",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796586615552.066,
+      "end_ms": 1796586678770.8381
+    },
+    {
+      "round": 2,
+      "target": "split16",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796586678770.8381,
+      "end_ms": 1796586741400.254
+    },
+    {
+      "round": 2,
+      "target": "legacy",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796586741400.254,
+      "end_ms": 1796586803478.7573
+    },
+    {
+      "round": 3,
+      "target": "split16",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796586803478.7573,
+      "end_ms": 1796586865707.457
+    },
+    {
+      "round": 3,
+      "target": "legacy",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796586865707.457,
+      "end_ms": 1796586928050.0188
+    },
+    {
+      "round": 3,
+      "target": "split",
+      "status_after_queries": "running",
+      "oom_killed": false,
+      "start_ms": 1796586928050.0188,
+      "end_ms": 1796586990770.8079
+    }
+  ],
+  "round_times_note": "start_ms and end_ms were added on 2026-12-07 from the start of the run and the times of the result files, the run itself did not record them",
+  "data_dir": "scientists"
+}

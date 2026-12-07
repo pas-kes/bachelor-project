@@ -1,0 +1,46 @@
+samples (1 ms each) legacy  split  split16  symbol
+      97   1726     616  columnBasedIdTable::RowReferenceImpl::RowReferenceWithRestrictedAccess& columnBasedIdTable::RowReferenceImpl::
+       0   1269     511  bool SortTriple::operator()(columnBasedIdTable::Row const&, columnBasedIdTable::RowReferenceImpl::RowReference
+       0   1152       0  std::array compressedRelationHelpers::pickBitsOfColumns::{lambda(auto:1 const&)#1}::operator()(columnBasedIdTa
+       0   1129       0  auto SortTriple::operator()(columnBasedIdTable::RowReferenceImpl::RowReferenceWithRestrictedAccess const&, col
+     402   1508     704  void ad_utility::blockSort::detail::mergeRun(ad_utility::blockSort::detail::BlockSortState&, ad_utility::block
+    1187   2201    2456  void boost::sort::pdqsort_detail::pdqsort_loop(ad_utility::IteratorForAccessOperator, ad_utility::IteratorForA
+      49    567       0  columnBasedIdTable::RowReferenceImpl::RowReferenceWithRestrictedAccess::operator columnBasedIdTable::Row() con
+       0    368       0  decltype (std::__detail::__synth3way((declval)(), (declval)())) std::operator(std::array const&, std::array co
+       0    368       0  std::pair getGraphInfo(columnBasedIdTable::IdTable const&)
+       0    337       0  columnBasedIdTable::Row* boost::sort::common::util::move_forward(columnBasedIdTable::Row*, ad_utility::Iterato
+     163    443     170  CompressedRelationWriter::AddBlockOfSmallRelationsToSwitched::operator()(IdTable) const
+     388    602     871  std::pair ad_utility::blockSort::detail::quicksort::hoarePartition(ad_utility::IteratorForAccessOperator, ad_u
+      73    256      94  ad_utility::AddCombinedRowToIdTable::flush()
+       0    142       0  qlever::IdBase::compareThreeWay(SplitLayoutId const&, SplitLayoutId const&)
+     132    270     170  IndexImpl::convertPartialToGlobalIds(BuildPartialVocabulariesResult const&, IndexImpl::createIdTriplesAndVocab
+       0    119       0  PatternCreator::processTriple(std::array const&)
+       0    109      86  PatternCreator::finishSubject(SplitLayoutId, Pattern const&)
+       0    102      70  bool compressedRelationHelpers::ComparatorForConstCol0::operator()(columnBasedIdTable::Row const&, columnBased
+       0    102      60  ad_utility::vocabulary_merger::readMappedIdsFromFile(std::__cxx11::basic_string const&)
+       0     90       0  IndexImpl::createSPOAndSOP(unsigned long, ad_utility::InputRangeTypeErased)::{lambda(IdTableStatic const&)#1}:
+       0     90     166  bool SortTriple::operator()(columnBasedIdTable::RowReferenceImpl::RowReferenceWithRestrictedAccess const&, col
+       0     90     277  __pi_clear_page
+       0     85       0  void ad_utility::removeDuplicatesFromBlock(IdTableStatic&, std::optional const&)
+     148    232     727  void std::__introsort_loop(ad_utility::IteratorForAccessOperator, ad_utility::IteratorForAccessOperator, long,
+     193    247     287  ad_utility::vocabulary_merger::writeMappedIdsToFile(std::vector&, boost::unordered::unordered_flat_map const&,
+      77     81     105  void ad_utility::detail::adCorrectnessCheckImpl(bool, std::basic_string_view, std::source_location)
+     131    133     131  operator delete(void*, unsigned long)
+       0      0     105  ad_utility::parallelBlockMerge::detail::ChunkMerger::get()
+       0      0      78  void columnBasedIdTable::IdTable::push_back(columnBasedIdTable::RowReferenceImpl::RowReferenceWithRestrictedAc
+       0      0      74  0x0000000000023da4
+     116    114     111  libfsst::compressBulk(libfsst::SymbolTable&, unsigned long, unsigned long const*, unsigned char const**, unsig
+     136    126     115  operator new(unsigned long)
+     132     88      92  SkipWhitespaceAndCommentsMixin::skipWhitespaceAndComments()
+     156    109     105  memcmp
+     190    142     162  ItemMapManager::getId(PossiblyExternalizedTripleComponent const&)
+      48      0       0  0x00000000000a13ec
+     155    107     133  ad_utility::findLiteralEnd(std::basic_string_view, std::basic_string_view)
+      49      0       0  Tokenizer::idToRegex(TurtleTokenId)
+      49      0       0  IndexImpl::processTriple(TurtleTriple&&) const
+      49      0       0  PatternCreator::finishSubject(foldedValueId::ValueId, Pattern const&)
+      49      0       0  _ZN10ad_utility19zipperJoinWithUndefINSt6ranges8subrangeINS_25IteratorForAccessOperatorIN18columnBasedIdTable7
+      51      0       0  ad_utility::findFirstOfWithLookupTable(std::basic_string_view, std::array const&, unsigned long)
+      51      0       0  0x0000000000022594
+     137     85     105  re2::DFA::AnalyzeSearch(re2::DFA::SearchParams*)
+     215    161     160  re2::RE2::DoMatch(std::basic_string_view, re2::RE2::Anchor, unsigned long*, re2::RE2::Arg const* const*, int) 

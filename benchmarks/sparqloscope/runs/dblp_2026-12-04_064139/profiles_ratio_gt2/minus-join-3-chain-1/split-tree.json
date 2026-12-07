@@ -1,0 +1,206 @@
+{
+ "time": {
+  "computeResult": "15016ms",
+  "total": "15017ms"
+ },
+ "reps": 1,
+ "client_times": [
+  15.019004821777344
+ ],
+ "runtimeInformation": {
+  "meta": {
+   "query_planning": [
+    {
+     "algorithm": "dynamic-programming",
+     "budget": 1500,
+     "num_candidate_plans": 0,
+     "num_connected_subgraphs": 1,
+     "num_nodes": 1
+    },
+    {
+     "algorithm": "dynamic-programming",
+     "budget": 1500,
+     "num_candidate_plans": 8,
+     "num_connected_subgraphs": 3,
+     "num_nodes": 2
+    },
+    {
+     "algorithm": "dynamic-programming",
+     "budget": 1500,
+     "num_candidate_plans": 0,
+     "num_connected_subgraphs": 1,
+     "num_nodes": 1
+    }
+   ],
+   "time_query_planning": 1
+  },
+  "query_execution_tree": {
+   "cache_status": "computed",
+   "children": [
+    {
+     "cache_status": "computed",
+     "children": [
+      {
+       "cache_status": "computed",
+       "children": [
+        {
+         "cache_status": "computed",
+         "children": [
+          {
+           "cache_status": "computed",
+           "children": [],
+           "column_names": [
+            "?b"
+           ],
+           "description": "IndexScan POS <https://dblp.org/rdf/schema#signaturePublication> ?b",
+           "details": {
+            "num-blocks-all": 1003,
+            "num-blocks-read": 1003,
+            "num-elements-read": 30796404
+           },
+           "estimated_column_multiplicities": [
+            3.5271568298339844
+           ],
+           "estimated_operation_cost": 30796404,
+           "estimated_size": 30796404,
+           "estimated_total_cost": 30796404,
+           "operation_time": 6,
+           "original_operation_time": 0,
+           "original_total_time": 0,
+           "result_cols": 1,
+           "result_rows": 30796404,
+           "status": "lazily materialized completed",
+           "total_time": 6
+          },
+          {
+           "cache_status": "computed",
+           "children": [],
+           "column_names": [
+            "?b",
+            "?c"
+           ],
+           "description": "IndexScan PSO ?b <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?c",
+           "details": {
+            "num-blocks-all": 4240,
+            "num-blocks-read": 564,
+            "num-elements-read": 17622813
+           },
+           "estimated_column_multiplicities": [
+            1.9826401472091675,
+            3152649.25
+           ],
+           "estimated_operation_cost": 132411268,
+           "estimated_size": 132411268,
+           "estimated_total_cost": 132411268,
+           "operation_time": 4,
+           "original_operation_time": 0,
+           "original_total_time": 0,
+           "result_cols": 2,
+           "result_rows": 17622813,
+           "status": "lazily materialized completed",
+           "total_time": 4
+          }
+         ],
+         "column_names": [
+          "?c"
+         ],
+         "description": "Join on ?b",
+         "details": null,
+         "estimated_column_multiplicities": [
+          1453766.25
+         ],
+         "estimated_operation_cost": 205948400,
+         "estimated_size": 42740728,
+         "estimated_total_cost": 369156072,
+         "operation_time": 2849,
+         "original_operation_time": 2849,
+         "original_total_time": 2861,
+         "result_cols": 1,
+         "result_rows": 61592808,
+         "status": "lazily materialized completed",
+         "total_time": 2861
+        }
+       ],
+       "column_names": [
+        "?c"
+       ],
+       "description": "Sort (internal order) on ?c",
+       "details": null,
+       "estimated_column_multiplicities": [
+        1453766.25
+       ],
+       "estimated_operation_cost": 1068518200,
+       "estimated_size": 42740728,
+       "estimated_total_cost": 1437674272,
+       "operation_time": 0,
+       "original_operation_time": 0,
+       "original_total_time": 0,
+       "result_cols": 1,
+       "result_rows": 0,
+       "status": "optimized out",
+       "total_time": 2861
+      },
+      {
+       "cache_status": "computed",
+       "children": [],
+       "column_names": [
+        "?c"
+       ],
+       "description": "IndexScan PSO ?c <http://www.w3.org/2000/01/rdf-schema#subClassOf>",
+       "details": null,
+       "estimated_column_multiplicities": [
+        2.192307710647583
+       ],
+       "estimated_operation_cost": 388,
+       "estimated_size": 388,
+       "estimated_total_cost": 388,
+       "operation_time": 0,
+       "original_operation_time": 0,
+       "original_total_time": 0,
+       "result_cols": 1,
+       "result_rows": 57,
+       "status": "fully materialized completed",
+       "total_time": 0
+      }
+     ],
+     "column_names": [
+      "?c"
+     ],
+     "description": "Minus",
+     "details": null,
+     "estimated_column_multiplicities": [
+      1453766.25
+     ],
+     "estimated_operation_cost": 42741116,
+     "estimated_size": 42740728,
+     "estimated_total_cost": 1480415776,
+     "operation_time": 12138,
+     "original_operation_time": 12138,
+     "original_total_time": 14999,
+     "result_cols": 1,
+     "result_rows": 0,
+     "status": "lazily materialized completed",
+     "total_time": 14999
+    }
+   ],
+   "column_names": [
+    "?count (U)"
+   ],
+   "description": "GroupBy (implicit)",
+   "details": null,
+   "estimated_column_multiplicities": [
+    1.0
+   ],
+   "estimated_operation_cost": 0,
+   "estimated_size": 1,
+   "estimated_total_cost": 1480415776,
+   "operation_time": 15,
+   "original_operation_time": 0,
+   "original_total_time": 0,
+   "result_cols": 1,
+   "result_rows": 1,
+   "status": "fully materialized completed",
+   "total_time": 15015
+  }
+ }
+}

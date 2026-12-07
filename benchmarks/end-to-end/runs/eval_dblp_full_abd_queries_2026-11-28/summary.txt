@@ -1,0 +1,16 @@
+query run 1/3: A-master-folded
+query run 1/3: B-master-split
+query run 1/3: D-d1f-split
+query run 2/3: D-d1f-split
+query run 2/3: B-master-split
+query run 2/3: A-master-folded
+query run 3/3: A-master-folded
+query run 3/3: B-master-split
+query run 3/3: D-d1f-split
+50 queries, failed: []
+A-master-folded 61.04 / 58.71 / 53.67 ratio 1.00 peak 2.89 GB ratio 1.00
+B-master-split 65.24 / 63.92 / 62.89 ratio 1.09 peak 5.28 GB ratio 1.83
+D-d1f-split 64.96 / 61.78 / 65.14 ratio 1.11 peak 3.37 GB ratio 1.17
+different result sizes: []
+
+[exited with code 0]

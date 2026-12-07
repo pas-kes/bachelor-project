@@ -1,0 +1,252 @@
+[
+  {
+    "name": "publications-per-year",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?year (COUNT(?p) AS ?count) WHERE { ?p dblp:yearOfPublication ?year } GROUP BY ?year ORDER BY ?year"
+  },
+  {
+    "name": "authors-top-by-publications",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?a (COUNT(?p) AS ?count) WHERE { ?p dblp:authoredBy ?a } GROUP BY ?a ORDER BY DESC(?count) LIMIT 20"
+  },
+  {
+    "name": "distinct-authors-count",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(DISTINCT ?a) AS ?count) WHERE { ?p dblp:authoredBy ?a }"
+  },
+  {
+    "name": "streams-per-year-top",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?s ?year (COUNT(?p) AS ?count) WHERE { ?p dblp:publishedInStream ?s ; dblp:yearOfPublication ?year } GROUP BY ?s ?year ORDER BY DESC(?count) LIMIT 20"
+  },
+  {
+    "name": "authors-per-stream-distinct-top",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?s (COUNT(DISTINCT ?a) AS ?authors) WHERE { ?p dblp:publishedInStream ?s ; dblp:authoredBy ?a } GROUP BY ?s ORDER BY DESC(?authors) LIMIT 20"
+  },
+  {
+    "name": "coauthor-pairs-count",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { ?p dblp:authoredBy ?a1 , ?a2 FILTER(?a1 != ?a2) }"
+  },
+  {
+    "name": "first-authors-top",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?a (COUNT(?p) AS ?count) WHERE { ?p dblp:hasSignature ?sig . ?sig dblp:signatureOrdinal 1 ; dblp:signatureCreator ?a } GROUP BY ?a ORDER BY DESC(?count) LIMIT 20"
+  },
+  {
+    "name": "avg-creators-per-year",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?year (AVG(?n) AS ?avg) (MAX(?n) AS ?max) WHERE { ?p dblp:yearOfPublication ?year ; dblp:numberOfCreators ?n } GROUP BY ?year ORDER BY ?year"
+  },
+  {
+    "name": "filter-year-and-creators",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { ?p dblp:yearOfPublication ?year ; dblp:numberOfCreators ?n FILTER(YEAR(?year) >= 2015 && ?n > 5) }"
+  },
+  {
+    "name": "filter-title-contains",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { ?p dblp:title ?t FILTER(CONTAINS(LCASE(?t), \"neural\")) }"
+  },
+  {
+    "name": "optional-doi-count",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(?p) AS ?all) (COUNT(?d) AS ?withDoi) WHERE { ?p dblp:bibtexType ?type OPTIONAL { ?p dblp:doi ?d } }"
+  },
+  {
+    "name": "optional-wikidata-per-year",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?year (COUNT(?p) AS ?all) (COUNT(?w) AS ?withWikidata) WHERE { ?p dblp:yearOfPublication ?year OPTIONAL { ?p dblp:wikidata ?w } } GROUP BY ?year ORDER BY ?year"
+  },
+  {
+    "name": "minus-without-doi",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { ?p dblp:title ?t MINUS { ?p dblp:doi ?d } }"
+  },
+  {
+    "name": "exists-authors-of-large-papers",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(DISTINCT ?a) AS ?count) WHERE { ?p dblp:authoredBy ?a FILTER EXISTS { ?p dblp:numberOfCreators ?n FILTER(?n > 50) } }"
+  },
+  {
+    "name": "multi-column-join-author-stream",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { ?p1 dblp:authoredBy ?a ; dblp:publishedInStream ?s . ?p2 dblp:authoredBy ?a ; dblp:publishedInStream ?s FILTER(?p1 != ?p2) }"
+  },
+  {
+    "name": "order-by-title-limit",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?p ?t WHERE { ?p dblp:title ?t } ORDER BY ?t LIMIT 100"
+  },
+  {
+    "name": "order-by-year-creators-offset",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?p ?year ?n WHERE { ?p dblp:yearOfPublication ?year ; dblp:numberOfCreators ?n } ORDER BY DESC(?year) DESC(?n) ?p LIMIT 100 OFFSET 500000"
+  },
+  {
+    "name": "limit-offset-scan",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?p ?a WHERE { ?p dblp:authoredBy ?a } LIMIT 1000 OFFSET 3000000"
+  },
+  {
+    "name": "subquery-distinct-join-group",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?s (COUNT(?p) AS ?count) WHERE { { SELECT DISTINCT ?s WHERE { ?p dblp:publishedInStream ?s } } ?p dblp:publishedInStream ?s } GROUP BY ?s ORDER BY DESC(?count) LIMIT 10"
+  },
+  {
+    "name": "union-doi-or-wikidata-count",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { { ?p dblp:doi ?x } UNION { ?p dblp:wikidata ?x } }"
+  },
+  {
+    "name": "values-two-types-join",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?type (COUNT(?p) AS ?count) WHERE { VALUES ?type { dblp:Inproceedings dblp:Article } ?p a ?type ; dblp:authoredBy ?a } GROUP BY ?type"
+  },
+  {
+    "name": "distinct-years-sorted",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT DISTINCT ?year WHERE { ?p dblp:yearOfPublication ?year } ORDER BY ?year"
+  },
+  {
+    "name": "export-100000-rows",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?p ?t ?year WHERE { ?p dblp:title ?t ; dblp:yearOfPublication ?year } ORDER BY ?p LIMIT 100000"
+  },
+  {
+    "name": "join-author-paper-stream-count",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { ?p dblp:authoredBy ?a ; dblp:publishedInStream ?s ; dblp:yearOfPublication ?y }"
+  },
+  {
+    "name": "coauthors-of-top-author",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?co (COUNT(?p) AS ?count) WHERE { { SELECT ?a WHERE { ?p dblp:authoredBy ?a } GROUP BY ?a ORDER BY DESC(COUNT(?p)) LIMIT 1 } ?p dblp:authoredBy ?a , ?co FILTER(?co != ?a) } GROUP BY ?co ORDER BY DESC(?count) LIMIT 20"
+  },
+  {
+    "name": "signature-names-top",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?name (COUNT(?sig) AS ?count) WHERE { ?sig dblp:signatureDblpName ?name } GROUP BY ?name ORDER BY DESC(?count) LIMIT 20"
+  },
+  {
+    "name": "last-author-two-column-join",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { ?p dblp:numberOfCreators ?n ; dblp:hasSignature ?sig . ?sig dblp:signatureOrdinal ?n }"
+  },
+  {
+    "name": "bind-decade-group",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?decade (COUNT(?p) AS ?count) WHERE { ?p dblp:yearOfPublication ?y BIND(FLOOR(YEAR(?y) / 10) * 10 AS ?decade) } GROUP BY ?decade ORDER BY ?decade"
+  },
+  {
+    "name": "title-length-avg-max",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (AVG(STRLEN(?t)) AS ?avg) (MAX(STRLEN(?t)) AS ?max) WHERE { ?p dblp:title ?t }"
+  },
+  {
+    "name": "regex-title-prefix",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { ?p dblp:title ?t FILTER REGEX(?t, \"^Learning\") }"
+  },
+  {
+    "name": "strstarts-venue-group",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?v (COUNT(*) AS ?count) WHERE { ?p dblp:publishedIn ?v FILTER(STRSTARTS(?v, \"IEEE\")) } GROUP BY ?v ORDER BY DESC(?count) LIMIT 20"
+  },
+  {
+    "name": "having-prolific-authors",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?a (COUNT(?p) AS ?count) WHERE { ?p dblp:authoredBy ?a } GROUP BY ?a HAVING (COUNT(?p) >= 200) ORDER BY DESC(?count)"
+  },
+  {
+    "name": "min-max-sample-per-stream",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?s (MIN(?y) AS ?first) (MAX(?y) AS ?last) (SAMPLE(?t) AS ?example) WHERE { ?p dblp:publishedInStream ?s ; dblp:yearOfPublication ?y ; dblp:title ?t } GROUP BY ?s ORDER BY DESC(?last) ?s LIMIT 50"
+  },
+  {
+    "name": "count-distinct-authors-stream-year",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?s ?y (COUNT(DISTINCT ?a) AS ?authors) WHERE { ?p dblp:publishedInStream ?s ; dblp:yearOfPublication ?y ; dblp:authoredBy ?a } GROUP BY ?s ?y ORDER BY DESC(?authors) LIMIT 20"
+  },
+  {
+    "name": "group-concat-author-names",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?p (GROUP_CONCAT(?name; SEPARATOR=\", \") AS ?authors) WHERE { ?p dblp:hasSignature ?sig . ?sig dblp:signatureDblpName ?name } GROUP BY ?p ORDER BY ?p LIMIT 1000"
+  },
+  {
+    "name": "three-optionals-count",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(?p) AS ?all) (COUNT(?d) AS ?doi) (COUNT(?w) AS ?wikidata) (COUNT(?m) AS ?month) WHERE { ?p dblp:title ?t OPTIONAL { ?p dblp:doi ?d } OPTIONAL { ?p dblp:wikidata ?w } OPTIONAL { ?p dblp:monthOfPublication ?m } }"
+  },
+  {
+    "name": "not-exists-same-as",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { ?p dblp:title ?t FILTER NOT EXISTS { ?p owl:sameAs ?x } }"
+  },
+  {
+    "name": "bind-if-bound-group",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?kind (COUNT(*) AS ?count) WHERE { ?p dblp:title ?t OPTIONAL { ?p dblp:doi ?d } BIND(IF(BOUND(?d), \"doi\", \"none\") AS ?kind) } GROUP BY ?kind"
+  },
+  {
+    "name": "filter-year-in-list",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?y (COUNT(*) AS ?count) WHERE { ?p dblp:yearOfPublication ?y FILTER(YEAR(?y) IN (2000, 2010, 2020)) } GROUP BY ?y ORDER BY ?y"
+  },
+  {
+    "name": "big-offset-without-order",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?p ?t WHERE { ?p dblp:title ?t } LIMIT 10 OFFSET 1500000"
+  },
+  {
+    "name": "join-of-two-equal-subqueries",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { { SELECT ?p ?y WHERE { ?p dblp:yearOfPublication ?y FILTER(YEAR(?y) >= 2018) } } { SELECT ?p ?y WHERE { ?p dblp:yearOfPublication ?y FILTER(YEAR(?y) >= 2018) } } }"
+  },
+  {
+    "name": "union-three-different-columns",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { { ?p dblp:doi ?d } UNION { ?p dblp:wikidata ?w } UNION { ?p dblp:isbn ?i } }"
+  },
+  {
+    "name": "distinct-stream-year-author",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { SELECT DISTINCT ?s ?y ?a WHERE { ?p dblp:publishedInStream ?s ; dblp:yearOfPublication ?y ; dblp:authoredBy ?a } }"
+  },
+  {
+    "name": "group-author-year-order-by-count",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?a ?y (COUNT(?p) AS ?count) WHERE { ?p dblp:authoredBy ?a ; dblp:yearOfPublication ?y } GROUP BY ?a ?y ORDER BY DESC(?count) ?a LIMIT 50"
+  },
+  {
+    "name": "export-300000-rows-unsorted",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?p ?a WHERE { ?p dblp:authoredBy ?a } LIMIT 300000"
+  },
+  {
+    "name": "property-path-sequence",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { ?p dblp:publishedAsPartOf/dblp:title ?bookTitle }"
+  },
+  {
+    "name": "property-path-transitive",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(*) AS ?count) WHERE { ?p dblp:publishedAsPartOf+ ?x }"
+  },
+  {
+    "name": "filter-many-creators-sorted",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?p ?n WHERE { ?p dblp:numberOfCreators ?n FILTER(?n >= 100) } ORDER BY DESC(?n) ?p"
+  },
+  {
+    "name": "values-years-join",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?y (COUNT(?p) AS ?count) WHERE { VALUES ?y { \"2016\"^^xsd:gYear \"2017\"^^xsd:gYear \"2018\"^^xsd:gYear \"2019\"^^xsd:gYear \"2020\"^^xsd:gYear } ?p dblp:yearOfPublication ?y ; dblp:authoredBy ?a } GROUP BY ?y ORDER BY ?y"
+  },
+  {
+    "name": "first-author-name-join-group",
+    "type": "no-text",
+    "sparql": "PREFIX dblp: <https://dblp.org/rdf/schema#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?name (COUNT(?p) AS ?count) WHERE { ?p dblp:hasSignature ?sig . ?sig dblp:signatureOrdinal 1 ; dblp:signatureDblpName ?name } GROUP BY ?name ORDER BY DESC(?count) LIMIT 20"
+  }
+]

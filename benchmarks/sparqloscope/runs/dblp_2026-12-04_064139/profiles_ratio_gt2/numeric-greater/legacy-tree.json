@@ -1,0 +1,94 @@
+{
+ "time": {
+  "computeResult": "114ms",
+  "total": "114ms"
+ },
+ "reps": 26,
+ "client_times": [
+  0.14052391052246094,
+  0.12567925453186035,
+  0.12816596031188965,
+  0.12851715087890625,
+  0.1257481575012207,
+  0.12519097328186035,
+  0.12432193756103516,
+  0.12116885185241699,
+  0.11940598487854004,
+  0.11527180671691895,
+  0.11586403846740723,
+  0.11797213554382324,
+  0.1168527603149414,
+  0.1159210205078125,
+  0.11688923835754395,
+  0.1169130802154541,
+  0.11625289916992188,
+  0.11612486839294434,
+  0.1165311336517334,
+  0.11582016944885254,
+  0.1162879467010498,
+  0.11562323570251465,
+  0.11559414863586426,
+  0.11542415618896484,
+  0.11602902412414551,
+  0.11540889739990234
+ ],
+ "runtimeInformation": {
+  "meta": {
+   "query_planning": [
+    {
+     "algorithm": "dynamic-programming",
+     "budget": 1500,
+     "num_candidate_plans": 0,
+     "num_connected_subgraphs": 1,
+     "num_nodes": 1
+    }
+   ],
+   "time_query_planning": 0
+  },
+  "query_execution_tree": {
+   "cache_status": "computed",
+   "children": [
+    {
+     "cache_status": "computed",
+     "children": [],
+     "column_names": [
+      "?o"
+     ],
+     "description": "IndexScan PSO <https://dblp.org/rdf/schema#numberOfCreators> ?o",
+     "details": null,
+     "estimated_column_multiplicities": [
+      48891.77734375
+     ],
+     "estimated_operation_cost": 8800520,
+     "estimated_size": 8800520,
+     "estimated_total_cost": 8800520,
+     "operation_time": 1,
+     "original_operation_time": 1,
+     "original_total_time": 1,
+     "result_cols": 1,
+     "result_rows": 8800520,
+     "status": "lazily materialized completed",
+     "total_time": 1
+    }
+   ],
+   "column_names": [
+    "?sum (U)"
+   ],
+   "description": "GroupBy (implicit)",
+   "details": null,
+   "estimated_column_multiplicities": [
+    1.0
+   ],
+   "estimated_operation_cost": 0,
+   "estimated_size": 1,
+   "estimated_total_cost": 8800520,
+   "operation_time": 112,
+   "original_operation_time": 112,
+   "original_total_time": 114,
+   "result_cols": 1,
+   "result_rows": 1,
+   "status": "lazily materialized completed",
+   "total_time": 114
+  }
+ }
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "name": "count-participations",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT (COUNT(*) AS ?count) WHERE { ?i olym:athlete ?a }"
+  },
+  {
+    "name": "join-three-scans-count",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT (COUNT(*) AS ?count) WHERE { ?i olym:athlete ?a ; olym:event ?e ; olym:games ?g . ?a dbo:team ?t }"
+  },
+  {
+    "name": "medals-per-team-top",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT ?team (COUNT(?i) AS ?medals) WHERE { ?i olym:medal ?m ; olym:athlete ?a . ?a dbo:team ?team } GROUP BY ?team ORDER BY DESC(?medals) LIMIT 20"
+  },
+  {
+    "name": "gold-per-team-top",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT ?team (COUNT(?i) AS ?gold) WHERE { ?i olym:medal medal:Gold ; olym:athlete ?a . ?a dbo:team ?team } GROUP BY ?team ORDER BY DESC(?gold) LIMIT 20"
+  },
+  {
+    "name": "medals-per-athlete-top",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT ?a (COUNT(?i) AS ?medals) WHERE { ?i olym:athlete ?a ; olym:medal ?m } GROUP BY ?a ORDER BY DESC(?medals) LIMIT 10"
+  },
+  {
+    "name": "athletes-per-games-distinct",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT ?g (COUNT(DISTINCT ?a) AS ?athletes) WHERE { ?i olym:games ?g ; olym:athlete ?a } GROUP BY ?g ORDER BY ?g"
+  },
+  {
+    "name": "distinct-athlete-event-count",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT (COUNT(*) AS ?count) WHERE { SELECT DISTINCT ?a ?e WHERE { ?i olym:athlete ?a ; olym:event ?e } }"
+  },
+  {
+    "name": "distinct-teams-of-athletes",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT (COUNT(*) AS ?count) WHERE { SELECT DISTINCT ?t WHERE { ?a dbo:team ?t } }"
+  },
+  {
+    "name": "avg-height-weight-by-gender",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT ?gender (AVG(?h) AS ?height) (AVG(?w) AS ?weight) WHERE { ?a foaf:gender ?gender ; dbo:height ?h ; dbo:weight ?w } GROUP BY ?gender"
+  },
+  {
+    "name": "filter-age-range-count",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT (COUNT(*) AS ?count) WHERE { ?a foaf:age ?age FILTER(?age >= 20 && ?age < 30) }"
+  },
+  {
+    "name": "filter-bmi-count",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT (COUNT(*) AS ?count) WHERE { ?a dbo:height ?h ; dbo:weight ?w FILTER(?w / ((?h / 100) * (?h / 100)) > 25) }"
+  },
+  {
+    "name": "filter-label-contains",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT (COUNT(*) AS ?count) WHERE { ?a rdfs:label ?l FILTER(CONTAINS(?l, \"John\")) }"
+  },
+  {
+    "name": "optional-medal-count",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT (COUNT(?i) AS ?all) (COUNT(?m) AS ?withMedal) WHERE { ?i olym:athlete ?a OPTIONAL { ?i olym:medal ?m } }"
+  },
+  {
+    "name": "optional-medal-per-games",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT ?g (COUNT(?i) AS ?all) (COUNT(?m) AS ?medals) WHERE { ?i olym:games ?g OPTIONAL { ?i olym:medal ?m } } GROUP BY ?g ORDER BY ?g"
+  },
+  {
+    "name": "optional-height-weight",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT (COUNT(?a) AS ?all) (COUNT(?h) AS ?withHeight) (COUNT(?w) AS ?withWeight) WHERE { ?a foaf:gender ?gender OPTIONAL { ?a dbo:height ?h } OPTIONAL { ?a dbo:weight ?w } }"
+  },
+  {
+    "name": "multi-column-join-count",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT (COUNT(*) AS ?count) WHERE { ?i1 olym:athlete ?a ; olym:games ?g . ?i2 olym:athlete ?a ; olym:games ?g FILTER(?i1 != ?i2) }"
+  },
+  {
+    "name": "order-by-height-limit",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT ?a ?h WHERE { ?a dbo:height ?h } ORDER BY DESC(?h) ?a LIMIT 100"
+  },
+  {
+    "name": "order-by-team-age-offset",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT ?a ?t ?age WHERE { ?a foaf:age ?age ; dbo:team ?t } ORDER BY ?t DESC(?age) LIMIT 100 OFFSET 50000"
+  },
+  {
+    "name": "limit-offset-scan",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT ?i ?a WHERE { ?i olym:athlete ?a } LIMIT 1000 OFFSET 200000"
+  },
+  {
+    "name": "subquery-distinct-join-group",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT ?e (COUNT(?i) AS ?count) WHERE { { SELECT DISTINCT ?e WHERE { ?i olym:event ?e } } ?i olym:event ?e } GROUP BY ?e ORDER BY DESC(?count) LIMIT 10"
+  },
+  {
+    "name": "games-year-filter-group",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT ?year (COUNT(?i) AS ?count) WHERE { ?i olym:games ?g . ?g dbp:year ?year FILTER(?year >= 1960) } GROUP BY ?year ORDER BY ?year"
+  },
+  {
+    "name": "minus-athletes-without-medal",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT (COUNT(DISTINCT ?a) AS ?count) WHERE { ?i olym:athlete ?a MINUS { ?i olym:medal ?m } }"
+  },
+  {
+    "name": "exists-athletes-with-medal",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT (COUNT(?a) AS ?count) WHERE { ?a dbo:team ?t FILTER EXISTS { ?i olym:athlete ?a ; olym:medal ?m } }"
+  },
+  {
+    "name": "union-height-weight-count",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT (COUNT(*) AS ?count) WHERE { { ?a dbo:height ?x } UNION { ?a dbo:weight ?x } }"
+  },
+  {
+    "name": "group-concat-teams-having",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT ?a (GROUP_CONCAT(DISTINCT STR(?t); SEPARATOR=\",\") AS ?teams) WHERE { ?a dbo:team ?t } GROUP BY ?a HAVING (COUNT(DISTINCT ?t) > 2) ORDER BY ?a LIMIT 100"
+  },
+  {
+    "name": "distinct-ages-sorted",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT DISTINCT ?age WHERE { ?a foaf:age ?age } ORDER BY ?age"
+  },
+  {
+    "name": "values-medal-join",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT ?m (COUNT(?i) AS ?count) WHERE { VALUES ?m { medal:Gold medal:Silver } ?i olym:medal ?m } GROUP BY ?m"
+  },
+  {
+    "name": "export-10000-rows",
+    "type": "no-text",
+    "sparql": "PREFIX olym: <http://wallscope.co.uk/ontology/olympics/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\nPREFIX dbp: <http://dbpedia.org/property/>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX medal: <http://wallscope.co.uk/resource/olympics/medal/>\nSELECT ?a ?age ?h ?w WHERE { ?a foaf:age ?age ; dbo:height ?h ; dbo:weight ?w } ORDER BY ?a LIMIT 10000"
+  }
+]

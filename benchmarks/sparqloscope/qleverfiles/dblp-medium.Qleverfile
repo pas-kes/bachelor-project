@@ -1,0 +1,36 @@
+# Qleverfile for DBLP, use with QLever CLI (`pip install qlever`)
+#
+# dblp-medium: only dblp.ttl (609 M triples, without citations), a hard link
+# to ../dblp/dblp.ttl, uncompressed.
+#
+# qlever index     # about 10 GB index on disk
+# qlever start     # ~3 s, adjust MEMORY_FOR_QUERIES as needed
+#
+
+[data]
+NAME         = dblp
+DATA_TARFILE = dblp_KG_with_associated_data.tar
+GET_DATA_URL = https://sparql.dblp.org/download/${DATA_TARFILE}
+GET_DATA_CMD = (curl -LROC - ${GET_DATA_URL} && tar -xf ${DATA_TARFILE}) 2>&1 | tee ${NAME}.download-log.txt && rm -f ${DATA_TARFILE}
+VERSION      = $$(date -r dblp.ttl +"%d.%m.%Y %H:%M" || echo "NO_DATE")
+DESCRIPTION  = DBLP computer science bibliography + citations from OpenCitations, data from ${GET_DATA_URL}, version ${VERSION}
+FORMAT       = ttl
+
+[index]
+INPUT_FILES      = dblp.ttl
+CAT_INPUT_FILES  = cat ${INPUT_FILES}
+SETTINGS_JSON    = { "num-triples-per-batch": 1000000 }
+STXXL_MEMORY     = 3G
+
+[server]
+PORT               = 7015
+MEMORY_FOR_QUERIES = 4G
+CACHE_MAX_SIZE     = 1G
+TIMEOUT            = 180s
+
+[runtime]
+SYSTEM = native
+IMAGE  = docker.io/adfreiburg/qlever:latest
+
+[ui]
+UI_CONFIG = dblp

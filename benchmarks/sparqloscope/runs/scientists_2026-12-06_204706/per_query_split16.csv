@@ -1,0 +1,91 @@
+query,legacy_s,split16_s,ratio,failed_old,failed_new,size_mismatch
+join-2-small-large [JOIN of a small and a large predicate],0.0149,0.0178,1.188,False,False,False
+join-2-large-small [JOIN of a large and a small predicate],0.0132,0.0141,1.068,False,False,False
+join-2-large-large [JOIN of two large predicates],0.0141,0.0133,0.943,False,False,False
+join-2-largest-result [JOIN of two predicates with the largest possible result],0.0125,0.0133,1.066,False,False,False
+join-2-large-large-with-large-result [JOIN of two large predicates with a reasonably large result],0.0121,0.0132,1.092,False,False,False
+join-2-large-large-with-small-result [JOIN of two large predicates with a small result],0.0146,0.0185,1.271,False,False,False
+join-3-star-largest-sum-of-join-sizes [JOIN star of three large predicates with the largest sum of join sizes],0.0190,0.0244,1.281,False,False,False
+join-3-chain-largest-sum-of-join-sizes [JOIN chain of three large predicates with the largest sum of join sizes],0.0167,0.0154,0.923,False,False,False
+join-xlarge-star-on-small-predicates [JOIN star of many small predicates],0.0922,0.0959,1.040,False,False,False
+join-xlarge-chain-on-small-predicates [JOIN chain of many small predicates],0.7414,0.7218,0.973,False,False,False
+optional-join-small-large [OPTIONAL JOIN of a small and a large predicate],0.0126,0.0137,1.085,False,False,False
+optional-join-large-small [OPTIONAL JOIN of a large and a small predicate],0.0130,0.0143,1.101,False,False,False
+optional-join-large-large [OPTIONAL JOIN of two large predicates],0.0137,0.0152,1.111,False,False,False
+optional-join-2-large-large-with-large-result [OPTIONAL JOIN of two large predicates with a reasonably large join result],0.0124,0.0136,1.102,False,False,False
+optional-join-2-large-large-with-small-join-result-1 [OPTIONAL JOIN of two large predicates with a small join result],0.0164,0.0151,0.923,False,False,False
+optional-join-2-large-large-with-small-join-result-2 [OPTIONAL JOIN of two large predicates with a small join result],0.0162,0.0158,0.977,False,False,False
+optional-join-3-star-1 [OPTIONAL JOIN star of three large predicates with the largest sum of join sizes],0.0206,0.0222,1.078,False,False,False
+optional-join-3-star-2 [OPTIONAL JOIN star of three large predicates with the largest sum of join sizes],0.0195,0.0205,1.050,False,False,False
+optional-join-3-chain-1 [OPTIONAL JOIN chain of three large predicates with the largest sum of join sizes],0.0153,0.0166,1.085,False,False,False
+optional-join-3-chain-2 [OPTIONAL JOIN chain of three large predicates with the largest sum of join sizes],0.0126,0.0133,1.059,False,False,False
+minus-join-small-large [MINUS JOIN of a small and a large predicate],0.0124,0.0129,1.042,False,False,False
+minus-join-large-small [MINUS JOIN of a large and a small predicate],0.0129,0.0132,1.025,False,False,False
+minus-join-large-large [MINUS JOIN of two large predicates],0.0120,0.0126,1.050,False,False,False
+minus-join-2-large-large-with-large-result [MINUS JOIN of two large predicates with a reasonably large join result],0.0117,0.0121,1.039,False,False,False
+minus-join-2-large-large-with-small-join-result-1 [MINUS JOIN of two large predicates with a small join result],0.0121,0.0123,1.020,False,False,False
+minus-join-2-large-large-with-small-join-result-2 [MINUS JOIN of two large predicates with a small join result],0.0120,0.0130,1.080,False,False,False
+minus-join-3-star-1 [MINUS JOIN star of three large predicates with the largest sum of join sizes],0.0187,0.0198,1.063,False,False,False
+minus-join-3-star-2 [MINUS JOIN star of three large predicates with the largest sum of join sizes],0.0175,0.0192,1.100,False,False,False
+minus-join-3-chain-1 [MINUS JOIN chain of three large predicates with the largest sum of join sizes],0.0139,0.0146,1.049,False,False,False
+minus-join-3-chain-2 [MINUS JOIN chain of three large predicates with the largest sum of join sizes],0.0128,0.0135,1.056,False,False,False
+exists-join-small-large [EXISTS JOIN of a small and a large predicate],0.0111,0.0126,1.139,False,False,False
+exists-join-large-small [EXISTS JOIN of a large and a small predicate],0.0131,0.0154,1.170,False,False,False
+exists-join-large-large [EXISTS JOIN of two large predicates],0.0140,0.0168,1.198,False,False,False
+exists-join-2-large-large-with-large-result [EXISTS JOIN of two large predicates with a reasonably large join result],0.0124,0.0131,1.057,False,False,False
+exists-join-2-large-large-with-small-join-result-1 [EXISTS JOIN of two large predicates with a small join result],0.0117,0.0127,1.081,False,False,False
+exists-join-2-large-large-with-small-join-result-2 [EXISTS JOIN of two large predicates with a small join result],0.0116,0.0124,1.074,False,False,False
+exists-join-3-star-1 [EXISTS JOIN star of three large predicates with the largest sum of join sizes],0.0194,0.0217,1.116,False,False,False
+exists-join-3-star-2 [EXISTS JOIN star of three large predicates with the largest sum of join sizes],0.0187,0.0211,1.133,False,False,False
+exists-join-3-chain-1 [EXISTS JOIN chain of three large predicates with the largest sum of join sizes],0.0146,0.0187,1.280,False,False,False
+exists-join-3-chain-2 [EXISTS JOIN chain of three large predicates with the largest sum of join sizes],0.0142,0.0154,1.087,False,False,False
+"union-no-constraint [UNION of two large predicates, no constraint]",0.0104,0.0105,1.014,False,False,False
+"union-constraint-from-star [UNION of two large predicates, constrained by a large predicate known to have join partners]",0.0207,0.0217,1.053,False,False,False
+"union-constraint-small-join [UNION of two large predicates, constrained by a join with a small result]",0.0189,0.0198,1.044,False,False,False
+"union-constraint-large-join [UNION of two large predicates, constrained by a join with a large result]",0.0191,0.0192,1.006,False,False,False
+"union-constraint-filter-restrictive [UNION of two large predicates, constraint by restrictive FILTER]",0.0125,0.0171,1.372,False,False,False
+"group-by-count-object-high-multiplicity [GROUP BY with COUNT, for object with high multiplicity]",0.0119,0.0115,0.971,False,False,False
+"group-by-count-object-low-multiplicity [GROUP BY with COUNT, for object with low multiplicity]",0.0120,0.0137,1.135,False,False,False
+group-by-implicit-numeric-baseline [Implicit GROUP BY with COUNT on numeric predicate as baseline],0.0102,0.0102,1.005,False,False,False
+group-by-implicit-numeric-sum [Implicit GROUP BY with SUM on numeric predicate],0.0101,0.0106,1.044,False,False,False
+group-by-implicit-numeric-min [Implicit GROUP BY with MIN on numeric predicate],0.0092,0.0106,1.157,False,False,False
+group-by-implicit-numeric-max [Implicit GROUP BY with MAX on numeric predicate],0.0098,0.0104,1.063,False,False,False
+group-by-implicit-numeric-avg [Implicit GROUP BY with AVG on numeric predicate],0.0098,0.0101,1.028,False,False,False
+group-by-implicit-string-baseline [Implicit GROUP BY with COUNT on string predicate as baseline],0.0104,0.0111,1.064,False,False,False
+group-by-implicit-string-min [Implicit GROUP BY with MIN on string predicate],0.0110,0.0119,1.085,False,False,False
+group-by-implicit-string-max [Implicit GROUP BY with MAX on string predicate],0.0104,0.0111,1.067,False,False,False
+group-by-string-groupconcat [GROUP BY with GROUP_CONCAT on string predicate with high subject multiplicity],0.0202,0.0231,1.145,False,False,False
+"distinct-count-object-high-multiplicity [COUNT DISTINCT, for object with high multiplicity]",0.0101,0.0106,1.047,False,False,False
+"distinct-count-object-low-multiplicity [COUNT DISTINCT, for object with low multiplicity]",0.0108,0.0115,1.069,False,False,False
+transitive-path-plus [Transitive path with plus],0.0142,0.0157,1.108,False,False,False
+transitive-path-plus-fixed-subject [Transitive path with plus and a fixed subject],0.0106,0.0101,0.950,False,False,False
+transitive-path-large-join-and-plus [Transitive path with a large join and plus],0.0133,0.0145,1.096,False,False,False
+strlen [String length for large string predicate],0.0099,0.0100,1.009,False,False,False
+strbefore [STRBEFORE string function],0.0101,0.0108,1.061,False,False,False
+strafter [STRAFTER string function],0.0099,0.0100,1.018,False,False,False
+strstarts [STRSTARTS string function],0.0102,0.0105,1.022,False,False,False
+strends [STRENDS string function],0.0097,0.0101,1.034,False,False,False
+result-size-tiny [Export 10 tuples],0.0095,0.0096,1.014,False,False,False
+result-size-small [Export 1000 tuples],0.0119,0.0119,1.000,False,False,False
+result-size-medium [Export 100K tuples],0.2009,0.1937,0.964,False,False,False
+result-size-large [Export 1M tuples],0.2755,0.2734,0.992,False,False,False
+result-size-xlarge [Export 10M tuples],0.2810,0.2809,1.000,False,False,False
+numeric-baseline [Baseline for numeric queries],0.0097,0.0107,1.104,False,False,False
+numeric-abs [ABS function],0.0104,0.0106,1.012,False,False,False
+numeric-ceil [CEIL function],0.0103,0.0102,0.988,False,False,False
+numeric-floor [FLOOR function],0.0102,0.0104,1.024,False,False,False
+numeric-round [ROUND function],0.0100,0.0101,1.003,False,False,False
+numeric-add [Addition],0.0106,0.0099,0.932,False,False,False
+numeric-greater [Greater than],0.0104,0.0102,0.980,False,False,False
+filter-few-results [FILTER that filters out most rows and has few results],0.0106,0.0127,1.205,False,False,False
+filter-many-results [FILTER that filters out few rows and has many results],0.0123,0.0144,1.168,False,False,False
+filter-language-en [FILTER on string predicate for only English literals],0.0099,0.0094,0.949,False,False,False
+date-year [YEAR function],0.0116,0.0116,0.997,False,False,False
+date-month [MONTH function],0.0116,0.0117,1.009,False,False,False
+date-day [DAY function],0.0117,0.0115,0.984,False,False,False
+number-of-triples [Total number of triples],0.0092,0.0095,1.034,False,False,False
+number-of-subjects [Total number of distinct subjects],0.0096,0.0092,0.960,False,False,False
+number-of-predicates [Total number of distinct predicates],0.0090,0.0095,1.055,False,False,False
+number-of-objects [Total number of distinct objects],0.0094,0.0097,1.031,False,False,False
+number-of-literals [Total number of literals],0.0143,0.0141,0.989,False,False,False
+number-of-blank-nodes [Total number of blank nodes],0.0094,0.0097,1.024,False,False,False
