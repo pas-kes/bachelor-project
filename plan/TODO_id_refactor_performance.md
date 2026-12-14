@@ -82,7 +82,7 @@ I profiled the 53 queries with a ratio above 2 on 2026-12-04, the details per qu
 - B, 5 queries, 337 s: `IndexNestedLoopJoin::matchLeft`, see 1.9.
 - C, 5 queries, 25 s: `Sort` about 10 times as slow (`IdTableUtils::sort`, `blockSort::detail::isSorted`), see 1.2 and 1.4.
 - D, 15 queries, 31 s: expressions (`FILTER(?s = ?o)`, implicit `GROUP BY` with `MIN`, `MAX`, `SUM`, `ISLITERAL`, `ISBLANK`, `Filter EXISTS`): `std::visit` over results with `VectorWithMemoryLimit<Id>`, `vector<SplitLayoutId>::emplace_back` and value getters that take a `SplitLayoutId`, see 1.5 and 2.5.
-- E, 2 queries, 4 s: `COUNT(DISTINCT)` builds an `Id` per entry and hashes 16-byte keys (`getUniqueElements`), see 2.5 and 2.6.
+- E, 2 queries, 4 s: `COUNT(DISTINCT)` builds an `Id` per entry and hashes 16-byte keys (`getUniqueElements`), see 1.14, 2.5 and 2.6.
 - F, 3 queries, 1 s: `TransitivePath`, `equal_range` over a split column not inlined and `unordered_set<SplitLayoutId>`.
 - G, 1 query, 20 s: `MultiColumnJoin`, `lexicographical_compare` over rows of proxies takes 75 %, the same kind of cause as A. The other plan in the profiled run (`POS` instead of `PSO`) comes from a tie of the planner: both plans have the same estimated cost, and the planner takes the first of them in the iteration order of a hash map whose `absl::Hash` seed changes with every start of the server. With 5 restarts split took `PSO` 4 times, and the time is the same for both plans.
 
@@ -108,6 +108,14 @@ A and B together are 446 of the 527 s of extra time, and both come from the comp
 - Next: first let the comparators read the bits directly from the two arrays, without building an `Id` or a `Row` (similar to P0), and measure again. If the row moves still dominate, sort the rows in row form or sort a permutation and then gather every column once (see 1.5 and P4).
 - Check: index build of dblp-small and dblp-medium, time of the four permutation phases (`benchmarks/scripts/resources.py` gives them per phase).
 - Source: `benchmarks/end-to-end/runs/profile_index_build_dblp-small_2026-12-07/` (`symbols.txt` is the comparison of the symbols, images `a5a0a61d7d30` for legacy and split, `c308fdd9f654` for split16), `benchmarks/sparqloscope/RESOURCES_sparqloscope.md`.
+
+### 1.13 The split `Id` is built on the stack again and again (`padding_`)
+
+Moved to my thesis: section 1a of [TODO_thesis.md](https://github.com/pas-kes/bachelor-thesis/blob/main/plan/TODO_thesis.md), details in [PROTOCOL_count_distinct_inline_2026-12-09.md](https://github.com/pas-kes/bachelor-thesis/blob/main/protocols/PROTOCOL_count_distinct_inline_2026-12-09.md).
+
+### 1.14 `COUNT(DISTINCT ?x)` directly on the split column
+
+Moved to my thesis: [OPT_06_ids_outside_columns.md](https://github.com/pas-kes/bachelor-thesis/blob/main/performance/OPT_06_ids_outside_columns.md), status of 2026-12-09.
 
 ## 2. Memory outside of `IdTable` columns
 

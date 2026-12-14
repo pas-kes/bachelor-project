@@ -50,6 +50,11 @@ The tables of section 3 and 4 are generated from `history.csv` by `../scripts/sp
 | 2026-12-06 | `d002d306` / `d002d306+dirty` | dblp-large | AC | 0/1 | 0.268 | 0.342 | 1.277 | 1.191 | 0.27 / 2.59 | 5 | 17 | 35 / 58 | `dblp_2026-12-06_221550` | legacy, split and split16 in one run; split16 = split layout without split columns (IdTable stores the 16-byte SplitLayoutId), patch on d002d306; its index needs --stxxl-memory 6G (3G fails in the merge, aborted/dblp_2026-12-06_214051), legacy and split were built with 3G; distinct-count-object-high-multiplicity fails in split16 in all rounds (tried to allocate 8.6 GB with 7 GB left of the 12G for queries) |
 | 2026-12-07 | `d002d306` | dblp-medium | AC | 0/0 | 0.221 | 0.633 | 2.869 | 1.939 | 0.68 / 26.10 | 52 | 60 | 10 / 20 | `dblp_2026-12-07_053913` | legacy, split and splitp0 in one run; legacy and split indexes reused from dblp_2026-12-04_064139 |
 | 2026-12-07 | `d002d306` / `d002d306+dirty` | dblp-medium | AC | 0/0 | 0.221 | 0.358 | 1.621 | 1.335 | 0.68 / 9.02 | 32 | 42 | 10 / 19 | `dblp_2026-12-07_053913` | splitp0 = split with the comparisons of IdRef done directly on the datatype and payload, always inlined (P0 experiment, patch on d002d306, checkouts/p0); legacy and split indexes reused from dblp_2026-12-04_064139 |
+| 2026-12-08 | `a1c08a60` | dblp-medium | AC | 0/0 | 0.218 | 0.628 | 2.881 | 2.104 | 0.84 / 40.94 | 54 | 65 | reused | `dblp_2026-12-08_210803` | master a1c08a60; splitcmp = IdRef comparisons ae818e0d, splitmixin = IdReadMixin aba5cf8a, splitmerged = both merged without toId 380e41cc; split targets share the split index |
+| 2026-12-08 | `a1c08a60` / `ae818e0d` | dblp-medium | AC | 0/0 | 0.218 | 0.324 | 1.486 | 1.167 | 0.71 / 8.22 | 23 | 35 | reused | `dblp_2026-12-08_210803` | master a1c08a60; splitcmp = IdRef comparisons ae818e0d, splitmixin = IdReadMixin aba5cf8a, splitmerged = both merged without toId 380e41cc; split targets share the split index |
+| 2026-12-08 | `a1c08a60` / `aba5cf8a` | dblp-medium | AC | 0/0 | 0.218 | 0.615 | 2.825 | 1.900 | 0.56 / 41.07 | 52 | 63 | reused | `dblp_2026-12-08_210803` | master a1c08a60; splitcmp = IdRef comparisons ae818e0d, splitmixin = IdReadMixin aba5cf8a, splitmerged = both merged without toId 380e41cc; split targets share the split index |
+| 2026-12-08 | `a1c08a60` / `380e41cc` | dblp-medium | AC | 0/0 | 0.218 | 0.322 | 1.479 | 1.174 | 0.72 / 8.19 | 22 | 36 | reused | `dblp_2026-12-08_210803` | master a1c08a60; splitcmp = IdRef comparisons ae818e0d, splitmixin = IdReadMixin aba5cf8a, splitmerged = both merged without toId 380e41cc; split targets share the split index |
+| 2026-12-09 | `a1c08a60` / `42f3bde6` | dblp-medium | AC | 0/0 | 0.218 | 0.322 | 1.477 | 1.186 | 0.73 / 9.48 | 19 | 35 | reused | `dblp_2026-12-09_021015` | splitcmpnoinl = ae818e0d without AD_ALWAYS_INLINE on IdRef::operator Id and toId (= e03ff96c); split index; legacy medians taken from run dblp_2026-12-08_210803 |
 <!-- runs:end -->
 
 ## 4. Representative queries
@@ -82,6 +87,11 @@ The overall ratio hides which cause a fix touched. So I follow one query per cau
 | 2026-12-06 | dblp-large | split16 | 0.99 | 1.28 | 1.28 | 2.19 | 1.49 | 1.08 | 1.31 | `dblp_2026-12-06_221550` |
 | 2026-12-07 | dblp-medium | split | 10.88 | 26.10 | 5.50 | 8.72 | 2.13 | 3.50 | 10.34 | `dblp_2026-12-07_053913` |
 | 2026-12-07 | dblp-medium | splitp0 | 1.35 | 1.41 | 1.62 | 8.77 | 2.12 | 1.52 | 2.43 | `dblp_2026-12-07_053913` |
+| 2026-12-08 | dblp-medium | split | 10.29 | 40.94 | 5.27 | 8.94 | 2.10 | 3.43 | 10.64 | `dblp_2026-12-08_210803` |
+| 2026-12-08 | dblp-medium | splitcmp | 1.12 | 1.21 | 1.18 | 7.91 | 4.01 | 1.64 | 1.08 | `dblp_2026-12-08_210803` |
+| 2026-12-08 | dblp-medium | splitmixin | 10.59 | 41.07 | 5.34 | 8.89 | 2.17 | 3.45 | 9.69 | `dblp_2026-12-08_210803` |
+| 2026-12-08 | dblp-medium | splitmerged | 1.07 | 1.39 | 1.06 | 7.86 | 3.93 | 1.66 | 1.09 | `dblp_2026-12-08_210803` |
+| 2026-12-09 | dblp-medium | splitcmpnoinl | 1.22 | 1.20 | 1.18 | 8.94 | 2.07 | 1.52 | 1.06 | `dblp_2026-12-09_021015` |
 <!-- queries:end -->
 
 ## 5. Runs without a row

@@ -137,7 +137,10 @@ class Target:
         self.split = self.label in args.split_layout
         self.layout = "split" if self.split else "legacy"
         self.image = f"{c.image_tag(self.label, self.checkout)}-{self.layout}"
-        self.name = f"{dataset}-{self.label}"
+        # With --index-from the target uses the index of another target.
+        self.index_from = dict(spec.split("=", 1)
+                               for spec in args.index_from).get(self.label)
+        self.name = f"{dataset}-{self.index_from or self.label}"
         self.volume = "qlsq-" + re.sub(r"[^A-Za-z0-9_.-]", "_",
                                        f"{data_dir.name}-{self.name}")
         self.server = None
@@ -528,6 +531,10 @@ def parse_args():
     parser.add_argument("--split-layout", action="append", default=[],
                         metavar="LABEL",
                         help="build this target with USE_SPLIT_LAYOUT=ON")
+    parser.add_argument("--index-from", action="append", default=[],
+                        metavar="LABEL=OTHER",
+                        help="use the index of the target OTHER (same index "
+                        "format, e.g. two builds of the same layout)")
     parser.add_argument("--dataset",
                         help="name of the dataset (default: from --benchmark)")
     parser.add_argument("--rounds", type=int, default=STANDARD_ROUNDS)
@@ -614,6 +621,11 @@ def main():
         if subprocess.run(["docker", "image", "inspect", t.image],
                           capture_output=True).returncode != 0:
             t.build_image(run_dir)
+        if t.index_from:
+            if not t.has_index():
+                sys.exit(f"{t.label}: the index of {t.index_from} does not exist")
+            c.say(f"{t.label} uses the index {t.name}")
+            continue
         if t.has_index() and not args.rebuild_index:
             c.say(f"index {t.name} exists, reusing it")
             continue
