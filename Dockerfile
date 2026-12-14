@@ -1,5 +1,5 @@
-# QLever with the SplitId (`-DUSE_SPLIT_LAYOUT=ON`), for a Mac with Apple
-# silicon (arm64). For Linux on x86_64 use `Dockerfile.linux`.
+# QLever with the SplitId (`-DUSE_SPLIT_LAYOUT=ON`), for Linux on x86_64 and
+# for a Mac with Apple silicon (arm64).
 #
 # This is the Dockerfile of QLever on master (commit below) with three changes:
 # QLever is cloned from GitHub instead of copied from a checkout, it is built
@@ -10,7 +10,7 @@
 #
 # The commands for building and running are at the end of this file.
 
-FROM --platform=linux/arm64 ubuntu:24.04 AS base
+FROM ubuntu:24.04 AS base
 ENV LANG=C.UTF-8
 ENV LC_ALL=C.UTF-8
 ENV LC_CTYPE=C.UTF-8
@@ -33,7 +33,8 @@ RUN git init -q && git remote add origin https://github.com/ad-freiburg/qlever.g
 # Build the binaries. With `--build-arg RUN_TESTS=true` also build and run all
 # tests (takes much longer and needs more memory). `QLEVER_ENABLE_LTO=true` is
 # the link-time optimization of the published image. `BUILD_JOBS` is the number
-# of parallel compile jobs, about one per 2 GB of free memory.
+# of parallel compile jobs, about one per 2 GB of free memory (6 fits the
+# default memory of Docker Desktop on a Mac).
 # The other options are explained in the Dockerfile of QLever.
 ARG RUN_TESTS=false
 ARG QLEVER_ENABLE_LTO=true
@@ -81,20 +82,28 @@ COPY --from=builder --chmod=755 /qlever/docker-entrypoint.sh /qlever/
 
 ENTRYPOINT ["/qlever/docker-entrypoint.sh"]
 
-# Build the image (about 30 to 60 minutes, at least 8 GB of memory for Docker):
+# Build the image (about 30 to 60 minutes, at least 12 GB of memory). Docker
+# builds for the architecture of the machine, so the same command works on
+# Linux (x86_64) and on a Mac (arm64). With more memory, add for example
+# `--build-arg BUILD_JOBS=12`.
 #
-# docker build -f Dockerfile.mac -t pascal-kessler-project .
+# docker build -t qlever-splitid .
+#
+# For the other architecture (runs emulated and takes hours):
+#
+# docker build --platform linux/amd64 -t qlever-splitid .
+# docker build --platform linux/arm64 -t qlever-splitid .
 #
 # Running the image without arguments prints how to use it. Example with the
 # Olympics data set (1.8 million triples), in a new empty folder:
 #
-# docker run -it --rm -e UID=$(id -u) -e GID=$(id -g) -v $(pwd):/data -w /data pascal-kessler-project -c "qlever setup-config olympics && qlever get-data && qlever index"
+# docker run -it --rm -e UID=$(id -u) -e GID=$(id -g) -v $(pwd):/data -w /data qlever-splitid -c "qlever setup-config olympics && qlever get-data && qlever index"
 #
 # Or with the `qlever` tool outside of the container, in the folder of a
 # Qleverfile, with this in its `[runtime]` section:
 #
 # SYSTEM = docker
-# IMAGE  = pascal-kessler-project
+# IMAGE  = qlever-splitid
 #
 # qlever index && qlever start
 #
