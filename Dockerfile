@@ -97,7 +97,7 @@ ENTRYPOINT ["/qlever/docker-entrypoint.sh"]
 # Running the image without arguments prints how to use it. Example with the
 # Olympics data set (1.8 million triples), in a new empty folder:
 #
-# docker run -it --rm -e UID=$(id -u) -e GID=$(id -g) -v $(pwd):/data -w /data qlever-splitid -c "qlever setup-config olympics && qlever get-data && qlever index"
+# docker run -it --rm -u $(id -u):$(id -g) -v $(pwd):/data -w /data qlever-splitid -c "qlever setup-config olympics && qlever get-data && qlever index"
 #
 # Or with the `qlever` tool outside of the container, in the folder of a
 # Qleverfile, with this in its `[runtime]` section:
